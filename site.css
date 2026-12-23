@@ -169,6 +169,17 @@ h3, h4 { line-height: 1.25; letter-spacing: -.015em; }
 .pryse p { font-size: 1rem; line-height: 1.55; }
 .pryse .wat { margin-top: auto; font-weight: 600; color: var(--leaf); }
 .pryse .mid { background: var(--sky); }
+.koste { display: grid; grid-template-columns: 1fr 2.1fr; margin-top: 32px; border: 2px solid var(--ink); border-radius: 3px; }
+.koste h3 { font-size: 1.35rem; margin-bottom: 16px; }
+.koste > div { padding: 24px 28px 28px; }
+.een { background: var(--sky); border-right: 2px solid var(--ink); }
+.maand { background: var(--leaf); color: #EAF1E4; }
+.maand h3, .maand h4 { color: #fff; }
+.paar { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 32px; }
+.deel { display: flex; gap: 16px; align-items: flex-start; }
+.deel svg { flex: 0 0 48px; width: 48px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.deel h4 { font-size: 1.15rem; }
+.deel p { font-size: 1rem; line-height: 1.5; margin-top: 3px; }
 .nota { margin-top: 20px; max-width: 72ch; color: var(--soft); font-size: 1rem; }
 .sand { background: var(--sky); margin-top: 96px; border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); }
 .aanhaling { display: grid; grid-template-columns: 300px 1fr; gap: 28px 52px; align-items: center; padding-top: 64px; padding-bottom: 64px; }
@@ -218,6 +229,7 @@ h3, h4 { line-height: 1.25; letter-spacing: -.015em; }
 
 @media (max-width: 1080px) { .wide { display: none; } .mnav { display: block; } }
 @media (max-width: 900px) {
+  .koste { grid-template-columns: 1fr 1.4fr; } .paar { grid-template-columns: 1fr; }
   .twee, .pas, .wyd, .pryse { grid-template-columns: minmax(0, 1fr); }
   .wyd h4 { margin-top: 16px; }
   .stappe { grid-template-columns: 1fr 1fr; }
@@ -280,6 +292,8 @@ h3, h4 { line-height: 1.25; letter-spacing: -.015em; }
   .stappe li { display: grid; grid-template-columns: 40px 1fr; padding-top: 12px; }
   .stappe li::before { grid-row: 1 / 3; font-size: 2rem; }
   .merk { grid-template-columns: 1fr; }
+  .koste { grid-template-columns: 1fr; margin-top: 22px; } .koste > div { padding: 18px 20px 22px; } .koste h3 { margin-bottom: 12px; }
+  .een { border-right: 0; border-bottom: 2px solid var(--ink); } .paar { grid-template-columns: 1fr; }
   .pryse { gap: 14px; margin-top: 24px; } .pryse > div { padding: 20px; gap: 8px; }
   .smal { padding-bottom: 56px; } .smal h2 { margin-bottom: 18px; }
   .smal summary { padding: 16px 0; font-size: 1.08rem; }
