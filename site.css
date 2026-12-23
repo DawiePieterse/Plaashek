@@ -77,6 +77,20 @@ h3, h4 { line-height: 1.25; letter-spacing: -.015em; }
 @keyframes links { from { transform: skewY(0deg) scaleX(1); } }
 @keyframes regs { from { transform: skewY(0deg) scaleX(1); } }
 
+/* Phones get their own upright drawing, so nothing has to be panned sideways. */
+.scene-foon { display: none; position: relative; }
+.scene-foon > img { width: 100%; }
+.scene-foon > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.scene-foon a { text-decoration: none; outline: 0; }
+.scene-foon a rect { fill: var(--paper); stroke: var(--ink); stroke-width: 4; }
+.scene-foon a .raak { fill: transparent; stroke: none; }
+.scene-foon a text { font-size: 29px; font-weight: 600; text-anchor: middle; fill: var(--ink); }
+.scene-foon .paal { stroke: var(--ink); stroke-width: 5; }
+.scene-foon .hekpaal { stroke-width: 24; }
+.scene-foon a:active rect:not(.raak), .scene-foon a:focus-visible rect:not(.raak) { fill: var(--leaf); }
+.scene-foon a:active text, .scene-foon a:focus-visible text { fill: #fff; }
+.kort { display: none; }
+
 /* Band: how a record travels */
 .band { background: var(--ink); color: #EFE8D9; }
 .band .wrap { padding-top: 26px; padding-bottom: 64px; }
@@ -207,25 +221,90 @@ h3, h4 { line-height: 1.25; letter-spacing: -.015em; }
   .sync { grid-template-columns: 1fr; gap: 24px; padding: 36px 0; }
 }
 @media (max-width: 620px) {
-  body { font-size: 1rem; }
+  html { scroll-padding-top: 76px; }
+  body { font-size: 1.0625rem; line-height: 1.55; }
   .wrap { padding-left: 18px; padding-right: 18px; }
-  .kop .wrap { gap: 10px 14px; min-height: 62px; }
-  .kop .btn { display: none; }
-  .brand { font-size: 1.4rem; } .brand svg { width: 31px; }
-  .taal { border: 0; padding-left: 0; }
-  .hero .wrap { padding-top: 30px; }
-  .hero-text p { flex-basis: 100%; }
-  .scene { margin-top: 12px; }
-  .app .pr img { aspect-ratio: 2 / 1 !important; }
-  .rooster { gap: 40px 0; }
-  .app, .g4 .app, .g5 .app:nth-child(-n+2) { grid-column: 1 / -1; }
-  .soorte { justify-content: flex-start; gap: 2px 20px; }
-  .sync svg { flex-basis: 92px; width: 92px; }
-  .stappe, .merk { grid-template-columns: 1fr; }
-  .aanhaling { grid-template-columns: 1fr; padding-top: 44px; padding-bottom: 44px; }
-  .aanhaling .pr { max-width: 356px; }
-  #apps, #pricing, .smal, .twee, .pas { padding-top: 64px; }
-  .groen, .sand { margin-top: 64px; }
+  h1 { font-size: clamp(1.75rem, 8.4vw, 2.3rem); }
+  h2 { font-size: clamp(1.6rem, 7.2vw, 1.95rem); }
+
+  .kop .wrap { gap: 12px; min-height: 60px; }
+  .brand { font-size: 1.35rem; gap: 8px; } .brand svg { width: 30px; }
+  .lank { display: none; } .kort { display: inline; }
+  .taal { border: 0; padding: 12px 6px; font-weight: 600; }
+  .kop .btn { padding: 11px 13px; }
+
+  /* Headline, buttons, drawing, then the paragraph */
+  .hero { display: flex; flex-direction: column; }
+  .hero .wrap, .hero-text { display: contents; }
+  .hero h1 { order: 1; padding: 24px 18px 0; }
+  .hero .acts { order: 2; padding: 18px 18px 0; display: grid; grid-template-columns: auto 1fr; gap: 10px; }
+  .hero .btn { padding: 13px 12px; text-align: center; }
+  .scene { display: none; }
+  .scene-foon { display: block; order: 3; margin-top: 8px; }
+  .hero-text p { order: 4; flex: none; padding: 26px 18px 30px; background: var(--paper); border-top: 2px solid var(--ink); }
+
+  .band .wrap { padding-top: 34px; padding-bottom: 38px; }
+  .soorte { display: none; }
+  .sync { padding: 0 0 28px; gap: 18px; }
+  .sync li { gap: 16px; }
+  .sync svg { flex-basis: 78px; width: 78px; }
+  .sync h3 { font-size: 1.1rem; margin-bottom: 1px; }
+  .feats { grid-template-columns: 1fr; gap: 18px; border-top: 1px solid #4A463F; padding-top: 24px; }
+
+  #apps, #pricing, .smal, .twee, .pas { padding-top: 56px; }
+  .groen, .sand { margin-top: 56px; }
+
+  /* The apps as a list: picture, name, tap to open */
+  .groep { margin-top: 38px; padding-top: 12px; }
+  .groep > h3 { font-size: 1.2rem; margin-bottom: 4px; }
+  .rooster { display: block; }
+  .app, .wyd { position: relative; display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 0 14px; align-items: center; padding: 12px 0; scroll-margin-top: 66px; }
+  .app + .app { border-top: 1px solid var(--line); }
+  .app .pr img { aspect-ratio: 4 / 3 !important; }
+  .app .tk { padding-right: 30px; }
+  .app h4, .wyd h4 { margin-top: 0; font-size: 1.2rem; gap: 2px 8px; }
+  .app h4 svg { width: 22px; height: 22px; }
+  .app .vir { font-size: .95rem; line-height: 1.35; }
+
+  .aanhaling { grid-template-columns: 1fr; padding-top: 38px; padding-bottom: 38px; }
+  .aanhaling .pr img { aspect-ratio: 16 / 9; }
+  .twee { gap: 22px; }
+  .lys > li { padding: 14px 0; }
+  .tale { grid-template-columns: 1fr 1fr; }
+  .groen .wrap { padding-top: 48px; padding-bottom: 48px; }
+  .stappe { grid-template-columns: 1fr; gap: 20px; margin-top: 28px; }
+  .stappe li { display: grid; grid-template-columns: 40px 1fr; padding-top: 12px; }
+  .stappe li::before { grid-row: 1 / 3; font-size: 2rem; }
+  .merk { grid-template-columns: 1fr; }
+  .pryse { gap: 14px; margin-top: 24px; } .pryse > div { padding: 20px; gap: 8px; }
+  .smal { padding-bottom: 56px; } .smal h2 { margin-bottom: 18px; }
+  .smal summary { padding: 16px 0; font-size: 1.08rem; }
+  .kontak .wrap { padding-top: 48px; padding-bottom: 48px; }
+  .kontak dl { margin-top: 22px; gap: 14px 18px; }
+  .kies span { padding: 11px 14px; }
+  .ander { display: block; } .ander span { display: block; margin-bottom: 6px; }
+  .ander input { width: 100%; padding: 12px; }
+  .kontak .acts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; } .kontak .btn { padding: 14px 8px; text-align: center; }
+  .voet .wrap { display: block; } .voet nav { margin: 8px 0 8px -12px; }
+}
+@media (max-width: 359px) { .kop .btn { display: none; } }
+/* Closed rows show picture and name only; a browser without :has() simply shows the text as well. */
+@supports selector(:has(a)) {
+  @media (max-width: 620px) {
+    .app:not(:has(details[open])) :is(.wat, .byvoeg) { display: none; }
+    .app details { margin: 0; font-size: 0; }
+    .app summary { position: static; min-height: 0; font-size: 0; gap: 0; }
+    .app summary::after { content: ""; position: absolute; inset: 0; }
+    .app summary:focus-visible { outline: 0; } .app summary:focus-visible::after { outline: 3px solid var(--roof); }
+    .app summary::before { position: absolute; right: 8px; top: 50%; width: 12px; height: 12px; margin-top: -10px; color: var(--leaf); transform: rotate(45deg); }
+    .app:has(details[open]) { display: block; padding-bottom: 22px; }
+    .app:has(details[open]) .pr img { aspect-ratio: 16 / 9 !important; }
+    .app:has(details[open]) h4 { margin-top: 14px; }
+    .app:has(details[open]) .tk { padding-right: 0; }
+    .app details[open] summary::before { top: 24px; right: 12px; width: 40px; height: 40px; margin: 0; border: 2px solid var(--ink); border-radius: 3px; transform: none; background: var(--paper) linear-gradient(var(--ink), var(--ink)) center / 16px 3px no-repeat; }
+    .app:has(details[open]) .pr { position: relative; }
+    .app details[open] summary::after { bottom: auto; height: 52vw; }
+  }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .links, .regs { animation: none; } }
-@media print { .kop { position: static; } .scene, .mnav { display: none; } }
+@media print { .kop { position: static; } .scene, .scene-foon, .mnav { display: none; } }
