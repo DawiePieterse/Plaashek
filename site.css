@@ -175,6 +175,8 @@ h3, h4 { line-height: 1.25; letter-spacing: -.015em; }
 .een { background: var(--sky); border-right: 2px solid var(--ink); }
 .maand { background: var(--leaf); color: #EAF1E4; }
 .maand h3, .maand h4 { color: #fff; }
+.ekstra { grid-column: 1 / -1; border-top: 2px solid var(--ink); }
+.ekstra svg { color: var(--leaf); }
 .paar { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 32px; }
 .deel { display: flex; gap: 16px; align-items: flex-start; }
 .deel svg { flex: 0 0 48px; width: 48px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
