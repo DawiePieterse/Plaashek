@@ -2,774 +2,387 @@
 <html lang="af">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="theme-color" content="#F4F1EA">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F6E3BD">
 <title>Plaashek — Plaasprogrammatuur vir boorde, troppe en pakhuise</title>
-<meta name="description" content="Plaasprogrammatuur wat die plaas van papier afhaal: vee, werkers en lone, oes, pakhuis, stoor, water, lande, diesel en krag. Werk sonder sein, in die veld.">
-<meta property="og:title" content="Plaashek — Plaasprogrammatuur vir boorde, troppe en pakhuise">
-<meta property="og:description" content="Vyftien programme wat die plaas van papier afhaal — weer, vee, werkers, oes, pakhuis, stoor, water, lande, diesel, krag, KI, jaareinde. Werk sonder sein, in die veld.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://plaashek.co.za/">
-<meta property="og:site_name" content="Plaashek">
-<meta property="og:image" content="https://plaashek.co.za/og-af.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Plaashek: minder papier, meer plaas. Plaasprogrammatuur wat sonder sein werk.">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://plaashek.co.za/og-af.jpg">
-<meta property="og:locale" content="af_ZA">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="canonical" href="https://plaashek.co.za/" />
-<link rel="alternate" hreflang="af" href="https://plaashek.co.za/" />
-<link rel="alternate" hreflang="en" href="https://plaashek.co.za/en.html" />
-<link rel="alternate" hreflang="x-default" href="https://plaashek.co.za/" />
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Plaashek","description":"Farm software for orchards, herds, packhouses, water, workshops, audits and labour. Offline-first progressive web apps built for South African farms.","url":"https://plaashek.co.za/","telephone":"+27834565646","areaServed":{"@type":"Country","name":"South Africa"},"availableLanguage":["af","en"],"knowsLanguage":["af","en"],"serviceType":"Agricultural software development","sameAs":["https://wa.me/27834565646"]}</script>
-
+<meta content="Plaasprogrammatuur wat die plaas van papier afhaal: vee, werkers en lone, oes, pakhuis, stoor, water, lande, diesel en krag. Werk sonder sein, in die veld." name="description"/>
+<meta content="Plaashek — Plaasprogrammatuur vir boorde, troppe en pakhuise" property="og:title"/>
+<meta content="Vyftien programme wat die plaas van papier afhaal — weer, vee, werkers, oes, pakhuis, stoor, water, lande, diesel, krag, KI, jaareinde. Werk sonder sein, in die veld." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://plaashek.co.za/" property="og:url"/>
+<meta content="Plaashek" property="og:site_name"/>
+<meta content="https://plaashek.co.za/og-af.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Plaashek: minder papier, meer plaas. Plaasprogrammatuur wat sonder sein werk." property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://plaashek.co.za/og-af.jpg" name="twitter:image"/>
+<meta content="af_ZA" property="og:locale"/>
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="favicon.png" rel="icon" sizes="64x64" type="image/png"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="https://plaashek.co.za/" rel="canonical"/>
+<link href="https://plaashek.co.za/" hreflang="af" rel="alternate"/>
+<link href="https://plaashek.co.za/en.html" hreflang="en" rel="alternate"/>
+<link href="https://plaashek.co.za/" hreflang="x-default" rel="alternate"/>
 <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-  /* Archivo from this site's own fonts/ folder (SIL Open Font License), so the page asks nothing of
-     another website: no visitor's address goes to Google, and there is nothing to ask consent for. */
-  @font-face { font-family: Archivo; font-style: normal; font-weight: 400 700; font-display: swap; src: url(fonts/archivo-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-  @font-face { font-family: Archivo; font-style: normal; font-weight: 400 700; font-display: swap; src: url(fonts/archivo-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-</style>
-<style>
-  *, *::before, *::after { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  /* The header is sticky, so a jump to #apps, #how, #faq… must stop short of it. Without this the
-     section's heading lands under the header: 73px tall on a desktop, 123px on a phone where it wraps
-     to two rows, 172px under 340px where it wraps to three. #how has no top padding, so there the whole
-     heading disappeared. The values track those three heights with a little room to spare. */
-  html { scroll-padding-top: 84px; }
-  @media (max-width: 520px) { html { scroll-padding-top: 134px; } }
-  @media (max-width: 340px) { html { scroll-padding-top: 184px; } }
-  body { margin: 0; background: #F4F1EA; color: #1E1C18; font-family: Archivo, "Helvetica Neue", Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; text-wrap: pretty; }
-  a { color: #3A5A32; text-decoration: none; }
-  a:hover { color: #A9552C; }
-  button { font-family: inherit; }
-  header nav a[href^="#"] { display: none; }
-  .mnav > summary::-webkit-details-marker { display: none; }
-  .mnav > summary::marker { content: ""; }
-  .mnav[open] > summary { border-color: #1E1C18; }
-  .mnav > div > a:last-child { border-bottom: 0; }
-  @media (max-width: 700px) {
-    header span[style*="font-size:26px"] { font-size: 22px; }
-    h1 { font-size: 2.05rem !important; line-height: 1.09 !important; letter-spacing: -0.022em !important; }
-    h2 { line-height: 1.14 !important; letter-spacing: -0.02em !important; }
-  }
-</style>
+<link rel="stylesheet" href="site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Plaashek","description":"Farm software for orchards, herds, packhouses, water, workshops, audits and labour. Offline-first progressive web apps built for South African farms.","url":"https://plaashek.co.za/","telephone":"+27834565646","areaServed":{"@type":"Country","name":"South Africa"},"availableLanguage":["af","en"],"knowsLanguage":["af","en"],"serviceType":"Agricultural software development","sameAs":["https://wa.me/27834565646"]}</script>
 <script src="site.js" defer></script>
-<style>
-.x1:hover{border-color:#1E1C18 !important;color:#1E1C18 !important}
-.x2:hover{background:#2C4626 !important;color:#FBF9F4 !important}
-.x3:hover{color:#3A5A32 !important}
-.x4:hover{color:#3A5A32 !important}
-.x5:hover{color:#3A5A32 !important}
-.x6:hover{color:#3A5A32 !important}
-.x7:hover{color:#3A5A32 !important}
-.x8:hover{color:#3A5A32 !important}
-.x9:hover{color:#3A5A32 !important}
-.x10:hover{background:#2C4626 !important;color:#FBF9F4 !important}
-.x11:hover{border-color:#1E1C18 !important;color:#1E1C18 !important}
-.x12:hover{background:#2C4626 !important;color:#FBF9F4 !important}
-.x13:hover{color:#3A5A32 !important}
-.x14:hover{color:#3A5A32 !important}
-.x15:hover{color:#3A5A32 !important}
-.x16:hover{color:#3A5A32 !important}
-.x17:hover{color:#3A5A32 !important}
-.x18:hover{background:#FFFFFF !important;color:#2C4626 !important}
-.x19:hover{border-color:#F4F1EA !important;color:#FFFFFF !important}
-.x20:hover{color:#FFFFFF !important}
-.x21:hover{color:#FFFFFF !important}
-.x22:hover{color:#E7E2D6 !important}
-html{-webkit-text-size-adjust:100%}
-img{max-width:100%}
-details>summary::-webkit-details-marker{display:none}
-details>summary{cursor:pointer;display:flex}
-#faq details>summary .fq::after{content:'+'}
-.x22{display:inline-block;padding:6px 0}
-.ander::placeholder{color:#D8E2D0;opacity:1}
-.ander:focus-visible{border-bottom-color:#F4F1EA !important;box-shadow:0 2px 0 #F4F1EA}
-#faq details[open]>summary .fq::after{content:'\2212'}
-</style>
 </head>
 <body>
-<div style="background:#F4F1EA;color:#1E1C18;font-family:Archivo,'Helvetica Neue',Helvetica,Arial,sans-serif">
-
-  <header style="position:sticky;top:0;z-index:50;background:rgba(244,241,234,0.93);backdrop-filter:blur(10px);border-bottom:1px solid #DED8CA">
-    <div style="max-width:1180px;margin:0 auto;padding:14px 24px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px">
-      <a href="#top" style="display:flex;align-items:center;gap:10px;color:#1E1C18;flex:0 0 auto">
-        <svg viewBox="0 0 34 32" style="width:36px;height:34px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5v24M31 5v24"></path><path d="M7 9h20M7 15.33h20M7 21.67h20M7 28h20"></path><path d="M7 9v19M27 9v19"></path><path d="M7 9l20 19M27 9L7 28"></path></svg>
-        <span style="font-size:26px;font-weight:700;letter-spacing:-0.02em">Plaashek</span>
-      </a>
-      <nav style="display:flex;flex-wrap:wrap;gap:14px 20px;margin-left:auto;align-items:center;justify-content:flex-end">
-        <a href="#apps" style="font-size:14px;font-weight:500;color:#1E1C18">Die programme</a>
-        <a href="#insight" style="font-size:14px;font-weight:500;color:#1E1C18">Insig</a>
-        <a href="#how" style="font-size:14px;font-weight:500;color:#1E1C18">Hoe ons werk</a>
-        <a href="#custom" style="font-size:14px;font-weight:500;color:#1E1C18">Pasgemaak</a>
-        <a href="en.html" style="display:flex;align-items:center;gap:7px;border:1px solid #C9C2B1;color:#605B52;font-size:12px;font-weight:600;letter-spacing:0.1em;padding:8px 12px" class="x1"><svg viewBox="0 0 18 12" style="width:20px;height:13px;display:block;flex:0 0 auto;overflow:hidden" aria-hidden="true"><rect width="18" height="12" fill="#012169"></rect><path d="M0 0l18 12M18 0L0 12" stroke="#FFFFFF" stroke-width="2.6"></path><path d="M0 0l18 12M18 0L0 12" stroke="#C8102E" stroke-width="1.3"></path><path d="M9 0v12M0 6h18" stroke="#FFFFFF" stroke-width="4"></path><path d="M9 0v12M0 6h18" stroke="#C8102E" stroke-width="2.2"></path></svg><span>EN</span></a>
-        <a href="https://wa.me/27834565646" target="_blank" rel="noopener" style="display:inline-block;background:#3A5A32;color:#FBF9F4;font-size:14px;font-weight:600;padding:10px 18px" class="x2">WhatsApp ons</a>
-        <details class="mnav" style="position:relative;flex:0 0 auto">
-          <summary aria-label="Kieslys" style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid #C9C2B1;cursor:pointer;list-style:none">
-            <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block" fill="none" stroke="#3A5A32" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7.5h16M4 12h16M4 16.5h16"></path></svg>
-          </summary>
-          <div style="position:absolute;top:calc(100% + 10px);right:0;z-index:60;min-width:240px;background:#FBF9F4;border:1px solid #DED8CA;padding:10px 18px 14px;box-shadow:0 14px 34px rgba(30,28,24,0.13)">
-          <a href="#apps" style="display:block;padding:13px 4px;font-size:16px;font-weight:500;color:#1E1C18;border-bottom:1px solid #E7E1D3" class="x3">Die programme</a>
-          <a href="#insight" style="display:block;padding:13px 4px;font-size:16px;font-weight:500;color:#1E1C18;border-bottom:1px solid #E7E1D3" class="x4">Insig</a>
-          <a href="#how" style="display:block;padding:13px 4px;font-size:16px;font-weight:500;color:#1E1C18;border-bottom:1px solid #E7E1D3" class="x5">Hoe ons werk</a>
-          <a href="#custom" style="display:block;padding:13px 4px;font-size:16px;font-weight:500;color:#1E1C18;border-bottom:1px solid #E7E1D3" class="x6">Pasgemaak</a>
-          <a href="#pricing" style="display:block;padding:13px 4px;font-size:16px;font-weight:500;color:#1E1C18;border-bottom:1px solid #E7E1D3" class="x7">Saamwerk</a>
-          <a href="#faq" style="display:block;padding:13px 4px;font-size:16px;font-weight:500;color:#1E1C18;border-bottom:1px solid #E7E1D3" class="x8">Vrae</a>
-          <a href="#contact" style="display:block;padding:13px 4px;font-size:16px;font-weight:500;color:#1E1C18;border-bottom:1px solid #E7E1D3" class="x9">Kontak</a>
-          </div>
-        </details>
-      </nav>
+  <a class="skip" href="#apps">Spring na die inhoud</a>
+  <header class="kop">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="Plaashek, tuisblad"><svg viewBox="0 0 34 32" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5v24M31 5v24M7 9h20M7 15.33h20M7 21.67h20M7 28h20M7 9v19M27 9v19M7 9l20 19M27 9L7 28"/></svg><span>Plaashek</span></a>
+      <nav class="wide"><a href="#apps">Die programme</a><a href="#insight">Insig</a><a href="#how">Hoe ons werk</a><a href="#custom">Pasgemaak</a><a href="#pricing">Saamwerk</a></nav>
+      <a class="taal" href="en.html" lang="en" hreflang="en">English</a>
+      <a class="btn small" href="https://wa.me/27834565646" target="_blank" rel="noopener noreferrer">WhatsApp ons</a>
+      <details class="mnav"><summary aria-label="Kieslys"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5h16M4 12h16M4 16.5h16"/></svg></summary><nav><a href="#apps">Die programme</a><a href="#insight">Insig</a><a href="#how">Hoe ons werk</a><a href="#custom">Pasgemaak</a><a href="#pricing">Saamwerk</a><a href="#faq">Vrae</a><a href="#contact">Kontak</a></nav></details>
     </div>
   </header>
 
-  <section id="top" style="max-width:1180px;margin:0 auto;padding:72px 24px 84px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:56px;align-items:center">
-    <div style="min-width:0">
-      <p style="margin:0 0 22px;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#605B52">Minder papier. Meer plaas.</p>
-      <h1 style="margin:0 0 24px;font-size:clamp(2.4rem,5.2vw,4.1rem);line-height:0.98;letter-spacing:-0.035em;font-weight:700">Elke plaas het 'n hek. Wat ook al agter joune is, ons het 'n program daarvoor.</h1>
-      <p style="margin:0 0 28px;font-size:clamp(1.05rem,1.6vw,1.25rem);line-height:1.5;color:#3A372F;max-width:52ch"><strong style="font-weight:600">Plaashek</strong> beteken die hek waar die werk begin en waar alles wat jy produseer uiteindelik uitgaan. Boorde, troppe, wingerde, pakhuise of iets waarvoor niemand nog programmatuur geskryf het nie: ons kom deur die hek, kyk hoe dit werklik werk, en bou wat dit laat werk.</p>
-      <ul style="margin:0 0 30px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px">
-        <li style="border:1px solid #C9C2B1;padding:7px 13px;font-size:13px;font-weight:500;color:#3A372F">Boorde</li>
-        <li style="border:1px solid #C9C2B1;padding:7px 13px;font-size:13px;font-weight:500;color:#3A372F">Vee</li>
-        <li style="border:1px solid #C9C2B1;padding:7px 13px;font-size:13px;font-weight:500;color:#3A372F">Wingerde</li>
-        <li style="border:1px solid #C9C2B1;padding:7px 13px;font-size:13px;font-weight:500;color:#3A372F">Pakhuise</li>
-        <li style="border:1px solid #C9C2B1;padding:7px 13px;font-size:13px;font-weight:500;color:#3A372F">Graan &amp; lande</li>
-        <li style="border:1px solid #C9C2B1;padding:7px 13px;font-size:13px;font-weight:500;color:#3A372F">Kontrakteurs</li>
-        <li style="border:1px solid #C9C2B1;padding:7px 13px;font-size:13px;font-weight:500;color:#3A372F">Besproeiing &amp; water</li>
-        <li style="border:1px solid #C9C2B1;padding:7px 13px;font-size:13px;font-weight:500;color:#3A372F">Kwekerye</li>
-        <li style="border:1px solid #C9C2B1;padding:7px 13px;font-size:13px;font-weight:500;color:#3A372F">Jou boerdery</li>
-      </ul>
-      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px">
-        <a href="https://wa.me/27834565646" target="_blank" rel="noopener" style="display:inline-block;background:#3A5A32;color:#FBF9F4;font-size:15px;font-weight:600;padding:15px 26px" class="x10">WhatsApp ons</a>
-        <a href="#apps" style="display:inline-block;color:#1E1C18;font-size:15px;font-weight:600;padding:15px 26px;border:1px solid #C9C2B1" class="x11">Sien die programme</a>
+  <main>
+  <section id="top" class="hero">
+    <div class="wrap">
+      <h1>Elke plaas het 'n hek. Wat ook al agter joune is, ons het 'n program daarvoor.</h1>
+      <div class="hero-text">
+        <p><strong>Plaashek</strong> beteken die hek waar die werk begin en waar alles wat jy produseer uiteindelik uitgaan. Boorde, troppe, wingerde, pakhuise of iets waarvoor niemand nog programmatuur geskryf het nie: ons kom deur die hek, kyk hoe dit werklik werk, en bou wat dit laat werk.</p>
+        <div class="acts"><a class="btn" href="https://wa.me/27834565646" target="_blank" rel="noopener noreferrer">WhatsApp ons</a><a class="btn line" href="#apps">Sien die programme</a></div>
       </div>
-      <ul style="margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:13px;font-weight:500;color:#605B52">
-        <li>Werk aflyn op die plaas</li>
-        <li>Geen app store nodig</li>
-        <li>Afrikaans &amp; Engels</li>
-      </ul>
     </div>
-    <div style="min-width:0;position:relative;aspect-ratio:4/5;background:#E8E3D6;border:1px solid #DED8CA">
-      <img src="photos/pcs-hero.webp" alt="Tekening van 'n oop plaashek met veld en doringbome daaragter" fetchpriority="high" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-    </div>
-  </section>
-
-  <section style="background:#201E1A;color:#F4F1EA">
-    <div style="max-width:1180px;margin:0 auto;padding:56px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:36px">
-      <div>
-        <p style="margin:0 0 10px;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#9C958A">Installeer vanaf 'n skakel</p>
-        <p style="margin:0;font-size:16px;line-height:1.5;color:#E7E2D6">Een skakel, een klik, en dit is op die tuisskerm soos enige ander program. Geen app-rekening, geen goedkeuring, niks om af te laai en na te jaag nie.</p>
-      </div>
-      <div>
-        <p style="margin:0 0 10px;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#9C958A">Aflyn eerste</p>
-        <p style="margin:0;font-size:16px;line-height:1.5;color:#E7E2D6">Werk waar daar glad nie sein is nie. Alles stoor eers op die foon en laai vanself op sodra jy weer dekking het.</p>
-      </div>
-      <div>
-        <p style="margin:0 0 10px;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#9C958A">Dadelik opgedateer</p>
-        <p style="margin:0;font-size:16px;line-height:1.5;color:#E7E2D6">Ons stel iets reg en elke foon het dit die volgende keer wat dit oopmaak. Niemand werk op verlede seisoen se weergawe nie.</p>
-      </div>
-      <div>
-        <p style="margin:0 0 10px;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#9C958A">Een bou, elke toestel</p>
-        <p style="margin:0;font-size:16px;line-height:1.5;color:#E7E2D6">Foon in die boord, tablet in die pakhuis, rekenaar in die kantoor: dieselfde program, dieselfde syfers, geen kopieë om te vergelyk nie.</p>
+    <div class="scene" id="toneel" tabindex="0" role="region" aria-label="Die plaas agter die hek: kies 'n plek om sy program te sien">
+      <div class="scene-in">
+      <img src="photos/plaas.svg" width="1600" height="590" alt="Tekening van 'n plaas agter 'n oop hek: windpomp en dam, boord, pakhuis, opstal, werkswinkel, silo's en 'n spilpunt oor die mielies, kraglyn en sonpanele, beeste, dieseltenk en 'n span werkers" fetchpriority="high">
+      <svg viewBox="0 90 1600 590" role="group" aria-label="Die plaas agter die hek: kies 'n plek om sy program te sien">
+        <g class="heining"><path d="M20 684V626M116 684V626M212 684V626M308 684V626M404 684V626M500 684V626M596 684V626M1070 684V626M1166 684V626M1262 684V626M1358 684V626M1454 684V626M1550 684V626M0 640H640M0 660H640M980 640H1600M980 660H1600"/></g>
+        <g transform="translate(646 540)"><g class="vlerk links"><path d="M0 0H158V128H0ZM0 32H158M0 64H158M0 96H158M0 0L158 128M158 0L0 128"/></g></g>
+        <g transform="translate(974 540)"><g class="vlerk regs"><g transform="scale(-1 1)"><path d="M0 0H158V128H0ZM0 32H158M0 64H158M0 96H158M0 0L158 128M158 0L0 128"/></g></g></g>
+        <path class="hekpaal" d="M640 690V512M980 690V512"/>
+        <a href="#m-weer"><rect x="1003" y="134" width="72" height="36" rx="3"/><text x="1039" y="158.5">Weer</text></a>
+        <a href="#m-water"><path class="paal" d="M100 194V206"/><rect x="58" y="158" width="83" height="36" rx="3"/><text x="100" y="182.5">Water</text></a>
+        <a href="#m-boord"><path class="paal" d="M330 344V372"/><rect x="288" y="308" width="83" height="36" rx="3"/><text x="330" y="332.5">Boord</text></a>
+        <a href="#m-pakhuis"><path class="paal" d="M640 300V318"/><rect x="588" y="264" width="104" height="36" rx="3"/><text x="640" y="288.5">Pakhuis</text></a>
+        <a href="#m-owner"><path class="paal" d="M796 270V290"/><rect x="744" y="234" width="104" height="36" rx="3"/><text x="796" y="258.5">Eienaar</text></a>
+        <a href="#m-werkswinkel"><path class="paal" d="M990 300V316"/><rect x="917" y="264" width="147" height="36" rx="3"/><text x="990" y="288.5">Werkswinkel</text></a>
+        <a href="#m-lande"><path class="paal" d="M1262 218V250"/><rect x="1220" y="182" width="83" height="36" rx="3"/><text x="1262" y="206.5">Lande</text></a>
+        <a href="#m-krag"><path class="paal" d="M1440 234V258"/><rect x="1404" y="198" width="72" height="36" rx="3"/><text x="1440" y="222.5">Krag</text></a>
+        <a href="#m-kudde"><path class="paal" d="M552 534V574"/><rect x="510" y="498" width="83" height="36" rx="3"/><text x="552" y="522.5">Kudde</text></a>
+        <a href="#m-diesel"><path class="paal" d="M1126 480V494"/><rect x="1079" y="444" width="94" height="36" rx="3"/><text x="1126" y="468.5">Diesel</text></a>
+        <a href="#m-span"><path class="paal" d="M1376 498V506"/><rect x="1324" y="462" width="104" height="36" rx="3"/><text x="1376" y="486.5">Werkers</text></a>
+      </svg>
       </div>
     </div>
   </section>
 
-  <section id="apps" style="max-width:1180px;margin:0 auto;padding:88px 24px 40px">
-    <p style="margin:0 0 18px;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#605B52">Die programme</p>
-    <h2 style="margin:0 0 20px;font-size:clamp(1.9rem,3.4vw,2.8rem);line-height:1.05;letter-spacing:-0.03em;font-weight:700;max-width:24ch">Die programme, een rekord van jou boerdery.</h2>
-    <p style="margin:0;font-size:1.05rem;line-height:1.55;color:#3A372F;max-width:58ch">Weer, Werkers en Veldnotas is by elke plaas in; die res kies jy, en begin waar die druk is. Elke program werk op dieselfde blokke, kampe, lande en mense, so die tweede een wat jy byvoeg ken reeds jou plaas.</p>
-  </section>
-
-  <section style="max-width:1180px;margin:0 auto;padding:0 24px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:28px">
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-owner.webp" alt="Boer met 'n tablet in 'n mielieland, 'n spilpunt agter hom" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"></path><path d="M7 20v-6M12 20V8M17 20v-9"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Eienaar</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Eienaars &amp; bestuurders</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Die kantoor se tuisblad, vir die eienaar en die bestuurder: elke program as 'n teël met sy syfer van vandag, die plaas se besonderhede en laaste faktuur, Plaashek se boodskappe, en agter elke teël daardie program se eie skerm.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Een aanmelding; eienaar, bestuurder of kyker sien wat hul rol toelaat</li>
-          <li>Elke program se skerm: syfers, grafieke, wat 'n besluit nodig het, verslae na Excel of PDF</li>
-          <li>Instellings per program, kantoorgebruikers, en 'n ouditspoor van elke verandering</li>
-          <li>Opleidingshandleidings per rol en per foonwerk; al jou data as CSV afgelaai wanneer jy wil</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-weer.webp" alt="Boer lees 'n reënmeter af met sy foon in die hand terwyl 'n donderstorm oor die berg trek" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Weer</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">By elke plaas</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Die plaas se eie weer: nou en die volgende 16 dae vir jou posisie, die reënrekord teen die langtermyngemiddeld, en rypnagte uitgelig. Jaar teen jaar op een grafiek, terug tot 1940.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Voorspelling, reën, wind en verdamping (ET0) vir die plaas se punt</li>
-          <li>Reënmeters en die seisoen teenoor die gemiddeld</li>
-          <li>Rypnagte uitgelig; die laaste voorspelling bly op die foon sonder sein</li>
-          <li>Die weer op elke rekord gestempel, in elke ander program</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-kudde.webp" alt="Trop beeste wei in die veld" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6.5h12v5.5a6 6 0 01-12 0z"></path><path d="M6 7.2L2.6 5.6c-.7 2 .3 3.6 3.4 4M18 7.2l3.4-1.6c.7 2-.3 3.6-3.4 4"></path><path d="M8.7 6.4C8.4 4.3 9 3.3 10 3M15.3 6.4c.3-2.1-.3-3.1-1.3-3.4"></path><path d="M9.5 15.5h5"></path><circle cx="9.6" cy="11" r=".9"></circle><circle cx="14.4" cy="11" r=".9"></circle></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Kudde</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Veeboere</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Elke dier by sy oormerk, en wat met hom gebeur: geboortes, wegings, behandelings, skuiwe tussen kampe, verkope en vrektes. Sonder sein by die drukgang vasgelê, met waar elke dier is, sy laaste gewig en sy onttrekkingstyd vir jou uitgewerk.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Dierregister by oormerk, met ouerskap en kalwings</li>
-          <li>Behandelings en onttrekkingstye; medisyne van Stoor se rak af</li>
-          <li>Weeg- en behandelsessies, oormerkskandering, hele kampe skuif</li>
-          <li>Beeste en skape elk hul eie skerm; bokke en varke volg</li>
-        </ul>
-        <div style="background:#F4F1EA;border:1px solid #E7E1D3;padding:16px 18px">
-          <p style="margin:0 0 4px;font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Opsionele byvoeging</p>
-          <p style="margin:0 0 10px;font-size:15px;line-height:1.5;color:#3A372F"><strong style="font-weight:700;color:#1E1C18">Melkery</strong> · Vir melkkuddes, gebou op dieselfde diere.</p>
-          <ul style="margin:0;padding:0 0 0 18px;display:flex;flex-direction:column;gap:6px;font-size:14px;color:#605B52">
-            <li>Melkstal en melktenk op die foon, met koeie onder onttrekking gemerk voordat hul melk die tenk bereik</li>
-            <li>Melkgehalte en die koper se staat teen jou eie vragte nagegaan</li>
-            <li>Teling, dragtigheidstoetse, opdroog en kalwergrootmaak</li>
-            <li>'n Oggendstaat per melkery in die inboks voordat die dag begin</li>
-          </ul>
-        </div>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-span.webp" alt="Voorman praat met 'n span werkers voor 'n trekker" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3"></circle><path d="M3.5 19.5a5.5 5.5 0 0111 0"></path><circle cx="17" cy="10" r="2.3"></circle><path d="M14.5 19.5a4.6 4.6 0 016 -4.4"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Werkers</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">By elke plaas</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Die werkerregister, die klok en die betaalstaat in een. Werkers klok in en uit met hul kaart op die span se foon, selfs sonder sein; die kantoor sien die week per werker en span, en die loonlopie vul homself uit die klok.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Kaartskanderings by die deur; 'n gemiste skandering reggestel met 'n rede op rekord</li>
-          <li>Oortyd, Sondae en vakansiedae apart; kontrakteurspanne buite die betaalstaat</li>
-          <li>Loonlopies weekliks, tweeweekliks of maandeliks; betaalstrokies, banklys en kontantlys</li>
-          <li>SARS en WVF (EMP201, IRP5-kodes); POPIA ingebou, tot by wie die betaalstaat mag sien</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-boord.webp" alt="Plukkers oes appels in 'n boord, met kratte op 'n wa" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4c0 9-5 13-11 13a5 5 0 01-.5-9.9C13 6.5 16 6 20 4z"></path><path d="M4 20c2.5-4.5 6-7.5 11-9.5"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Boord</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Boorde, wingerde &amp; tonnels</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Oes van die blok af: elke krat in die boord teenoor sy plukker getel met die QR-werkerskaart, by ontvangs nagetel, en betaal per krat of kg. Boord, wingerd, plantasie of tonnels: jou eie woorde, een program.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Kratte per plukker, blok en dag, selfs sonder sein</li>
-          <li>Ontvangs by die pakhuis of die vragmotor: getel waar betaal word</li>
-          <li>Blokke met kultivar, bome en hektaar; elke blok se water en veilige-plukdatum wanneer Water en Bespuitings aan is</li>
-          <li>Stukwerk betaal deur Werkers</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-pakhuis.webp" alt="Pakkers sorteer lemoene in 'n pakhuis langs 'n palet met 'n strepieskode" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l9-4 9 4v10l-9 4-9-4z"></path><path d="M3 8l9 4 9-4M12 12v10"></path><path d="M7.5 6l9 4"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Pakhuis</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Pakhuise</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Van gepluk tot op die vragmotor, vir enige gewas: inname en lotte, keuring, pak per verpakking en pakker, koelstoor met temperatuuralarms, inspeksie, versending en naspoor.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Agt stasies op die pakhuis se fone, elk sy eie skerm</li>
-          <li>Palette met strepieskode, afleweringsnotas en die uitvoerstel per mark</li>
-          <li>Koelkamers met alarms; die vrystellingstoets voor dit ry</li>
-          <li>Naspoor van blok tot palet, met 'n oefen-herroeping; verpakking uit Stoor</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-stoor.webp" alt="Plaasstoor met rakke vol kanne, sakke en dromme" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8l8-4 8 4v9l-8 4-8-4z"></path><path d="M4 8l8 4 8-4M12 12v9"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Stoor</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Die plaasstoor</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Medisyne, kunsmis, voer, chemie, saad, verpakking en onderdele. Wat ingekom het, wat aan wie uitgegaan het en waarvoor, en wat oor is, netjies genoeg vir 'n oudit.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Lotte en vervaldatums; wat eerste verval, gaan eerste uit</li>
-          <li>Verskaffers, fakture en koste per aflewering</li>
-          <li>Voorraadtellings en afskrywings met 'n rede; niks word ooit uitgevee nie</li>
-          <li>Een produklys met Bespuitings, Kudde se medisyne en Pakhuis se verpakking</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-notes.webp" alt="Boer en sy seun kyk na beeste in die veld; die boer wys iets uit" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"></path><path d="M14 3v4h4"></path><path d="M9 12h6M9 16h4"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Veldnotas</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Almal op die plaas</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">'n Notaboek vir die plaas, en die werk wat daaruit volg. Dikteer in Afrikaans of Engels, voeg foto's, 'n plek en etikette by. Dit word op die foon gestoor saam met die ligging en die weer, selfs sonder sein. Die eienaar se eie foon het geen kaart nodig nie.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Gedikteerde notas en foto's; die plek uit jou eie blokke, kampe en lande</li>
-          <li>Werklys: 'n aksie aan iemand gegee, op die foon afgeteken</li>
-          <li>Soek oor elke nota en seisoen</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-werkswinkel.webp" alt="Trekker met oop enjinkap in die plaas se werkswinkel" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.6 5.1a4.8 4.8 0 00-6.2 6.2l-7.1 7.1a2.2 2.2 0 003.1 3.1l7.1-7.1a4.8 4.8 0 006.2-6.2l-2.9 2.9-3-3z"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Werkswinkel</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Implemente &amp; voertuie</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Elke bakkie, trekker, implement, pomp en spilpunt in een bateregister: wat elkeen aan onderhoud nodig het en wanneer, wat gedoen is, wat ingegaan het en wat dit kos.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Instandhoudingsplan per masjien, op ure of kilometers</li>
-          <li>Werkkaarte, onderdele en koste; onklaarraking- en herstelgeskiedenis</li>
-          <li>Brandstof en meterlesings van die foon af, nooit 'n prys op die foon nie</li>
-          <li>Dieselfde masjienlys vir Lande, Water en Diesel</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-water.webp" alt="Besproeiing op 'n land, met 'n pomphuis en sonpanele" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5c3.5 4.2 5.5 7 5.5 9.5a5.5 5.5 0 01-11 0c0-2.5 2-5.3 5.5-9.5z"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Water</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Besproeiing &amp; boorgate</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Waar die water vandaan kom, hoeveel beweeg het, hoeveel van die toekenning gebruik is en hoeveel elke blok gekry het, sodat die waterverhaal 'n rekord is eerder as 'n argument.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Meters, damme en boorgate met 'n laagmerk; die Waterrondte op die foon</li>
-          <li>Toekenning per waterjaar, teen verlede jaar se patroon</li>
-          <li>Water per blok in m³ en mm langs die reën; kwaliteitstoetse met die lab se papier</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-bespuitings.webp" alt="Trekker met 'n spuit in 'n wingerd" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h4v4H9z"></path><path d="M11 7v3M6 10h10v3H6z"></path><path d="M8 16c0 1.2-.8 2-.8 3a.8.8 0 001.6 0c0-1-.8-1.8-.8-3zM12 16c0 1.2-.8 2-.8 3a.8.8 0 001.6 0c0-1-.8-1.8-.8-3zM16 16c0 1.2-.8 2-.8 3a.8.8 0 001.6 0c0-1-.8-1.8-.8-3z"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Bespuitings</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Spuitrekords</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Wat op 'n plek gesit is, gespuit, bemes, deur die fertigasie of met die hand: watter produk, hoeveel, deur wie, en wanneer dit weer veilig is om te pluk, soos 'n GlobalG.A.P.- of SIZA-oudit dit lees.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Een tenkmengsel oor verskeie blokke is een inskrywing</li>
-          <li>Onthoudingstydperk per rekord; Oes waarsku oor 'n blok wat nog wag</li>
-          <li>'n Opdrag uit die kantoor wys op die operateur se foon; met Stoor aan kom die produk van die rak af</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-lande.webp" alt="Trekker met 'n planter op 'n mielieland, silo's in die agtergrond" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20L9 6h6l6 14z"></path><path d="M6.5 15.5h11M8.5 11h7"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Lande</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Akkerbou</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Mielies, soja, sonneblom, droëbone, koring, kanola. Die plan vir 'n seisoen, die werk en sy koste, die oes tot by die silo en die verkoop teen SAFEX, aflyn en op een plek.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Lande uit 'n KML-lêer, seisoene, gewasplanne en 'n wisselboublad per land</li>
-          <li>Plant, spuit, bemes, bewerk, van die foon af; werkkaarte vir die operateur</li>
-          <li>Begroting per gewas per hektaar, werklike koste, bruto marge, gelykbreek-opbrengs</li>
-          <li>Reënmeters per land uit Weer; masjiene uit Werkswinkel; produkte uit Stoor</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-diesel.webp" alt="Man met 'n foon by die plaas se dieseltenk en pomp" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V5a2 2 0 012-2h6a2 2 0 012 2v16"></path><path d="M3 21h14"></path><path d="M8 7h4v4H8z"></path><path d="M15 9h2a2 2 0 012 2v5a1.5 1.5 0 003 0V9l-2.5-2.5"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Diesel</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Tenks &amp; SARS-terugbetaling</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Tenks, aflewerings, tap per masjien, voorraad en die masjiene se logboeke, en elke BTW-tydperk die SARS-dieselterugbetalingspak, gereed om op eFiling in te dien.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Aflewering van die foon af met die faktuur se foto; die kantoor sit die prys by</li>
-          <li>Tap per masjien en operateur; peilings en voorraadopnames sluit die boeke</li>
-          <li>'n Meterlesing wat nie klop nie, of verbruik buite die norm, word gevlag: gestoor, nooit geweier nie</li>
-          <li>Die eis volgens SARS se metode, 'n tekort na die volgende tydperk oorgedra</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-krag.webp" alt="Boer lees 'n kragmeter af langs sonpanele en 'n pomphuis" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L5 13.5h6L10 22l9-11.5h-6z"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Krag</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Elektrisiteit</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Wat krag die plaas kos en of die rekening reg is, waarheen dit gaan, die kragopwekkers en sonkrag, en die beurtkrag.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Eskom se tariewe elke jaar ingelaai; 'n munisipaliteit s'n uit sy Julie-skedule</li>
-          <li>Elke rekening herbereken en gevlag: verkeerde tarief, BTW, twee beramings, oor die NMD</li>
-          <li>Laste en meters; lesings met 'n foto van die foon af; koste per las en per hektaar</li>
-          <li>Beurtkragskedules, met die pompe in volgorde van belang</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-ki.webp" alt="Boer kyk nadenkend na 'n foon met 'n boodskap op die skerm" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"></path><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">KI · Vra Plaasj<span style="color:#C62828">a</span>p<span style="color:#C62828">i</span>e</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Kunsmatige intelligensie</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Vra jou plaas 'n vraag en kry 'n antwoord uit jou eie rekords: elke program gee sy syfers, en Claude lees hulle. 'n Oggendwaak oor elke program op elke plaas; voeg Plaasjapie op enige vlak by vir vrae, die geskrewe weekbrief en die betaalloop-toets.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Oggendwaak: wat aandag nodig het, oor elke program</li>
-          <li>Die geskrewe weekbrief per e-pos, elke getal teen jou rekords nagegaan</li>
-          <li>Vrae in gewone taal, met 'n skakel na die rekords agter die antwoord</li>
-          <li>Net die syfers vir jou vraag gaan na die taalmodel; niks word daarop geleer nie</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-jaareinde.webp" alt="Boer skud hand met sy rekenmeester oor 'n lessenaar met lêers" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4z"></path><path d="M4 10h16M8 3v4M16 3v4"></path><path d="M9 15l2 2 4-4"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Jaareinde</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Vir die rekenmeester</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Die rekenmeester se jaareindpak uit wat Plaashek reeds hou: een geïndekseerde zip met 'n indeks-PDF, 'n Excel-werkboek van skedules en elke dokument onder sy verwysing, sodat die finansiële state en die belastingopgawe vinniger en met minder vrae opgestel word.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Elke program gee sy jaar se skedules; 'n kontrolelys wys wat daar is en wat nog ontbreek</li>
-          <li>Tellings op jaareinde vooraf geskeduleer: die kudde, die stoor en die dieselpeil</li>
-          <li>Getalle stem eers, dan geld: kartonne, koppe, liters en voorraad teenoor die rekords</li>
-          <li>Nie boekhouding nie: die pak voer jou rekenmeester se Sage, Xero, Pastel of CaseWare</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-oudit.webp" alt="Vrou met 'n knipbord kontroleer bokse vrugte in 'n koelkamer" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v16H6z"></path><path d="M9.5 4V2.5h5V4"></path><path d="M9 12.5l2 2 4-4.5"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Oudit</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Voldoening</span><span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#A9552C;border:1px solid #A9552C;padding:2px 7px">Binnekort</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Ouditbewyse uit die rekords wat jy reeds hou. GlobalG.A.P., SIZA en kopervereistes saamgestel uit Boord, Pakhuis, Kudde, Stoor en Bespuitings in plaas van haastig opgegrawe.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Bewyse word outomaties versamel</li>
-          <li>Gapings uitgewys voor ouditweek</li>
-          <li>Uitvoer- en kopervereistes</li>
-        </ul>
-      </div>
-    </article>
-
-  </section>
-
-  <section id="languages" style="max-width:1180px;margin:0 auto;padding:88px 24px 0">
-    <div style="border-top:1px solid #DED8CA;padding-top:44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:44px">
-      <div style="min-width:0">
-        <p style="margin:0 0 18px;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#605B52">Tale</p>
-        <h2 style="margin:0 0 18px;font-size:clamp(1.8rem,3.2vw,2.5rem);line-height:1.06;letter-spacing:-0.03em;font-weight:700;max-width:20ch">Elke skerm in die taal van die mens wat dit gebruik.</h2>
-        <p style="margin:0;font-size:1rem;line-height:1.6;color:#3A372F;max-width:46ch">'n Plaas werk in meer as een taal, en Plaashek ook. Die kantoor werk in Afrikaans of Engels; die fone in die veld praat die taal van die span wat hulle dra. Dit beteken minder foute met vaslegging, vinniger opleiding en rekords wat jou mense vertrou.</p>
-      </div>
-      <div style="min-width:0;display:grid;gap:0">
-        <div style="padding:20px 0;border-top:1px solid #DED8CA">
-          <h3 style="margin:0 0 7px;font-size:1.05rem;font-weight:600">In die kantoor</h3>
-          <p style="margin:0;font-size:15px;line-height:1.55;color:#605B52">Eienaars, bestuurders en kantoorpersoneel werk in Afrikaans of Engels, met handleidings en opleidingsmateriaal in albei.</p>
-        </div>
-        <div style="padding:20px 0;border-top:1px solid #DED8CA">
-          <h3 style="margin:0 0 7px;font-size:1.05rem;font-weight:600">Op die fone</h3>
-          <p style="margin:0 0 14px;font-size:15px;line-height:1.55;color:#605B52">Ses tale vir die spanne in die veld, per plaas gekies:</p>
-          <ul style="margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px">
-            <li style="border:1px solid #DED8CA;background:#FBF9F4;padding:10px 14px;min-width:0"><span lang="af" style="display:block;font-size:15px;font-weight:600;color:#1E1C18">Afrikaans</span><span style="display:block;font-size:12px;color:#605B52;margin-top:2px">Kantoor en fone</span></li>
-            <li style="border:1px solid #DED8CA;background:#FBF9F4;padding:10px 14px;min-width:0"><span lang="en" style="display:block;font-size:15px;font-weight:600;color:#1E1C18">English</span><span style="display:block;font-size:12px;color:#605B52;margin-top:2px">Kantoor en fone</span></li>
-            <li style="border:1px solid #DED8CA;background:#FBF9F4;padding:10px 14px;min-width:0"><span lang="zu" style="display:block;font-size:15px;font-weight:600;color:#1E1C18">isiZulu</span><span style="display:block;font-size:12px;color:#605B52;margin-top:2px">Fone</span></li>
-            <li style="border:1px solid #DED8CA;background:#FBF9F4;padding:10px 14px;min-width:0"><span lang="xh" style="display:block;font-size:15px;font-weight:600;color:#1E1C18">isiXhosa</span><span style="display:block;font-size:12px;color:#605B52;margin-top:2px">Fone</span></li>
-            <li style="border:1px solid #DED8CA;background:#FBF9F4;padding:10px 14px;min-width:0"><span lang="st" style="display:block;font-size:15px;font-weight:600;color:#1E1C18">Sesotho</span><span style="display:block;font-size:12px;color:#605B52;margin-top:2px">Fone</span></li>
-            <li style="border:1px solid #DED8CA;background:#FBF9F4;padding:10px 14px;min-width:0"><span lang="pt" style="display:block;font-size:15px;font-weight:600;color:#1E1C18">Português</span><span style="display:block;font-size:12px;color:#605B52;margin-top:2px">Fone</span></li>
-          </ul>
-        </div>
-        <div style="padding:20px 0;border-top:1px solid #DED8CA;border-bottom:1px solid #DED8CA">
-          <h3 style="margin:0 0 7px;font-size:1.05rem;font-weight:600">Twee tale op een skerm</h3>
-          <p style="margin:0;font-size:15px;line-height:1.55;color:#605B52">'n Foon kan twee tale langs mekaar wys, soos Afrikaans met isiZulu, sodat die voorman en die span dieselfde skerm lees: <em>Teenwoordig / <span lang="zu">Ukhona</span></em>.</p>
-        </div>
-      </div>
+  <section class="band">
+    <div class="wrap">
+      <ul class="soorte"><li>Boorde</li><li>Vee</li><li>Wingerde</li><li>Pakhuise</li><li>Graan &amp; lande</li><li>Kontrakteurs</li><li>Besproeiing &amp; water</li><li>Kwekerye</li><li>Jou boerdery</li></ul>
+      <ol class="sync"><li><svg viewBox="0 0 128 100" aria-hidden="true"><rect x="34" y="8" width="52" height="88" rx="7" class="v"/><path d="M52 86h16"/><path d="M46 34h28M46 46h28M46 58h18"/><path class="ok" d="M50 72l6 6 13-13"/><path class="af" d="M98 30a26 26 0 0 1 22-9M103 42a14 14 0 0 1 12-6M96 48l28-34"/></svg><div><h3>In die blok, geen sein</h3><p>Die inskrywing word dadelik op die foon gestoor.</p></div></li><li><svg viewBox="0 0 128 100" aria-hidden="true"><rect x="34" y="8" width="52" height="88" rx="7" class="v"/><path d="M52 86h16"/><path class="ok" d="M60 66V32M47 44l13-13 13 13"/><path class="ok" d="M98 20a34 34 0 0 1 14 14M95 32a20 20 0 0 1 8 8M10 34a34 34 0 0 1 14-14M17 40a20 20 0 0 1 8-8"/></svg><div><h3>Sein kom terug</h3><p>Die foon laai vanself op, in volgorde.</p></div></li><li><svg viewBox="0 0 128 100" aria-hidden="true"><rect x="20" y="16" width="84" height="58" rx="5" class="v"/><path d="M8 88h108l-8-14H16z" class="v"/><path class="ok" d="M36 62V48M52 62V36M68 62V44M84 62V30"/></svg><div><h3>In die kantoor</h3><p>Dieselfde syfers op die skerm, sonder oortik.</p></div></li></ol>
+      <div class="feats"><div><h3>Installeer vanaf 'n skakel</h3><p>Een skakel, een klik, en dit is op die tuisskerm soos enige ander program. Geen app-rekening, geen goedkeuring, niks om af te laai en na te jaag nie.</p></div><div><h3>Aflyn eerste</h3><p>Werk waar daar glad nie sein is nie. Alles stoor eers op die foon en laai vanself op sodra jy weer dekking het.</p></div><div><h3>Dadelik opgedateer</h3><p>Ons stel iets reg en elke foon het dit die volgende keer wat dit oopmaak. Niemand werk op verlede seisoen se weergawe nie.</p></div><div><h3>Een bou, elke toestel</h3><p>Foon in die boord, tablet in die pakhuis, rekenaar in die kantoor: dieselfde program, dieselfde syfers, geen kopieë om te vergelyk nie.</p></div></div>
     </div>
   </section>
 
-  <section id="insight" style="max-width:1180px;margin:0 auto;padding:88px 24px">
-    <div style="border-top:1px solid #DED8CA;padding-top:44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:44px">
-      <div style="min-width:0">
-        <p style="margin:0 0 18px;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#605B52">Insig</p>
-        <h2 style="margin:0 0 18px;font-size:clamp(1.8rem,3.2vw,2.5rem);line-height:1.06;letter-spacing:-0.03em;font-weight:700;max-width:20ch">Rekords is die invoer. Besluite is die punt.</h2>
-        <p style="margin:0;font-size:1rem;line-height:1.6;color:#3A372F;max-width:46ch">Elke inskrywing wat jou span maak, behoort terug te kom as iets waarmee jy kan besluite neem — nie net nog 'n verslag wat wag dat iemand dit lees nie.</p>
-      </div>
-      <div style="min-width:0;display:grid;gap:0">
-        <div style="padding:20px 0;border-top:1px solid #DED8CA">
-          <h3 style="margin:0 0 7px;font-size:1.05rem;font-weight:600">Weerrisiko, voor dit jou geld kos</h3>
-          <p style="margin:0;font-size:15px;line-height:1.55;color:#605B52">Die voorspelling gelees teen jou spuitprogram, oesvenster en arbeidsplan, sodat jy Donderdag besluit eerder as om Maandag te verduidelik.</p>
-        </div>
-        <div style="padding:20px 0;border-top:1px solid #DED8CA">
-          <h3 style="margin:0 0 7px;font-size:1.05rem;font-weight:600">Tendense oor seisoene</h3>
-          <p style="margin:0;font-size:15px;line-height:1.55;color:#605B52">Wat elke jaar op dieselfde blok verkeerd loop, uitgewys uit jou eie notas — sonder om sigblaaie te gaan opgrawe.</p>
-        </div>
-        <div style="padding:20px 0;border-top:1px solid #DED8CA;border-bottom:1px solid #DED8CA">
-          <h3 style="margin:0 0 7px;font-size:1.05rem;font-weight:600">Naspeurbaarheid wat reeds klaar is</h3>
-          <p style="margin:0;font-size:15px;line-height:1.55;color:#605B52">Blok tot pallet, trop tot behandeling. Wanneer die ouditeur of die koper volgende maand vra, is die antwoord reeds in die stelsel.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="how" style="max-width:1180px;margin:0 auto;padding:0 24px 88px">
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:44px">
-      <div style="min-width:0">
-        <p style="margin:0 0 18px;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#605B52">Hoe ons werk</p>
-        <h2 style="margin:0 0 18px;font-size:clamp(1.8rem,3.2vw,2.5rem);line-height:1.06;letter-spacing:-0.03em;font-weight:700;max-width:18ch">Ons stap eers op die plaas.</h2>
-        <p style="margin:0;font-size:1rem;line-height:1.6;color:#3A372F;max-width:44ch">Programmatuur wat nie by jou mense se werkwyse pas nie, word teen week drie gelos. Daarom begin ons met tyd op die plaas, nie met 'n lys kenmerke nie.</p>
-      </div>
-      <div style="min-width:0;display:grid;gap:0">
-        <div style="display:grid;grid-template-columns:44px 1fr;gap:18px;padding:20px 0;border-top:1px solid #DED8CA">
-          <span style="font-size:13px;font-weight:600;color:#3A5A32;padding-top:3px">01</span>
-          <div>
-            <h3 style="margin:0 0 7px;font-size:1.05rem;font-weight:600">Tyd op die plaas</h3>
-            <p style="margin:0;font-size:15px;line-height:1.55;color:#605B52">Ons ry saam, kyk wat op watter klembord geskryf word, en vind waar die syfers werklik uitmekaar val.</p>
+  <section id="apps" class="wrap">
+    <div class="intro"><h2>Die programme, een rekord van jou boerdery.</h2><p>Weer, Werkers en Veldnotas is by elke plaas in; die res kies jy, en begin waar die druk is. Elke program werk op dieselfde blokke, kampe, lande en mense, so die tweede een wat jy byvoeg ken reeds jou plaas.</p></div>
+    <div class="groep g3">
+      <h3>By elke plaas in</h3>
+      <div class="rooster">
+        <article id="m-weer" class="app">
+          <div class="pr"><img src="photos/pcs-app-weer.webp" srcset="photos/pcs-app-weer-480.webp 480w, photos/pcs-app-weer.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Boer lees 'n reënmeter af met sy foon in die hand terwyl 'n donderstorm oor die berg trek" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg><span>Weer</span></h4>
+            
+            <p>Die plaas se eie weer: nou en die volgende 16 dae vir jou posisie, die reënrekord teen die langtermyngemiddeld, en rypnagte uitgelig. Jaar teen jaar op een grafiek, terug tot 1940.</p>
+            <details><summary>Wat dit doen<span class="vh">: Weer</span></summary><ul><li>Voorspelling, reën, wind en verdamping (ET0) vir die plaas se punt</li>
+<li>Reënmeters en die seisoen teenoor die gemiddeld</li>
+<li>Rypnagte uitgelig; die laaste voorspelling bly op die foon sonder sein</li>
+<li>Die weer op elke rekord gestempel, in elke ander program</li></ul></details>
+            
           </div>
-        </div>
-        <div style="display:grid;grid-template-columns:44px 1fr;gap:18px;padding:20px 0;border-top:1px solid #DED8CA">
-          <span style="font-size:13px;font-weight:600;color:#3A5A32;padding-top:3px">02</span>
-          <div>
-            <h3 style="margin:0 0 7px;font-size:1.05rem;font-weight:600">Opgestel met jou plaasdata</h3>
-            <p style="margin:0;font-size:15px;line-height:1.55;color:#605B52">Jou kampe, blokke, kultivars, spanne, lyne en spuitprogramme ingelaai — sodat dag een soos jou plaas lyk, nie soos 'n demo nie.</p>
+        </article>
+        <article id="m-span" class="app">
+          <div class="pr"><img src="photos/pcs-app-span.webp" srcset="photos/pcs-app-span-480.webp 480w, photos/pcs-app-span.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Voorman praat met 'n span werkers voor 'n trekker" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"></circle><path d="M3.5 19.5a5.5 5.5 0 0111 0"></path><circle cx="17" cy="10" r="2.3"></circle><path d="M14.5 19.5a4.6 4.6 0 016 -4.4"></path></svg><span>Werkers</span></h4>
+            
+            <p>Die werkerregister, die klok en die betaalstaat in een. Werkers klok in en uit met hul kaart op die span se foon, selfs sonder sein; die kantoor sien die week per werker en span, en die loonlopie vul homself uit die klok.</p>
+            <details><summary>Wat dit doen<span class="vh">: Werkers</span></summary><ul><li>Kaartskanderings by die deur; 'n gemiste skandering reggestel met 'n rede op rekord</li>
+<li>Oortyd, Sondae en vakansiedae apart; kontrakteurspanne buite die betaalstaat</li>
+<li>Loonlopies weekliks, tweeweekliks of maandeliks; betaalstrokies, banklys en kontantlys</li>
+<li>SARS en WVF (EMP201, IRP5-kodes); POPIA ingebou, tot by wie die betaalstaat mag sien</li></ul></details>
+            
           </div>
-        </div>
-        <div style="display:grid;grid-template-columns:44px 1fr;gap:18px;padding:20px 0;border-top:1px solid #DED8CA">
-          <span style="font-size:13px;font-weight:600;color:#3A5A32;padding-top:3px">03</span>
-          <div>
-            <h3 style="margin:0 0 7px;font-size:1.05rem;font-weight:600">Lei die mense op wat dit gebruik</h3>
-            <p style="margin:0;font-size:15px;line-height:1.55;color:#605B52">Op die fone wat hulle reeds dra, in Afrikaans of Engels, en op die fone ook in Portugees, isiZulu, isiXhosa of Sesotho, totdat dit tweede natuur is. Elke program kom met 'n volledige handleiding, opleidingsmateriaal en 'n vinnige verwysingsgids vir die mense wat net die een skerm nodig het.</p>
+        </article>
+        <article id="m-notes" class="app">
+          <div class="pr"><img src="photos/pcs-app-notes.webp" srcset="photos/pcs-app-notes-480.webp 480w, photos/pcs-app-notes.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Boer en sy seun kyk na beeste in die veld; die boer wys iets uit" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"></path><path d="M14 3v4h4"></path><path d="M9 12h6M9 16h4"></path></svg><span>Veldnotas</span></h4>
+            
+            <p>'n Notaboek vir die plaas, en die werk wat daaruit volg. Dikteer in Afrikaans of Engels, voeg foto's, 'n plek en etikette by. Dit word op die foon gestoor saam met die ligging en die weer, selfs sonder sein. Die eienaar se eie foon het geen kaart nodig nie.</p>
+            <details><summary>Wat dit doen<span class="vh">: Veldnotas</span></summary><ul><li>Gedikteerde notas en foto's; die plek uit jou eie blokke, kampe en lande</li>
+<li>Werklys: 'n aksie aan iemand gegee, op die foon afgeteken</li>
+<li>Soek oor elke nota en seisoen</li></ul></details>
+            
           </div>
-        </div>
-        <div style="display:grid;grid-template-columns:44px 1fr;gap:18px;padding:20px 0;border-top:1px solid #DED8CA;border-bottom:1px solid #DED8CA">
-          <span style="font-size:13px;font-weight:600;color:#3A5A32;padding-top:3px">04</span>
-          <div>
-            <h3 style="margin:0 0 7px;font-size:1.05rem;font-weight:600">Deurlopende ondersteuning</h3>
-            <p style="margin:0;font-size:15px;line-height:1.55;color:#605B52">Seisoensondersteuning op WhatsApp, en veranderinge soos die bedryf verander. Jy praat met die mense wat dit gebou het.</p>
+        </article>
+      </div>
+    </div>
+    <div class="groep g4">
+      <h3>Oes en gewas</h3>
+      <div class="rooster">
+        <article id="m-boord" class="app">
+          <div class="pr"><img src="photos/pcs-app-boord.webp" srcset="photos/pcs-app-boord-480.webp 480w, photos/pcs-app-boord.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Plukkers oes appels in 'n boord, met kratte op 'n wa" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4c0 9-5 13-11 13a5 5 0 01-.5-9.9C13 6.5 16 6 20 4z"></path><path d="M4 20c2.5-4.5 6-7.5 11-9.5"></path></svg><span>Boord</span></h4>
+            <p class="vir">Boorde, wingerde &amp; tonnels</p>
+            <p>Oes van die blok af: elke krat in die boord teenoor sy plukker getel met die QR-werkerskaart, by ontvangs nagetel, en betaal per krat of kg. Boord, wingerd, plantasie of tonnels: jou eie woorde, een program.</p>
+            <details><summary>Wat dit doen<span class="vh">: Boord</span></summary><ul><li>Kratte per plukker, blok en dag, selfs sonder sein</li>
+<li>Ontvangs by die pakhuis of die vragmotor: getel waar betaal word</li>
+<li>Blokke met kultivar, bome en hektaar; elke blok se water en veilige-plukdatum wanneer Water en Bespuitings aan is</li>
+<li>Stukwerk betaal deur Werkers</li></ul></details>
+            
           </div>
-        </div>
+        </article>
+        <article id="m-pakhuis" class="app">
+          <div class="pr"><img src="photos/pcs-app-pakhuis.webp" srcset="photos/pcs-app-pakhuis-480.webp 480w, photos/pcs-app-pakhuis.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Pakkers sorteer lemoene in 'n pakhuis langs 'n palet met 'n strepieskode" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l9-4 9 4v10l-9 4-9-4z"></path><path d="M3 8l9 4 9-4M12 12v10"></path><path d="M7.5 6l9 4"></path></svg><span>Pakhuis</span></h4>
+            <p class="vir">Pakhuise</p>
+            <p>Van gepluk tot op die vragmotor, vir enige gewas: inname en lotte, keuring, pak per verpakking en pakker, koelstoor met temperatuuralarms, inspeksie, versending en naspoor.</p>
+            <details><summary>Wat dit doen<span class="vh">: Pakhuis</span></summary><ul><li>Agt stasies op die pakhuis se fone, elk sy eie skerm</li>
+<li>Palette met strepieskode, afleweringsnotas en die uitvoerstel per mark</li>
+<li>Koelkamers met alarms; die vrystellingstoets voor dit ry</li>
+<li>Naspoor van blok tot palet, met 'n oefen-herroeping; verpakking uit Stoor</li></ul></details>
+            
+          </div>
+        </article>
+        <article id="m-bespuitings" class="app">
+          <div class="pr"><img src="photos/pcs-app-bespuitings.webp" srcset="photos/pcs-app-bespuitings-480.webp 480w, photos/pcs-app-bespuitings.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="529" alt="Trekker met 'n spuit in 'n wingerd" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h4v4H9z"></path><path d="M11 7v3M6 10h10v3H6z"></path><path d="M8 16c0 1.2-.8 2-.8 3a.8.8 0 001.6 0c0-1-.8-1.8-.8-3zM12 16c0 1.2-.8 2-.8 3a.8.8 0 001.6 0c0-1-.8-1.8-.8-3zM16 16c0 1.2-.8 2-.8 3a.8.8 0 001.6 0c0-1-.8-1.8-.8-3z"></path></svg><span>Bespuitings</span></h4>
+            <p class="vir">Spuitrekords</p>
+            <p>Wat op 'n plek gesit is, gespuit, bemes, deur die fertigasie of met die hand: watter produk, hoeveel, deur wie, en wanneer dit weer veilig is om te pluk, soos 'n GlobalG.A.P.- of SIZA-oudit dit lees.</p>
+            <details><summary>Wat dit doen<span class="vh">: Bespuitings</span></summary><ul><li>Een tenkmengsel oor verskeie blokke is een inskrywing</li>
+<li>Onthoudingstydperk per rekord; Oes waarsku oor 'n blok wat nog wag</li>
+<li>'n Opdrag uit die kantoor wys op die operateur se foon; met Stoor aan kom die produk van die rak af</li></ul></details>
+            
+          </div>
+        </article>
+        <article id="m-lande" class="app">
+          <div class="pr"><img src="photos/pcs-app-lande.webp" srcset="photos/pcs-app-lande-480.webp 480w, photos/pcs-app-lande.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Trekker met 'n planter op 'n mielieland, silo's in die agtergrond" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20L9 6h6l6 14z"></path><path d="M6.5 15.5h11M8.5 11h7"></path></svg><span>Lande</span></h4>
+            <p class="vir">Akkerbou</p>
+            <p>Mielies, soja, sonneblom, droëbone, koring, kanola. Die plan vir 'n seisoen, die werk en sy koste, die oes tot by die silo en die verkoop teen SAFEX, aflyn en op een plek.</p>
+            <details><summary>Wat dit doen<span class="vh">: Lande</span></summary><ul><li>Lande uit 'n KML-lêer, seisoene, gewasplanne en 'n wisselboublad per land</li>
+<li>Plant, spuit, bemes, bewerk, van die foon af; werkkaarte vir die operateur</li>
+<li>Begroting per gewas per hektaar, werklike koste, bruto marge, gelykbreek-opbrengs</li>
+<li>Reënmeters per land uit Weer; masjiene uit Werkswinkel; produkte uit Stoor</li></ul></details>
+            
+          </div>
+        </article>
+      </div>
+    </div>
+    <div class="groep g1">
+      <h3>Vee</h3>
+      <div class="rooster">
+        <article id="m-kudde" class="app wyd">
+          <div class="pr"><img src="photos/pcs-app-kudde.webp" srcset="photos/pcs-app-kudde-480.webp 480w, photos/pcs-app-kudde.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Trop beeste wei in die veld" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6.5h12v5.5a6 6 0 01-12 0z"></path><path d="M6 7.2L2.6 5.6c-.7 2 .3 3.6 3.4 4M18 7.2l3.4-1.6c.7 2-.3 3.6-3.4 4"></path><path d="M8.7 6.4C8.4 4.3 9 3.3 10 3M15.3 6.4c.3-2.1-.3-3.1-1.3-3.4"></path><path d="M9.5 15.5h5"></path><circle cx="9.6" cy="11" r=".9"></circle><circle cx="14.4" cy="11" r=".9"></circle></svg><span>Kudde</span></h4>
+            <p class="vir">Veeboere</p>
+            <p>Elke dier by sy oormerk, en wat met hom gebeur: geboortes, wegings, behandelings, skuiwe tussen kampe, verkope en vrektes. Sonder sein by die drukgang vasgelê, met waar elke dier is, sy laaste gewig en sy onttrekkingstyd vir jou uitgewerk.</p>
+            <details><summary>Wat dit doen<span class="vh">: Kudde</span></summary><ul><li>Dierregister by oormerk, met ouerskap en kalwings</li>
+<li>Behandelings en onttrekkingstye; medisyne van Stoor se rak af</li>
+<li>Weeg- en behandelsessies, oormerkskandering, hele kampe skuif</li>
+<li>Beeste en skape elk hul eie skerm; bokke en varke volg</li></ul></details>
+            <div class="byvoeg"><p class="vir">Opsionele byvoeging</p><p><strong>Melkery</strong> · Vir melkkuddes, gebou op dieselfde diere.</p><ul><li>Melkstal en melktenk op die foon, met koeie onder onttrekking gemerk voordat hul melk die tenk bereik</li>
+<li>Melkgehalte en die koper se staat teen jou eie vragte nagegaan</li>
+<li>Teling, dragtigheidstoetse, opdroog en kalwergrootmaak</li>
+<li>'n Oggendstaat per melkery in die inboks voordat die dag begin</li></ul></div>
+          </div>
+        </article>
+      </div>
+    </div>
+    <div class="groep g5">
+      <h3>Stoor, masjiene, water en energie</h3>
+      <div class="rooster">
+        <article id="m-stoor" class="app">
+          <div class="pr"><img src="photos/pcs-app-stoor.webp" srcset="photos/pcs-app-stoor-480.webp 480w, photos/pcs-app-stoor.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Plaasstoor met rakke vol kanne, sakke en dromme" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8l8-4 8 4v9l-8 4-8-4z"></path><path d="M4 8l8 4 8-4M12 12v9"></path></svg><span>Stoor</span></h4>
+            <p class="vir">Die plaasstoor</p>
+            <p>Medisyne, kunsmis, voer, chemie, saad, verpakking en onderdele. Wat ingekom het, wat aan wie uitgegaan het en waarvoor, en wat oor is, netjies genoeg vir 'n oudit.</p>
+            <details><summary>Wat dit doen<span class="vh">: Stoor</span></summary><ul><li>Lotte en vervaldatums; wat eerste verval, gaan eerste uit</li>
+<li>Verskaffers, fakture en koste per aflewering</li>
+<li>Voorraadtellings en afskrywings met 'n rede; niks word ooit uitgevee nie</li>
+<li>Een produklys met Bespuitings, Kudde se medisyne en Pakhuis se verpakking</li></ul></details>
+            
+          </div>
+        </article>
+        <article id="m-werkswinkel" class="app">
+          <div class="pr"><img src="photos/pcs-app-werkswinkel.webp" srcset="photos/pcs-app-werkswinkel-480.webp 480w, photos/pcs-app-werkswinkel.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Trekker met oop enjinkap in die plaas se werkswinkel" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.6 5.1a4.8 4.8 0 00-6.2 6.2l-7.1 7.1a2.2 2.2 0 003.1 3.1l7.1-7.1a4.8 4.8 0 006.2-6.2l-2.9 2.9-3-3z"></path></svg><span>Werkswinkel</span></h4>
+            <p class="vir">Implemente &amp; voertuie</p>
+            <p>Elke bakkie, trekker, implement, pomp en spilpunt in een bateregister: wat elkeen aan onderhoud nodig het en wanneer, wat gedoen is, wat ingegaan het en wat dit kos.</p>
+            <details><summary>Wat dit doen<span class="vh">: Werkswinkel</span></summary><ul><li>Instandhoudingsplan per masjien, op ure of kilometers</li>
+<li>Werkkaarte, onderdele en koste; onklaarraking- en herstelgeskiedenis</li>
+<li>Brandstof en meterlesings van die foon af, nooit 'n prys op die foon nie</li>
+<li>Dieselfde masjienlys vir Lande, Water en Diesel</li></ul></details>
+            
+          </div>
+        </article>
+        <article id="m-water" class="app">
+          <div class="pr"><img src="photos/pcs-app-water.webp" srcset="photos/pcs-app-water-480.webp 480w, photos/pcs-app-water.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Besproeiing op 'n land, met 'n pomphuis en sonpanele" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c3.5 4.2 5.5 7 5.5 9.5a5.5 5.5 0 01-11 0c0-2.5 2-5.3 5.5-9.5z"></path></svg><span>Water</span></h4>
+            <p class="vir">Besproeiing &amp; boorgate</p>
+            <p>Waar die water vandaan kom, hoeveel beweeg het, hoeveel van die toekenning gebruik is en hoeveel elke blok gekry het, sodat die waterverhaal 'n rekord is eerder as 'n argument.</p>
+            <details><summary>Wat dit doen<span class="vh">: Water</span></summary><ul><li>Meters, damme en boorgate met 'n laagmerk; die Waterrondte op die foon</li>
+<li>Toekenning per waterjaar, teen verlede jaar se patroon</li>
+<li>Water per blok in m³ en mm langs die reën; kwaliteitstoetse met die lab se papier</li></ul></details>
+            
+          </div>
+        </article>
+        <article id="m-diesel" class="app">
+          <div class="pr"><img src="photos/pcs-app-diesel.webp" srcset="photos/pcs-app-diesel-480.webp 480w, photos/pcs-app-diesel.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Man met 'n foon by die plaas se dieseltenk en pomp" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V5a2 2 0 012-2h6a2 2 0 012 2v16"></path><path d="M3 21h14"></path><path d="M8 7h4v4H8z"></path><path d="M15 9h2a2 2 0 012 2v5a1.5 1.5 0 003 0V9l-2.5-2.5"></path></svg><span>Diesel</span></h4>
+            <p class="vir">Tenks &amp; SARS-terugbetaling</p>
+            <p>Tenks, aflewerings, tap per masjien, voorraad en die masjiene se logboeke, en elke BTW-tydperk die SARS-dieselterugbetalingspak, gereed om op eFiling in te dien.</p>
+            <details><summary>Wat dit doen<span class="vh">: Diesel</span></summary><ul><li>Aflewering van die foon af met die faktuur se foto; die kantoor sit die prys by</li>
+<li>Tap per masjien en operateur; peilings en voorraadopnames sluit die boeke</li>
+<li>'n Meterlesing wat nie klop nie, of verbruik buite die norm, word gevlag: gestoor, nooit geweier nie</li>
+<li>Die eis volgens SARS se metode, 'n tekort na die volgende tydperk oorgedra</li></ul></details>
+            
+          </div>
+        </article>
+        <article id="m-krag" class="app">
+          <div class="pr"><img src="photos/pcs-app-krag.webp" srcset="photos/pcs-app-krag-480.webp 480w, photos/pcs-app-krag.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Boer lees 'n kragmeter af langs sonpanele en 'n pomphuis" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 13.5h6L10 22l9-11.5h-6z"></path></svg><span>Krag</span></h4>
+            <p class="vir">Elektrisiteit</p>
+            <p>Wat krag die plaas kos en of die rekening reg is, waarheen dit gaan, die kragopwekkers en sonkrag, en die beurtkrag.</p>
+            <details><summary>Wat dit doen<span class="vh">: Krag</span></summary><ul><li>Eskom se tariewe elke jaar ingelaai; 'n munisipaliteit s'n uit sy Julie-skedule</li>
+<li>Elke rekening herbereken en gevlag: verkeerde tarief, BTW, twee beramings, oor die NMD</li>
+<li>Laste en meters; lesings met 'n foto van die foon af; koste per las en per hektaar</li>
+<li>Beurtkragskedules, met die pompe in volgorde van belang</li></ul></details>
+            
+          </div>
+        </article>
+      </div>
+    </div>
+    <div class="groep g4">
+      <h3>Kantoor</h3>
+      <div class="rooster">
+        <article id="m-owner" class="app">
+          <div class="pr"><img src="photos/pcs-app-owner.webp" srcset="photos/pcs-app-owner-480.webp 480w, photos/pcs-app-owner.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Boer met 'n tablet in 'n mielieland, 'n spilpunt agter hom" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"></path><path d="M7 20v-6M12 20V8M17 20v-9"></path></svg><span>Eienaar</span></h4>
+            <p class="vir">Eienaars &amp; bestuurders</p>
+            <p>Die kantoor se tuisblad, vir die eienaar en die bestuurder: elke program as 'n teël met sy syfer van vandag, die plaas se besonderhede en laaste faktuur, Plaashek se boodskappe, en agter elke teël daardie program se eie skerm.</p>
+            <details><summary>Wat dit doen<span class="vh">: Eienaar</span></summary><ul><li>Een aanmelding; eienaar, bestuurder of kyker sien wat hul rol toelaat</li>
+<li>Elke program se skerm: syfers, grafieke, wat 'n besluit nodig het, verslae na Excel of PDF</li>
+<li>Instellings per program, kantoorgebruikers, en 'n ouditspoor van elke verandering</li>
+<li>Opleidingshandleidings per rol en per foonwerk; al jou data as CSV afgelaai wanneer jy wil</li></ul></details>
+            
+          </div>
+        </article>
+        <article id="m-jaareinde" class="app">
+          <div class="pr"><img src="photos/pcs-app-jaareinde.webp" srcset="photos/pcs-app-jaareinde-480.webp 480w, photos/pcs-app-jaareinde.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Boer skud hand met sy rekenmeester oor 'n lessenaar met lêers" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4z"></path><path d="M4 10h16M8 3v4M16 3v4"></path><path d="M9 15l2 2 4-4"></path></svg><span>Jaareinde</span></h4>
+            <p class="vir">Vir die rekenmeester</p>
+            <p>Die rekenmeester se jaareindpak uit wat Plaashek reeds hou: een geïndekseerde zip met 'n indeks-PDF, 'n Excel-werkboek van skedules en elke dokument onder sy verwysing, sodat die finansiële state en die belastingopgawe vinniger en met minder vrae opgestel word.</p>
+            <details><summary>Wat dit doen<span class="vh">: Jaareinde</span></summary><ul><li>Elke program gee sy jaar se skedules; 'n kontrolelys wys wat daar is en wat nog ontbreek</li>
+<li>Tellings op jaareinde vooraf geskeduleer: die kudde, die stoor en die dieselpeil</li>
+<li>Getalle stem eers, dan geld: kartonne, koppe, liters en voorraad teenoor die rekords</li>
+<li>Nie boekhouding nie: die pak voer jou rekenmeester se Sage, Xero, Pastel of CaseWare</li></ul></details>
+            
+          </div>
+        </article>
+        <article id="m-ki" class="app">
+          <div class="pr"><img src="photos/pcs-app-ki.webp" srcset="photos/pcs-app-ki-480.webp 480w, photos/pcs-app-ki.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Boer kyk nadenkend na 'n foon met 'n boodskap op die skerm" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"></path><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"></path></svg><span>KI · Vra Plaasj<span class="rooi">a</span>p<span class="rooi">i</span>e</span></h4>
+            <p class="vir">Kunsmatige intelligensie</p>
+            <p>Vra jou plaas 'n vraag en kry 'n antwoord uit jou eie rekords: elke program gee sy syfers, en Claude lees hulle. 'n Oggendwaak oor elke program op elke plaas; voeg Plaasjapie op enige vlak by vir vrae, die geskrewe weekbrief en die betaalloop-toets.</p>
+            <details><summary>Wat dit doen<span class="vh">: KI · Vra Plaasjapie</span></summary><ul><li>Oggendwaak: wat aandag nodig het, oor elke program</li>
+<li>Die geskrewe weekbrief per e-pos, elke getal teen jou rekords nagegaan</li>
+<li>Vrae in gewone taal, met 'n skakel na die rekords agter die antwoord</li>
+<li>Net die syfers vir jou vraag gaan na die taalmodel; niks word daarop geleer nie</li></ul></details>
+            
+          </div>
+        </article>
+        <article id="m-oudit" class="app">
+          <div class="pr"><img src="photos/pcs-app-oudit.webp" srcset="photos/pcs-app-oudit-480.webp 480w, photos/pcs-app-oudit.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Vrou met 'n knipbord kontroleer bokse vrugte in 'n koelkamer" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16H6z"></path><path d="M9.5 4V2.5h5V4"></path><path d="M9 12.5l2 2 4-4.5"></path></svg><span>Oudit</span><span class="soon">Binnekort</span></h4>
+            <p class="vir">Voldoening</p>
+            <p>Ouditbewyse uit die rekords wat jy reeds hou. GlobalG.A.P., SIZA en kopervereistes saamgestel uit Boord, Pakhuis, Kudde, Stoor en Bespuitings in plaas van haastig opgegrawe.</p>
+            <details><summary>Wat dit doen<span class="vh">: Oudit</span></summary><ul><li>Bewyse word outomaties versamel</li>
+<li>Gapings uitgewys voor ouditweek</li>
+<li>Uitvoer- en kopervereistes</li></ul></details>
+            
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <section id="custom" style="background:#EAE5D9;border-top:1px solid #DED8CA;border-bottom:1px solid #DED8CA">
-    <div style="max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))">
-      <div style="min-width:0;position:relative;min-height:420px;background:#DDD7C7">
-        <img src="photos/pcs-custom.webp" alt="Hande op 'n skootrekenaar met 'n oes-sigblad oop" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="min-width:0;padding:64px 24px;display:flex;flex-direction:column;justify-content:center;gap:20px">
-        <p style="margin:0;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#605B52">Pasgemaak</p>
-        <h2 style="margin:0;font-size:clamp(1.8rem,3.2vw,2.5rem);line-height:1.06;letter-spacing:-0.03em;font-weight:700;max-width:20ch">Wanneer die sigblad die besigheid geword het.</h2>
-        <p style="margin:0;font-size:1.05rem;line-height:1.6;color:#3A372F;max-width:48ch">Voerkraalrantsoene, kwekery-voorraadtellings, koelkamerbewegings, kontrakteurfakturering, inname vir 'n gewas wat niemand anders ondersteun nie — die rekords wat nooit by iemand se standaardstelsel pas nie. As dit in 'n werkboek leef wat net een persoon verstaan, en die plaas staan stil wanneer hulle weg is, moet dit 'n program wees.</p>
-        <ul style="margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px 24px;font-size:14px;color:#605B52">
-          <li>Bepaal in 'n vasteprys-ondersoek</li>
-          <li>Aflyn eerste gebou soos die res</li>
-          <li>Jou data bly joune, uitvoerbaar</li>
-          <li>Skakel met wat jy nou gebruik</li>
-        </ul>
-        <div>
-          <a href="#contact" style="display:inline-block;background:#3A5A32;color:#FBF9F4;font-size:15px;font-weight:600;padding:14px 24px;margin-top:6px" class="x12">Praat oor 'n stelsel</a>
-        </div>
-      </div>
-    </div>
+  <section id="languages" class="wrap twee"><div><h2>Elke skerm in die taal van die mens wat dit gebruik.</h2><p>'n Plaas werk in meer as een taal, en Plaashek ook. Die kantoor werk in Afrikaans of Engels; die fone in die veld praat die taal van die span wat hulle dra. Dit beteken minder foute met vaslegging, vinniger opleiding en rekords wat jou mense vertrou.</p></div><ul class="lys"><li><h3>In die kantoor</h3><p>Eienaars, bestuurders en kantoorpersoneel werk in Afrikaans of Engels, met handleidings en opleidingsmateriaal in albei.</p></li><li><h3>Op die fone</h3><p>Ses tale vir die spanne in die veld, per plaas gekies:</p><ul class="tale"><li><span lang="af">Afrikaans</span> <small>Kantoor en fone</small></li><li><span lang="en">English</span> <small>Kantoor en fone</small></li><li><span lang="zu">isiZulu</span> <small>Fone</small></li><li><span lang="xh">isiXhosa</span> <small>Fone</small></li><li><span lang="st">Sesotho</span> <small>Fone</small></li><li><span lang="pt">Português</span> <small>Fone</small></li></ul></li><li><h3>Twee tale op een skerm</h3><p>'n Foon kan twee tale langs mekaar wys, soos Afrikaans met isiZulu, sodat die voorman en die span dieselfde skerm lees: <em>Teenwoordig / <span lang="zu">Ukhona</span></em>.</p></li></ul></section>
+
+  <section id="insight" class="wrap twee"><div><h2>Rekords is die invoer. Besluite is die punt.</h2><p>Elke inskrywing wat jou span maak, behoort terug te kom as iets waarmee jy kan besluite neem — nie net nog 'n verslag wat wag dat iemand dit lees nie.</p></div><ul class="lys"><li><h3>Weerrisiko, voor dit jou geld kos</h3><p>Die voorspelling gelees teen jou spuitprogram, oesvenster en arbeidsplan, sodat jy Donderdag besluit eerder as om Maandag te verduidelik.</p></li><li><h3>Tendense oor seisoene</h3><p>Wat elke jaar op dieselfde blok verkeerd loop, uitgewys uit jou eie notas — sonder om sigblaaie te gaan opgrawe.</p></li><li><h3>Naspeurbaarheid wat reeds klaar is</h3><p>Blok tot pallet, trop tot behandeling. Wanneer die ouditeur of die koper volgende maand vra, is die antwoord reeds in die stelsel.</p></li></ul></section>
+
+  <section id="how" class="groen"><div class="wrap"><div class="intro"><h2>Ons stap eers op die plaas.</h2><p>Programmatuur wat nie by jou mense se werkwyse pas nie, word teen week drie gelos. Daarom begin ons met tyd op die plaas, nie met 'n lys kenmerke nie.</p></div><ol class="stappe"><li><h3>Tyd op die plaas</h3><p>Ons ry saam, kyk wat op watter klembord geskryf word, en vind waar die syfers werklik uitmekaar val.</p></li><li><h3>Opgestel met jou plaasdata</h3><p>Jou kampe, blokke, kultivars, spanne, lyne en spuitprogramme ingelaai — sodat dag een soos jou plaas lyk, nie soos 'n demo nie.</p></li><li><h3>Lei die mense op wat dit gebruik</h3><p>Op die fone wat hulle reeds dra, in Afrikaans of Engels, en op die fone ook in Portugees, isiZulu, isiXhosa of Sesotho, totdat dit tweede natuur is. Elke program kom met 'n volledige handleiding, opleidingsmateriaal en 'n vinnige verwysingsgids vir die mense wat net die een skerm nodig het.</p></li><li><h3>Deurlopende ondersteuning</h3><p>Seisoensondersteuning op WhatsApp, en veranderinge soos die bedryf verander. Jy praat met die mense wat dit gebou het.</p></li></ol></div></section>
+
+  <section id="custom" class="wrap pas">
+    <div class="pr"><img src="photos/pcs-custom.webp" srcset="photos/pcs-custom-480.webp 480w, photos/pcs-custom.webp 794w" sizes="(max-width:900px) 92vw, 560px" width="794" height="534" alt="Hande op 'n skootrekenaar met 'n oes-sigblad oop" loading="lazy" decoding="async"></div>
+    <div><h2>Wanneer die sigblad die besigheid geword het.</h2><p>Voerkraalrantsoene, kwekery-voorraadtellings, koelkamerbewegings, kontrakteurfakturering, inname vir 'n gewas wat niemand anders ondersteun nie — die rekords wat nooit by iemand se standaardstelsel pas nie. As dit in 'n werkboek leef wat net een persoon verstaan, en die plaas staan stil wanneer hulle weg is, moet dit 'n program wees.</p><ul class="merk"><li>Bepaal in 'n vasteprys-ondersoek</li>
+<li>Aflyn eerste gebou soos die res</li>
+<li>Jou data bly joune, uitvoerbaar</li>
+<li>Skakel met wat jy nou gebruik</li></ul><a class="btn" href="#contact">Praat oor 'n stelsel</a></div>
   </section>
 
-  
-  <section id="pricing" style="max-width:1180px;margin:0 auto;padding:88px 24px">
-    <p style="margin:0 0 18px;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#605B52">Saamwerk</p>
-    <h2 style="margin:0 0 40px;font-size:clamp(1.8rem,3.2vw,2.5rem);line-height:1.06;letter-spacing:-0.03em;font-weight:700;max-width:24ch">Drie maniere waarop plase by ons begin.</h2>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px">
-      <div style="background:#FBF9F4;border:1px solid #DED8CA;padding:30px;display:flex;flex-direction:column;gap:14px">
-        <h3 style="margin:0;font-size:1.2rem;font-weight:700">Een program</h3>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F;flex:1">Kies die een wat hierdie seisoen se grootste probleem oplos. Maandelikse lisensie per plaas, opstel en opleiding ingesluit.</p>
-        <p style="margin:0;font-size:13px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#3A5A32">Prys per plaas</p>
-      </div>
-      <div style="background:#201E1A;color:#F4F1EA;border:1px solid #201E1A;padding:30px;display:flex;flex-direction:column;gap:14px">
-        <h3 style="margin:0;font-size:1.2rem;font-weight:700">Kies wat jy nodig het</h3>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#E7E2D6;flex:1">Weer, Werkers en Veldnotas is in; kies die programme wat jou boerdery nog nodig het: oes, pakhuis, vee, stoor, water, bespuitings, lande, werkswinkel, diesel, krag, jaareinde, alles op een stel data. Beste waarde sodra meer as een persoon rekord hou.</p>
-        <p style="margin:0;font-size:13px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#C6BDA6">Gebundelde lisensie</p>
-      </div>
-      <div style="background:#FBF9F4;border:1px solid #DED8CA;padding:30px;display:flex;flex-direction:column;gap:14px">
-        <h3 style="margin:0;font-size:1.2rem;font-weight:700">Pasgemaakte stelsel</h3>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F;flex:1">Begin met 'n ondersoek, dan 'n vaste kwotasie vir die bou. Ondersteuning en veranderinge daarna op retainer.</p>
-        <p style="margin:0;font-size:13px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#3A5A32">Op kwotasie</p>
-      </div>
-    </div>
-    <p style="margin:22px 0 0;font-size:14px;color:#605B52;max-width:70ch">Pryse hang af van hektare, tropgrootte, pakhuis-deurset en hoeveel mense rekord hou. Stuur 'n boodskap en ons gee jou dieselfde week 'n syfer.</p>
-  </section>
-  
+  <section id="pricing" class="wrap"><h2>Drie maniere waarop plase by ons begin.</h2><div class="pryse"><div class=""><h3>Een program</h3><p>Kies die een wat hierdie seisoen se grootste probleem oplos. Maandelikse lisensie per plaas, opstel en opleiding ingesluit.</p><p class="wat">Prys per plaas</p></div><div class="mid"><h3>Kies wat jy nodig het</h3><p>Weer, Werkers en Veldnotas is in; kies die programme wat jou boerdery nog nodig het: oes, pakhuis, vee, stoor, water, bespuitings, lande, werkswinkel, diesel, krag, jaareinde, alles op een stel data. Beste waarde sodra meer as een persoon rekord hou.</p><p class="wat">Gebundelde lisensie</p></div><div class=""><h3>Pasgemaakte stelsel</h3><p>Begin met 'n ondersoek, dan 'n vaste kwotasie vir die bou. Ondersteuning en veranderinge daarna op retainer.</p><p class="wat">Op kwotasie</p></div></div><p class="nota">Pryse hang af van hektare, tropgrootte, pakhuis-deurset en hoeveel mense rekord hou. Stuur 'n boodskap en ons gee jou dieselfde week 'n syfer.</p></section>
 
-  <section style="background:#FBF9F4;border-top:1px solid #DED8CA;border-bottom:1px solid #DED8CA">
-    <div style="max-width:900px;margin:0 auto;padding:72px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px;align-items:center">
-      <blockquote style="margin:0;min-width:0">
-        <p style="margin:0 0 20px;font-size:clamp(1.25rem,2.4vw,1.7rem);line-height:1.35;letter-spacing:-0.02em;font-weight:500">“Elke karton litchi's wat ons uitvoer kan teruggespoor word na die blok en die span wat dit gepluk het. Die digitale programme het die papier uit die bedryf gehaal — die plukkers word op akkurate tellings betaal, en vir die eerste keer het ek regte data om mee te werk.”</p>
-        <footer style="font-size:14px;color:#605B52">Litchieboer, Mpumalanga</footer>
-      </blockquote>
-      <div style="min-width:0;justify-self:center;width:180px;height:180px;background:#E8E3D6;border:1px solid #DED8CA;position:relative">
-        <img src="photos/pcs-quote.webp" alt="Plukkers oes litchi's in 'n boord" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-    </div>
-  </section>
+  <section class="sand"><div class="wrap aanhaling">
+    <div class="pr"><img src="photos/pcs-quote.webp" width="356" height="240" alt="Plukkers oes litchi's in 'n boord" loading="lazy" decoding="async"></div>
+    <blockquote><p>“Elke karton litchi's wat ons uitvoer kan teruggespoor word na die blok en die span wat dit gepluk het. Die digitale programme het die papier uit die bedryf gehaal — die plukkers word op akkurate tellings betaal, en vir die eerste keer het ek regte data om mee te werk.”</p><footer>Litchieboer, Mpumalanga</footer></blockquote>
+  </div></section>
 
-  <section id="faq" style="max-width:820px;margin:0 auto;padding:88px 24px">
-    <p style="margin:0 0 18px;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#605B52">Vrae</p>
-    <h2 style="margin:0 0 36px;font-size:clamp(1.8rem,3.2vw,2.5rem);line-height:1.06;letter-spacing:-0.03em;font-weight:700">Die vrae wat ons altyd kry.</h2>
+  <section id="faq" class="wrap smal"><h2>Die vrae wat ons altyd kry.</h2>
+      <details open><summary>Wat presies is 'n PWA (Progressive Web App), in plaastaal?</summary><p>'n Program wat jy vanaf 'n skakel installeer in plaas van uit 'n app winkel. Jy stuur iemand 'n webadres, hulle maak dit een keer oop en tik "voeg by tuisskerm", en van daar af gedra dit hom soos enige ander program: sy eie ikoon op die tuisskerm, maak volskerm oop sonder blaaierbalke, werk sonder sein, en hou sy data op die foon. Jou mense het nie 'n Play Store of Apple ID nodig nie, hulle hoef nie 'n wagwoord vir 'n app-rekening te onthou nie, en niemand hoef 'n APK te installeer wat op WhatsApp aankom nie.</p><p>Die praktiese verskil wys wanneer iets moet verander. Ons stel 'n fout reg en elke foon op die plaas het dit die volgende keer wat dit oopmaak — geen opdatering om na te jaag nie, geen seisoenwerker wat drie weergawes agter is nie, en geen winkelhersiening wat 'n week lank in 'n ry wag terwyl jou oes aangaan nie. Dit beteken ook een bou bedien die voorman se Android, die pakhuis se tablet en die kantoor se rekenaar, in plaas van drie afsonderlike dinge om in stand te hou.</p></details>
+      <details><summary>Werk dit werklik waar daar geen ontvangs is nie?</summary><p>Ja — dit is juis hoekom dit so gebou is. Die program self en die data waarmee jou span werk lê op die foon, so dit maak oop en werk dieselfde of daar vier stawe sein of geen sein is nie. Inskrywings word eers op die foon geskryf en in 'n register gehou: kratgetalle, behandelings, foto's, stemnotas, alles. Die persoon wat vaslê sien dit dadelik gestoor, want dit ís gestoor — die sinkronisering is 'n aparte probleem wat die program self hanteer.</p><p>Wanneer die foon weer sein kry — by die skuur, by die hek, in die werf of op pad dorp toe — gaan die data in die agtergrond oplaai, in volgorde, sonder dat iemand 'n knoppie druk. As die battery pap word of die program halfpad deur 'n blok toemaak, gaan niks verlore nie; dit tel op waar dit gestop het. En omdat elke toestel sy eie data hou, oorskryf twee mense wat in verskillende dele van die plaas vaslê mekaar nooit nie: die rekords smelt saam wanneer albei weer dekking kry.</p></details>
+      <details><summary>Het my mense nuwe fone nodig?</summary><p>Byna nooit. Enige redelik onlangse Android-foon of iPhone loop dit, en dit sluit die intreevlak-fone in wat die meeste plaaswerkers werklik dra. Die programme is doelbewus lig gebou — klein aflaaie, min stoorplek, geen swaar grafika nie — want die foon in die veld is selde die nuutste op die plaas. Die koppelvlakke is ook vir daardie toestande ontwerp: groot knoppies wat deur handskoene werk, hoë kontras wat in volle son leesbaar bly, en skerms wat met een hand voltooi kan word terwyl jy met iets anders besig is.</p><p>As jy in elk geval toestelle vir die veld koop, sê ons vir jou waarna om te kyk — batterylewe bo spesifikasie, 'n skerm helder genoeg om saak te maak, 'n taai omhulsel eerder as 'n duur foon — en watter modelle stof, hitte en 'n lang dag agterop 'n bakkie op ander plase oorleef het. Daar is geen hardeware om by ons te koop nie; die raad is net deel daarvan om dit aan die gang te kry.</p></details>
+      <details><summary>Wie besit die data, en kan ek dit uitkry?</summary><p>Jy. Elke rekord wat jou mense vaslê behoort aan die plaas, nie aan ons nie. Dit word in jou plaas se eie installasie op 'n Suid-Afrikaanse bediener gehou, en niks word verkoop, met 'n derde party gedeel, of gebruik om iets buite jou eie bedryf te leer nie. Drie dinge stuur inligting na 'n KI-model: Plaasjapie stuur die syfers vir die vraag wat jy vra, en Diesel se faktuurlees stuur die foto van 'n faktuur, albei net nadat jy hulle aanskakel; en 'n gesproke veldnota word gestuur om as teks uitgeskryf te word. Niks daarvan word gebruik om die model te leer nie. Voer enige tyd na 'n Excel sigblad uit, op jou eie skedule, en as jy ooit weggaan neem jy die volle geskiedenis saam in 'n formaat wat jy sonder ons kan oopmaak. Geen uittreefooi, geen data wat vasgehou word, geen laaste-minuut onderhandeling nie. Ons verdien eerder die volgende seisoen as om jou vas te hou.</p><p>Aan die tegniese kant pas ons in by wat jy het. As daar reeds 'n bediener, 'n rekeningkundige pakket, 'n weegstelsel of 'n pakhuislyn met sy eie programmatuur is, werk ons daarnaas en skakel waar dit sin maak. As daar nog nie veel is nie, beveel ons aan wat werklik op ander plase gewerk het — rugsteun, konnektiwiteit, wie watter aanmelding hou — eerder as om vir jou infrastruktuur te verkoop wat jy nie nodig het nie.</p></details>
+      <details><summary>Hoe lank voordat ons dit gebruik?</summary><p>Vir die bestaande programme gewoonlik 'n week of twee. Week een is die plaasbesoek en opstel: ons laai jou blokke, kampe, kultivars, spanne, lyne en spuitprogramme, koppel die data wat jy reeds hou, en toets dit teen wat werklik op die grond is. Week twee is opleiding op die fone wat jou mense reeds dra, gevolg deur 'n lewendige lopie op regte werk — 'n dag se oes, 'n inname, 'n behandelingsronde — met ons byderhand om reg te stel wat nie pas nie. Daarna hou julle regtig rekord, en ons bly deur die eerste seisoen op WhatsApp beskikbaar.</p><p>'n Pasgemaakte stelsel hang af van omvang. Dit begin met 'n vasteprys-ondersoek van 'n week of twee, wat eindig in 'n geskrewe omvang en 'n vaste kwotasie — sodat jy die koste en die tydlyn ken voordat jy tot enigiets verbind. Klein oplossings is dikwels binne 'n maand lewendig; 'n stelsel wat oor die pakhuis en die kantoor strek neem langer, en ons sê dit eerder vooraf as halfpad deur.</p></details>
+      </section>
 
-    <div style="border-top:1px solid #DED8CA">
-      <details open="open"><summary style="width:100%;background:transparent;border:0;padding:22px 0;display:flex;gap:20px;align-items:baseline;text-align:left;cursor:pointer;color:#1E1C18;list-style:none" class="x13"><span style="flex:1;font-size:1.05rem;font-weight:600;line-height:1.4">Wat presies is 'n PWA (Progressive Web App), in plaastaal?</span><span class="fq" style="font-size:1.3rem;line-height:1;color:#3A5A32"></span></summary><p style="margin:0;padding:0 0 24px;max-width:64ch;font-size:15px;line-height:1.6;color:#3A372F">'n Program wat jy vanaf 'n skakel installeer in plaas van uit 'n app winkel. Jy stuur iemand 'n webadres, hulle maak dit een keer oop en tik "voeg by tuisskerm", en van daar af gedra dit hom soos enige ander program: sy eie ikoon op die tuisskerm, maak volskerm oop sonder blaaierbalke, werk sonder sein, en hou sy data op die foon. Jou mense het nie 'n Play Store of Apple ID nodig nie, hulle hoef nie 'n wagwoord vir 'n app-rekening te onthou nie, en niemand hoef 'n APK te installeer wat op WhatsApp aankom nie.<br><br>Die praktiese verskil wys wanneer iets moet verander. Ons stel 'n fout reg en elke foon op die plaas het dit die volgende keer wat dit oopmaak — geen opdatering om na te jaag nie, geen seisoenwerker wat drie weergawes agter is nie, en geen winkelhersiening wat 'n week lank in 'n ry wag terwyl jou oes aangaan nie. Dit beteken ook een bou bedien die voorman se Android, die pakhuis se tablet en die kantoor se rekenaar, in plaas van drie afsonderlike dinge om in stand te hou.</p></details>
-    </div>
-
-    <div style="border-top:1px solid #DED8CA">
-      <details><summary style="width:100%;background:transparent;border:0;padding:22px 0;display:flex;gap:20px;align-items:baseline;text-align:left;cursor:pointer;color:#1E1C18;list-style:none" class="x14"><span style="flex:1;font-size:1.05rem;font-weight:600;line-height:1.4">Werk dit werklik waar daar geen ontvangs is nie?</span><span class="fq" style="font-size:1.3rem;line-height:1;color:#3A5A32"></span></summary><p style="margin:0;padding:0 0 24px;max-width:64ch;font-size:15px;line-height:1.6;color:#3A372F">Ja — dit is juis hoekom dit so gebou is. Die program self en die data waarmee jou span werk lê op die foon, so dit maak oop en werk dieselfde of daar vier stawe sein of geen sein is nie. Inskrywings word eers op die foon geskryf en in 'n register gehou: kratgetalle, behandelings, foto's, stemnotas, alles. Die persoon wat vaslê sien dit dadelik gestoor, want dit ís gestoor — die sinkronisering is 'n aparte probleem wat die program self hanteer.<br><br>Wanneer die foon weer sein kry — by die skuur, by die hek, in die werf of op pad dorp toe — gaan die data in die agtergrond oplaai, in volgorde, sonder dat iemand 'n knoppie druk. As die battery pap word of die program halfpad deur 'n blok toemaak, gaan niks verlore nie; dit tel op waar dit gestop het. En omdat elke toestel sy eie data hou, oorskryf twee mense wat in verskillende dele van die plaas vaslê mekaar nooit nie: die rekords smelt saam wanneer albei weer dekking kry.</p></details>
-    </div>
-
-    <div style="border-top:1px solid #DED8CA">
-      <details><summary style="width:100%;background:transparent;border:0;padding:22px 0;display:flex;gap:20px;align-items:baseline;text-align:left;cursor:pointer;color:#1E1C18;list-style:none" class="x15"><span style="flex:1;font-size:1.05rem;font-weight:600;line-height:1.4">Het my mense nuwe fone nodig?</span><span class="fq" style="font-size:1.3rem;line-height:1;color:#3A5A32"></span></summary><p style="margin:0;padding:0 0 24px;max-width:64ch;font-size:15px;line-height:1.6;color:#3A372F">Byna nooit. Enige redelik onlangse Android-foon of iPhone loop dit, en dit sluit die intreevlak-fone in wat die meeste plaaswerkers werklik dra. Die programme is doelbewus lig gebou — klein aflaaie, min stoorplek, geen swaar grafika nie — want die foon in die veld is selde die nuutste op die plaas. Die koppelvlakke is ook vir daardie toestande ontwerp: groot knoppies wat deur handskoene werk, hoë kontras wat in volle son leesbaar bly, en skerms wat met een hand voltooi kan word terwyl jy met iets anders besig is.<br><br>As jy in elk geval toestelle vir die veld koop, sê ons vir jou waarna om te kyk — batterylewe bo spesifikasie, 'n skerm helder genoeg om saak te maak, 'n taai omhulsel eerder as 'n duur foon — en watter modelle stof, hitte en 'n lang dag agterop 'n bakkie op ander plase oorleef het. Daar is geen hardeware om by ons te koop nie; die raad is net deel daarvan om dit aan die gang te kry.</p></details>
-    </div>
-
-    <div style="border-top:1px solid #DED8CA">
-      <details><summary style="width:100%;background:transparent;border:0;padding:22px 0;display:flex;gap:20px;align-items:baseline;text-align:left;cursor:pointer;color:#1E1C18;list-style:none" class="x16"><span style="flex:1;font-size:1.05rem;font-weight:600;line-height:1.4">Wie besit die data, en kan ek dit uitkry?</span><span class="fq" style="font-size:1.3rem;line-height:1;color:#3A5A32"></span></summary><p style="margin:0;padding:0 0 24px;max-width:64ch;font-size:15px;line-height:1.6;color:#3A372F">Jy. Elke rekord wat jou mense vaslê behoort aan die plaas, nie aan ons nie. Dit word in jou plaas se eie installasie op 'n Suid-Afrikaanse bediener gehou, en niks word verkoop, met 'n derde party gedeel, of gebruik om iets buite jou eie bedryf te leer nie. Twee dinge stuur inligting na 'n KI-model, en net nadat jy hulle aanskakel: Plaasjapie stuur die syfers vir die vraag wat jy vra, en Diesel se faktuurlees stuur die foto van 'n faktuur. Nie een word gebruik om die model te leer nie. Voer enige tyd na 'n Excel sigblad uit, op jou eie skedule, en as jy ooit weggaan neem jy die volle geskiedenis saam in 'n formaat wat jy sonder ons kan oopmaak. Geen uittreefooi, geen data wat vasgehou word, geen laaste-minuut onderhandeling nie. Ons verdien eerder die volgende seisoen as om jou vas te hou.<br><br>Aan die tegniese kant pas ons in by wat jy het. As daar reeds 'n bediener, 'n rekeningkundige pakket, 'n weegstelsel of 'n pakhuislyn met sy eie programmatuur is, werk ons daarnaas en skakel waar dit sin maak. As daar nog nie veel is nie, beveel ons aan wat werklik op ander plase gewerk het — rugsteun, konnektiwiteit, wie watter aanmelding hou — eerder as om vir jou infrastruktuur te verkoop wat jy nie nodig het nie.</p></details>
-    </div>
-
-    <div style="border-top:1px solid #DED8CA;border-bottom:1px solid #DED8CA">
-      <details><summary style="width:100%;background:transparent;border:0;padding:22px 0;display:flex;gap:20px;align-items:baseline;text-align:left;cursor:pointer;color:#1E1C18;list-style:none" class="x17"><span style="flex:1;font-size:1.05rem;font-weight:600;line-height:1.4">Hoe lank voordat ons dit gebruik?</span><span class="fq" style="font-size:1.3rem;line-height:1;color:#3A5A32"></span></summary><p style="margin:0;padding:0 0 24px;max-width:64ch;font-size:15px;line-height:1.6;color:#3A372F">Vir die bestaande programme gewoonlik 'n week of twee. Week een is die plaasbesoek en opstel: ons laai jou blokke, kampe, kultivars, spanne, lyne en spuitprogramme, koppel die data wat jy reeds hou, en toets dit teen wat werklik op die grond is. Week twee is opleiding op die fone wat jou mense reeds dra, gevolg deur 'n lewendige lopie op regte werk — 'n dag se oes, 'n inname, 'n behandelingsronde — met ons byderhand om reg te stel wat nie pas nie. Daarna hou julle regtig rekord, en ons bly deur die eerste seisoen op WhatsApp beskikbaar.<br><br>'n Pasgemaakte stelsel hang af van omvang. Dit begin met 'n vasteprys-ondersoek van 'n week of twee, wat eindig in 'n geskrewe omvang en 'n vaste kwotasie — sodat jy die koste en die tydlyn ken voordat jy tot enigiets verbind. Klein oplossings is dikwels binne 'n maand lewendig; 'n stelsel wat oor die pakhuis en die kantoor strek neem langer, en ons sê dit eerder vooraf as halfpad deur.</p></details>
-    </div>
-  </section>
-
-
-  <section id="contact" style="background:#3A5A32;color:#F4F1EA">
-    <div style="max-width:1180px;margin:0 auto;padding:80px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:48px">
-      <div style="min-width:0">
-        <h2 style="margin:0 0 18px;font-size:clamp(1.9rem,3.4vw,2.7rem);line-height:1.05;letter-spacing:-0.03em;font-weight:700;max-width:20ch">Sê vir ons wat jou plaas steeds op papier skryf.</h2>
-        <p style="margin:0;font-size:1.05rem;line-height:1.6;color:#D8E2D0;max-width:46ch">'n Boodskap is genoeg om te begin. Ons vra 'n paar vrae, en as ons nie die regte oplossing is nie, sê ons so.</p>
-      </div>
-      <div style="min-width:0;display:flex;flex-direction:column;gap:22px">
-        <fieldset id="kies" data-hello="Hallo Plaashek. Ek stel belang in:" data-none="meer inligting" data-other="Ander" data-subject="Plaashek navraag" style="margin:0;padding:0;border:0;min-width:0">
-          <legend style="padding:0;margin:0 0 6px;font-size:11px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#CBD9C2">Waarin stel jy belang?</legend>
-          <p style="margin:0 0 14px;font-size:14px;color:#D8E2D0">Kies soveel as jy wil; dit gaan saam in jou boodskap.</p>
-          <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px 18px"><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Eienaar" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Eienaar</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Weer" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Weer</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Kudde" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Kudde</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Melkery" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Melkery</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Werkers" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Werkers</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Boord" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Boord</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Pakhuis" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Pakhuis</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Stoor" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Stoor</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Veldnotas" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Veldnotas</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Werkswinkel" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Werkswinkel</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Water" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Water</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Bespuitings" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Bespuitings</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Lande" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Lande</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Diesel" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Diesel</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Krag" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Krag</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="KI · Vra Plaasjapie" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">KI · Vra Plaasjapie</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Oudit (binnekort)" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Oudit (binnekort)</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Jaareinde" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Jaareinde</label></div>
-          <label style="display:flex;align-items:center;gap:10px;margin-top:14px;font-size:14px;color:#F4F1EA"><span style="flex:0 0 auto">Ander</span><input type="text" maxlength="200" class="ander" placeholder="Iets anders waarvoor jy 'n program soek" style="flex:1;min-width:0;background:transparent;border:0;border-bottom:1px solid rgba(244,241,234,0.45);color:#F4F1EA;font:inherit;font-size:14px;padding:6px 0;outline:0"></label>
+  <section id="contact" class="kontak">
+    <div class="wrap twee">
+      <div><h2>Sê vir ons wat jou plaas steeds op papier skryf.</h2><p>'n Boodskap is genoeg om te begin. Ons vra 'n paar vrae, en as ons nie die regte oplossing is nie, sê ons so.</p><dl><div><dt>Foon</dt><dd><a href="tel:+27834565646">+27 83 456 5646</a></dd></div><div><dt>E-pos</dt><dd><a href="mailto:info@plaashek.co.za">info@plaashek.co.za</a></dd></div><div><dt>Geleë in</dt><dd>Suid-Afrika</dd></div><div><dt>Ons werk in</dt><dd>Afrikaans &amp; Engels</dd></div></dl></div>
+      <div>
+        <fieldset id="kies" data-hello="Hallo Plaashek. Ek stel belang in:" data-none="meer inligting" data-other="Ander" data-subject="Plaashek navraag">
+          <legend>Waarin stel jy belang?</legend>
+          <p>Kies soveel as jy wil; dit gaan saam in jou boodskap.</p>
+          <div class="kies"><label><input type="checkbox" value="Eienaar"><span>Eienaar</span></label><label><input type="checkbox" value="Weer"><span>Weer</span></label><label><input type="checkbox" value="Kudde"><span>Kudde</span></label><label><input type="checkbox" value="Melkery"><span>Melkery</span></label><label><input type="checkbox" value="Werkers"><span>Werkers</span></label><label><input type="checkbox" value="Boord"><span>Boord</span></label><label><input type="checkbox" value="Pakhuis"><span>Pakhuis</span></label><label><input type="checkbox" value="Stoor"><span>Stoor</span></label><label><input type="checkbox" value="Veldnotas"><span>Veldnotas</span></label><label><input type="checkbox" value="Werkswinkel"><span>Werkswinkel</span></label><label><input type="checkbox" value="Water"><span>Water</span></label><label><input type="checkbox" value="Bespuitings"><span>Bespuitings</span></label><label><input type="checkbox" value="Lande"><span>Lande</span></label><label><input type="checkbox" value="Diesel"><span>Diesel</span></label><label><input type="checkbox" value="Krag"><span>Krag</span></label><label><input type="checkbox" value="KI · Vra Plaasjapie"><span>KI · Vra Plaasjapie</span></label><label><input type="checkbox" value="Oudit (binnekort)"><span>Oudit (binnekort)</span></label><label><input type="checkbox" value="Jaareinde"><span>Jaareinde</span></label></div>
+          <label class="ander"><span>Ander</span><input type="text" maxlength="200" autocomplete="off" placeholder="Iets anders waarvoor jy 'n program soek"></label>
         </fieldset>
-        <div style="display:flex;flex-wrap:wrap;gap:12px">
-          <a id="wa-kontak" href="https://wa.me/27834565646" target="_blank" rel="noopener" style="display:inline-block;background:#F4F1EA;color:#3A5A32;font-size:15px;font-weight:600;padding:15px 26px" class="x18">WhatsApp ons</a>
-          <a id="epos-kontak" href="mailto:info@plaashek.co.za?subject=Plaashek%20navraag" style="display:inline-block;border:1px solid rgba(244,241,234,0.45);color:#F4F1EA;font-size:15px;font-weight:600;padding:15px 26px" class="x19">Stuur 'n e-pos</a>
-        </div>
-        <dl style="margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px 24px;font-size:15px">
-          <div>
-            <dt style="font-size:11px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#CBD9C2;margin-bottom:6px">Foon</dt>
-            <dd style="margin:0"><a href="tel:+27834565646" style="color:#F4F1EA" class="x20">+27 83 456 5646</a></dd>
-          </div>
-          <div>
-            <dt style="font-size:11px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#CBD9C2;margin-bottom:6px">E-pos</dt>
-            <dd style="margin:0"><a href="mailto:info@plaashek.co.za" style="color:#F4F1EA;word-break:break-word" class="x21">info@plaashek.co.za</a></dd>
-          </div>
-          <div>
-            <dt style="font-size:11px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#CBD9C2;margin-bottom:6px">Geleë in</dt>
-            <dd style="margin:0;color:#F4F1EA">Suid-Afrika</dd>
-          </div>
-          <div>
-            <dt style="font-size:11px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#CBD9C2;margin-bottom:6px">Ons werk in</dt>
-            <dd style="margin:0;color:#F4F1EA">Afrikaans &amp; Engels</dd>
-          </div>
-        </dl>
+        <div class="acts"><a id="wa-kontak" class="btn lig" href="https://wa.me/27834565646" target="_blank" rel="noopener noreferrer">WhatsApp ons</a><a id="epos-kontak" class="btn line" href="mailto:info@plaashek.co.za?subject=Plaashek%20navraag">Stuur 'n e-pos</a></div>
       </div>
     </div>
   </section>
+  </main>
 
-  <footer style="background:#201E1A;color:#9C958A">
-    <div style="max-width:1180px;margin:0 auto;padding:36px 24px;display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;font-size:13px">
-      <span style="color:#E7E2D6;font-weight:600">Plaashek</span>
-      <span style="color:#E7E2D6">Minder papier. Meer plaas.</span>
-      <span>Eienaar · Weer · Kudde · Melkery · Werkers · Boord · Pakhuis · Stoor · Veldnotas · Werkswinkel · Water · Bespuitings · Lande · Diesel · Krag · KI · Jaareinde</span>
-      <a href="https://plaashek.co.za" style="color:#9C958A" class="x22">plaashek.co.za</a>
-      <a href="privaatheid.html" style="color:#9C958A" class="x22">Privaatheid</a>
-      <a href="voorwaardes.html" style="color:#9C958A" class="x22">Voorwaardes</a>
-      <span style="margin-left:auto">© 2026 · Gebou in Suid-Afrika</span>
-    </div>
-  </footer>
-
-</div>
+  <footer class="voet"><div class="wrap">
+    <p><strong>Plaashek</strong> Minder papier. Meer plaas.</p>
+    <nav><a href="privaatheid.html">Privaatheid</a><a href="voorwaardes.html">Voorwaardes</a></nav>
+    <p>Plaashek Platform (Pty) Ltd, Reg. nr. 2026/980237/07<br>© 2026 Gebou in Suid-Afrika</p>
+  </div></footer>
 </body>
 </html>

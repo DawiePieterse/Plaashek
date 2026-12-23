@@ -1,0 +1,5 @@
+# Found a security problem in this site or in a Plaashek app? Please tell us first.
+Contact: mailto:info@plaashek.co.za
+Expires: 2027-12-20T00:00:00.000Z
+Preferred-Languages: af, en
+Canonical: https://plaashek.co.za/.well-known/security.txt
