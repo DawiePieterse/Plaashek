@@ -138,6 +138,7 @@ h3, h4 { line-height: 1.25; letter-spacing: -.015em; }
 .app li::before { content: ""; position: absolute; left: 1px; top: 1.05em; width: 9px; height: 3px; background: var(--veld); }
 .wyd { grid-column: 1 / -1; display: grid; grid-template-columns: 1.15fr 1fr; gap: 0 40px; align-items: start; }
 .wyd h4 { margin-top: 0; }
+@media (min-width: 621px) { .wyd + .wyd { margin-top: 12px; } }
 .byvoeg { margin-top: 14px; background: #FBF0D8; border-left: 5px solid var(--veld); padding: 16px 20px; }
 .byvoeg p { margin-top: 0; }
 
