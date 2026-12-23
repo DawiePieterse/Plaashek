@@ -100,7 +100,11 @@ h3, h4 { line-height: 1.25; letter-spacing: -.015em; }
 .sync svg { flex: 0 0 116px; width: 116px; fill: none; stroke: var(--sky); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .sync .v { fill: #37332C; }
 .sync .ok { stroke: #8CC57F; stroke-width: 4.5; }
-.sync .af { stroke: #F0885E; }
+.sync .dof, .sync .sein { stroke-width: 5; }
+.sync .dof { stroke: #8B8475; } .sync .dof circle { fill: #8B8475; stroke: none; }
+.sync .sein { stroke: #8CC57F; } .sync .sein circle { fill: #8CC57F; stroke: none; }
+.sync .gaping { stroke: var(--ink); stroke-width: 11; }
+.sync .af { stroke: #F0885E; stroke-width: 5.5; }
 .sync h3 { font-size: 1.2rem; color: #fff; margin-bottom: 4px; }
 .sync p { font-size: 1rem; line-height: 1.45; }
 .feats { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 28px 36px; }
@@ -247,7 +251,7 @@ h3, h4 { line-height: 1.25; letter-spacing: -.015em; }
   .soorte { display: none; }
   .sync { padding: 0 0 28px; gap: 18px; }
   .sync li { gap: 16px; }
-  .sync svg { flex-basis: 78px; width: 78px; }
+  .sync svg { flex-basis: 92px; width: 92px; }
   .sync h3 { font-size: 1.1rem; margin-bottom: 1px; }
   .feats { grid-template-columns: 1fr; gap: 18px; border-top: 1px solid #4A463F; padding-top: 24px; }
 
