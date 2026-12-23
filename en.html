@@ -2,774 +2,387 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="theme-color" content="#F4F1EA">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F6E3BD">
 <title>Plaashek — Farm software for orchards, herds and packhouses</title>
-<meta name="description" content="Farm software that takes the farm off paper: livestock, workers and payroll, harvest, packhouse, store, water, crops, diesel and electricity. Works offline.">
-<meta property="og:title" content="Plaashek — Farm software for orchards, herds and packhouses" />
-<meta property="og:description" content="Fifteen apps that take the farm off paper — weather, livestock, workers, harvest, packhouse, store, water, field crops, diesel, electricity, AI, year-end. Built to work offline, in the field." />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://plaashek.co.za/en.html" />
-<meta property="og:site_name" content="Plaashek">
-<meta property="og:image" content="https://plaashek.co.za/og-en.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Plaashek: less paper, more farm. Farm software that works offline.">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://plaashek.co.za/og-en.jpg">
-<meta property="og:locale" content="en_ZA" />
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="canonical" href="https://plaashek.co.za/en.html" />
-<link rel="alternate" hreflang="af" href="https://plaashek.co.za/" />
-<link rel="alternate" hreflang="en" href="https://plaashek.co.za/en.html" />
-<link rel="alternate" hreflang="x-default" href="https://plaashek.co.za/" />
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Plaashek","description":"Farm software for orchards, herds, packhouses, water, workshops, audits and labour. Offline-first progressive web apps built for South African farms.","url":"https://plaashek.co.za/","telephone":"+27834565646","areaServed":{"@type":"Country","name":"South Africa"},"availableLanguage":["af","en"],"knowsLanguage":["af","en"],"serviceType":"Agricultural software development","sameAs":["https://wa.me/27834565646"]}</script>
-
+<meta content="Farm software that takes the farm off paper: livestock, workers and payroll, harvest, packhouse, store, water, crops, diesel and electricity. Works offline." name="description"/>
+<meta content="Plaashek — Farm software for orchards, herds and packhouses" property="og:title"/>
+<meta content="Fifteen apps that take the farm off paper — weather, livestock, workers, harvest, packhouse, store, water, field crops, diesel, electricity, AI, year-end. Built to work offline, in the field." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://plaashek.co.za/en.html" property="og:url"/>
+<meta content="Plaashek" property="og:site_name"/>
+<meta content="https://plaashek.co.za/og-en.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Plaashek: less paper, more farm. Farm software that works offline." property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://plaashek.co.za/og-en.jpg" name="twitter:image"/>
+<meta content="en_ZA" property="og:locale"/>
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="favicon.png" rel="icon" sizes="64x64" type="image/png"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="https://plaashek.co.za/en.html" rel="canonical"/>
+<link href="https://plaashek.co.za/" hreflang="af" rel="alternate"/>
+<link href="https://plaashek.co.za/en.html" hreflang="en" rel="alternate"/>
+<link href="https://plaashek.co.za/" hreflang="x-default" rel="alternate"/>
 <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-  /* Archivo from this site's own fonts/ folder (SIL Open Font License), so the page asks nothing of
-     another website: no visitor's address goes to Google, and there is nothing to ask consent for. */
-  @font-face { font-family: Archivo; font-style: normal; font-weight: 400 700; font-display: swap; src: url(fonts/archivo-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-  @font-face { font-family: Archivo; font-style: normal; font-weight: 400 700; font-display: swap; src: url(fonts/archivo-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-</style>
-<style>
-  *, *::before, *::after { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  /* The header is sticky, so a jump to #apps, #how, #faq… must stop short of it. Without this the
-     section's heading lands under the header: 73px tall on a desktop, 123px on a phone where it wraps
-     to two rows, 172px under 340px where it wraps to three. #how has no top padding, so there the whole
-     heading disappeared. The values track those three heights with a little room to spare. */
-  html { scroll-padding-top: 84px; }
-  @media (max-width: 520px) { html { scroll-padding-top: 134px; } }
-  @media (max-width: 340px) { html { scroll-padding-top: 184px; } }
-  body { margin: 0; background: #F4F1EA; color: #1E1C18; font-family: Archivo, "Helvetica Neue", Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; text-wrap: pretty; }
-  a { color: #3A5A32; text-decoration: none; }
-  a:hover { color: #A9552C; }
-  button { font-family: inherit; }
-  header nav a[href^="#"] { display: none; }
-  .mnav > summary::-webkit-details-marker { display: none; }
-  .mnav > summary::marker { content: ""; }
-  .mnav[open] > summary { border-color: #1E1C18; }
-  .mnav > div > a:last-child { border-bottom: 0; }
-  @media (max-width: 700px) {
-    header span[style*="font-size:26px"] { font-size: 22px; }
-    h1 { font-size: 2.05rem !important; line-height: 1.09 !important; letter-spacing: -0.022em !important; }
-    h2 { line-height: 1.14 !important; letter-spacing: -0.02em !important; }
-  }
-</style>
+<link rel="stylesheet" href="site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Plaashek","description":"Farm software for orchards, herds, packhouses, water, workshops, audits and labour. Offline-first progressive web apps built for South African farms.","url":"https://plaashek.co.za/","telephone":"+27834565646","areaServed":{"@type":"Country","name":"South Africa"},"availableLanguage":["af","en"],"knowsLanguage":["af","en"],"serviceType":"Agricultural software development","sameAs":["https://wa.me/27834565646"]}</script>
 <script src="site.js" defer></script>
-<style>
-.x1:hover{border-color:#1E1C18 !important;color:#1E1C18 !important}
-.x2:hover{background:#2C4626 !important;color:#FBF9F4 !important}
-.x3:hover{color:#3A5A32 !important}
-.x4:hover{color:#3A5A32 !important}
-.x5:hover{color:#3A5A32 !important}
-.x6:hover{color:#3A5A32 !important}
-.x7:hover{color:#3A5A32 !important}
-.x8:hover{color:#3A5A32 !important}
-.x9:hover{color:#3A5A32 !important}
-.x10:hover{background:#2C4626 !important;color:#FBF9F4 !important}
-.x11:hover{border-color:#1E1C18 !important;color:#1E1C18 !important}
-.x12:hover{background:#2C4626 !important;color:#FBF9F4 !important}
-.x13:hover{color:#3A5A32 !important}
-.x14:hover{color:#3A5A32 !important}
-.x15:hover{color:#3A5A32 !important}
-.x16:hover{color:#3A5A32 !important}
-.x17:hover{color:#3A5A32 !important}
-.x18:hover{background:#FFFFFF !important;color:#2C4626 !important}
-.x19:hover{border-color:#F4F1EA !important;color:#FFFFFF !important}
-.x20:hover{color:#FFFFFF !important}
-.x21:hover{color:#FFFFFF !important}
-.x22:hover{color:#E7E2D6 !important}
-html{-webkit-text-size-adjust:100%}
-img{max-width:100%}
-details>summary::-webkit-details-marker{display:none}
-details>summary{cursor:pointer;display:flex}
-#faq details>summary .fq::after{content:'+'}
-.x22{display:inline-block;padding:6px 0}
-.ander::placeholder{color:#D8E2D0;opacity:1}
-.ander:focus-visible{border-bottom-color:#F4F1EA !important;box-shadow:0 2px 0 #F4F1EA}
-#faq details[open]>summary .fq::after{content:'\2212'}
-</style>
 </head>
 <body>
-<div style="background:#F4F1EA;color:#1E1C18;font-family:Archivo,'Helvetica Neue',Helvetica,Arial,sans-serif">
-
-  <header style="position:sticky;top:0;z-index:50;background:rgba(244,241,234,0.93);backdrop-filter:blur(10px);border-bottom:1px solid #DED8CA">
-    <div style="max-width:1180px;margin:0 auto;padding:14px 24px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px">
-      <a href="#top" style="display:flex;align-items:center;gap:10px;color:#1E1C18;flex:0 0 auto">
-        <svg viewBox="0 0 34 32" style="width:36px;height:34px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5v24M31 5v24"></path><path d="M7 9h20M7 15.33h20M7 21.67h20M7 28h20"></path><path d="M7 9v19M27 9v19"></path><path d="M7 9l20 19M27 9L7 28"></path></svg>
-        <span style="font-size:26px;font-weight:700;letter-spacing:-0.02em">Plaashek</span>
-      </a>
-      <nav style="display:flex;flex-wrap:wrap;gap:14px 20px;margin-left:auto;align-items:center;justify-content:flex-end">
-        <a href="#apps" style="font-size:14px;font-weight:500;color:#1E1C18">The apps</a>
-        <a href="#insight" style="font-size:14px;font-weight:500;color:#1E1C18">Insight</a>
-        <a href="#how" style="font-size:14px;font-weight:500;color:#1E1C18">How we work</a>
-        <a href="#custom" style="font-size:14px;font-weight:500;color:#1E1C18">Custom builds</a>
-        <a href="./" style="display:flex;align-items:center;gap:7px;border:1px solid #C9C2B1;color:#605B52;font-size:12px;font-weight:600;letter-spacing:0.1em;padding:8px 12px" class="x1"><svg viewBox="0 0 18 12" style="width:20px;height:13px;display:block;flex:0 0 auto;overflow:hidden" aria-hidden="true"><rect width="18" height="12" fill="#E03C31" /><rect y="6" width="18" height="6" fill="#001489" /><path d="M-3 -3.6L6.6 6H19" fill="none" stroke="#FFFFFF" stroke-width="4.2" /><path d="M-3 15.6L6.6 6" fill="none" stroke="#FFFFFF" stroke-width="4.2" /><path d="M-3 -3.6L6.6 6H19" fill="none" stroke="#007749" stroke-width="2.4" /><path d="M-3 15.6L6.6 6" fill="none" stroke="#007749" stroke-width="2.4" /><path d="M0 2.3L4.9 6 0 9.7z" fill="#FFB81C" /><path d="M0 3.5L3.7 6 0 8.5z" fill="#000000" /></svg><span>AF</span></a>
-        <a href="https://wa.me/27834565646" target="_blank" rel="noopener" style="display:inline-block;background:#3A5A32;color:#FBF9F4;font-size:14px;font-weight:600;padding:10px 18px" class="x2">WhatsApp us</a>
-        <details class="mnav" style="position:relative;flex:0 0 auto">
-          <summary aria-label="Menu" style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid #C9C2B1;cursor:pointer;list-style:none">
-            <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block" fill="none" stroke="#3A5A32" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7.5h16M4 12h16M4 16.5h16"></path></svg>
-          </summary>
-          <div style="position:absolute;top:calc(100% + 10px);right:0;z-index:60;min-width:240px;background:#FBF9F4;border:1px solid #DED8CA;padding:10px 18px 14px;box-shadow:0 14px 34px rgba(30,28,24,0.13)">
-          <a href="#apps" style="display:block;padding:13px 4px;font-size:16px;font-weight:500;color:#1E1C18;border-bottom:1px solid #E7E1D3" class="x3">The apps</a>
-          <a href="#insight" style="display:block;padding:13px 4px;font-size:16px;font-weight:500;color:#1E1C18;border-bottom:1px solid #E7E1D3" class="x4">Insight</a>
-          <a href="#how" style="display:block;padding:13px 4px;font-size:16px;font-weight:500;color:#1E1C18;border-bottom:1px solid #E7E1D3" class="x5">How we work</a>
-          <a href="#custom" style="display:block;padding:13px 4px;font-size:16px;font-weight:500;color:#1E1C18;border-bottom:1px solid #E7E1D3" class="x6">Custom builds</a>
-          <a href="#pricing" style="display:block;padding:13px 4px;font-size:16px;font-weight:500;color:#1E1C18;border-bottom:1px solid #E7E1D3" class="x7">Working together</a>
-          <a href="#faq" style="display:block;padding:13px 4px;font-size:16px;font-weight:500;color:#1E1C18;border-bottom:1px solid #E7E1D3" class="x8">FAQ</a>
-          <a href="#contact" style="display:block;padding:13px 4px;font-size:16px;font-weight:500;color:#1E1C18;border-bottom:1px solid #E7E1D3" class="x9">Contact</a>
-          </div>
-        </details>
-      </nav>
+  <a class="skip" href="#apps">Skip to content</a>
+  <header class="kop">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="Plaashek, home page"><svg viewBox="0 0 34 32" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5v24M31 5v24M7 9h20M7 15.33h20M7 21.67h20M7 28h20M7 9v19M27 9v19M7 9l20 19M27 9L7 28"/></svg><span>Plaashek</span></a>
+      <nav class="wide"><a href="#apps">The apps</a><a href="#insight">Insight</a><a href="#how">How we work</a><a href="#custom">Custom builds</a><a href="#pricing">Working together</a></nav>
+      <a class="taal" href="./" lang="af" hreflang="af">Afrikaans</a>
+      <a class="btn small" href="https://wa.me/27834565646" target="_blank" rel="noopener noreferrer">WhatsApp us</a>
+      <details class="mnav"><summary aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5h16M4 12h16M4 16.5h16"/></svg></summary><nav><a href="#apps">The apps</a><a href="#insight">Insight</a><a href="#how">How we work</a><a href="#custom">Custom builds</a><a href="#pricing">Working together</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav></details>
     </div>
   </header>
 
-  <section id="top" style="max-width:1180px;margin:0 auto;padding:72px 24px 84px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:56px;align-items:center">
-    <div style="min-width:0">
-      <p style="margin:0 0 22px;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#605B52">Less paper. More farm.</p>
-      <h1 style="margin:0 0 24px;font-size:clamp(2.4rem,5.2vw,4.1rem);line-height:0.98;letter-spacing:-0.035em;font-weight:700">Every farm has a gate. Whatever is behind yours, we have software for it.</h1>
-      <p style="margin:0 0 28px;font-size:clamp(1.05rem,1.6vw,1.25rem);line-height:1.5;color:#3A372F;max-width:52ch"><strong style="font-weight:600">Plaashek</strong> means farm gate — the point where the work starts and where everything you produce eventually leaves. Orchards, herds, vineyards, packhouses or something nobody has written software for yet: we come through the gate, see how it actually runs, and build what makes it work.</p>
-      <ul style="margin:0 0 30px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px">
-        <li style="border:1px solid #C9C2B1;padding:7px 13px;font-size:13px;font-weight:500;color:#3A372F">Orchards</li>
-        <li style="border:1px solid #C9C2B1;padding:7px 13px;font-size:13px;font-weight:500;color:#3A372F">Livestock</li>
-        <li style="border:1px solid #C9C2B1;padding:7px 13px;font-size:13px;font-weight:500;color:#3A372F">Vineyards</li>
-        <li style="border:1px solid #C9C2B1;padding:7px 13px;font-size:13px;font-weight:500;color:#3A372F">Packhouses</li>
-        <li style="border:1px solid #C9C2B1;padding:7px 13px;font-size:13px;font-weight:500;color:#3A372F">Grain &amp; lands</li>
-        <li style="border:1px solid #C9C2B1;padding:7px 13px;font-size:13px;font-weight:500;color:#3A372F">Contractors</li>
-        <li style="border:1px solid #C9C2B1;padding:7px 13px;font-size:13px;font-weight:500;color:#3A372F">Irrigation &amp; water</li>
-        <li style="border:1px solid #C9C2B1;padding:7px 13px;font-size:13px;font-weight:500;color:#3A372F">Nurseries</li>
-        <li style="border:1px solid #C9C2B1;padding:7px 13px;font-size:13px;font-weight:500;color:#3A372F">Your farm</li>
-      </ul>
-      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px">
-        <a href="https://wa.me/27834565646" target="_blank" rel="noopener" style="display:inline-block;background:#3A5A32;color:#FBF9F4;font-size:15px;font-weight:600;padding:15px 26px" class="x10">WhatsApp us</a>
-        <a href="#apps" style="display:inline-block;color:#1E1C18;font-size:15px;font-weight:600;padding:15px 26px;border:1px solid #C9C2B1" class="x11">See the apps</a>
+  <main>
+  <section id="top" class="hero">
+    <div class="wrap">
+      <h1>Every farm has a gate. Whatever is behind yours, we have software for it.</h1>
+      <div class="hero-text">
+        <p><strong>Plaashek</strong> means farm gate — the point where the work starts and where everything you produce eventually leaves. Orchards, herds, vineyards, packhouses or something nobody has written software for yet: we come through the gate, see how it actually runs, and build what makes it work.</p>
+        <div class="acts"><a class="btn" href="https://wa.me/27834565646" target="_blank" rel="noopener noreferrer">WhatsApp us</a><a class="btn line" href="#apps">See the apps</a></div>
       </div>
-      <ul style="margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:13px;font-weight:500;color:#605B52">
-        <li>Works offline on the farm</li>
-        <li>No app store needed</li>
-        <li>Afrikaans &amp; English</li>
-      </ul>
     </div>
-    <div style="min-width:0;position:relative;aspect-ratio:4/5;background:#E8E3D6;border:1px solid #DED8CA">
-      <img src="photos/pcs-hero.webp" alt="Illustration of an open farm gate with veld and thorn trees beyond" fetchpriority="high" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-    </div>
-  </section>
-
-  <section style="background:#201E1A;color:#F4F1EA">
-    <div style="max-width:1180px;margin:0 auto;padding:56px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:36px">
-      <div>
-        <p style="margin:0 0 10px;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#9C958A">Installs from a link</p>
-        <p style="margin:0;font-size:16px;line-height:1.5;color:#E7E2D6">One link, one tap, and it's on the home screen like any other app. No store account, no approvals, nothing to download and chase.</p>
-      </div>
-      <div>
-        <p style="margin:0 0 10px;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#9C958A">Offline first</p>
-        <p style="margin:0;font-size:16px;line-height:1.5;color:#E7E2D6">Work where there is no signal at all. Everything saves to the phone first and uploads on its own once you're back in coverage.</p>
-      </div>
-      <div>
-        <p style="margin:0 0 10px;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#9C958A">Updates instantly</p>
-        <p style="margin:0;font-size:16px;line-height:1.5;color:#E7E2D6">We fix something and every phone has it the next time it opens. Nobody is running last season's version.</p>
-      </div>
-      <div>
-        <p style="margin:0 0 10px;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#9C958A">One build, every device</p>
-        <p style="margin:0;font-size:16px;line-height:1.5;color:#E7E2D6">Phone in the orchard, tablet in the packhouse, laptop in the office: same app, same numbers, no copies to reconcile.</p>
+    <div class="scene" id="toneel" tabindex="0" role="region" aria-label="The farm behind the gate: choose a place to see its app">
+      <div class="scene-in">
+      <img src="photos/plaas.svg" width="1600" height="590" alt="Drawing of a farm behind an open gate: windpump and dam, orchard, packhouse, homestead, workshop, silos and a centre pivot over maize, power line and solar panels, cattle, diesel tank and a team of workers" fetchpriority="high">
+      <svg viewBox="0 90 1600 590" role="group" aria-label="The farm behind the gate: choose a place to see its app">
+        <g class="heining"><path d="M20 684V626M116 684V626M212 684V626M308 684V626M404 684V626M500 684V626M596 684V626M1070 684V626M1166 684V626M1262 684V626M1358 684V626M1454 684V626M1550 684V626M0 640H640M0 660H640M980 640H1600M980 660H1600"/></g>
+        <g transform="translate(646 540)"><g class="vlerk links"><path d="M0 0H158V128H0ZM0 32H158M0 64H158M0 96H158M0 0L158 128M158 0L0 128"/></g></g>
+        <g transform="translate(974 540)"><g class="vlerk regs"><g transform="scale(-1 1)"><path d="M0 0H158V128H0ZM0 32H158M0 64H158M0 96H158M0 0L158 128M158 0L0 128"/></g></g></g>
+        <path class="hekpaal" d="M640 690V512M980 690V512"/>
+        <a href="#m-weer"><rect x="987" y="134" width="104" height="36" rx="3"/><text x="1039" y="158.5">Weather</text></a>
+        <a href="#m-water"><path class="paal" d="M100 194V206"/><rect x="58" y="158" width="83" height="36" rx="3"/><text x="100" y="182.5">Water</text></a>
+        <a href="#m-boord"><path class="paal" d="M330 344V372"/><rect x="278" y="308" width="104" height="36" rx="3"/><text x="330" y="332.5">Orchard</text></a>
+        <a href="#m-pakhuis"><path class="paal" d="M640 300V318"/><rect x="577" y="264" width="125" height="36" rx="3"/><text x="640" y="288.5">Packhouse</text></a>
+        <a href="#m-owner"><path class="paal" d="M796 270V290"/><rect x="754" y="234" width="83" height="36" rx="3"/><text x="796" y="258.5">Owner</text></a>
+        <a href="#m-werkswinkel"><path class="paal" d="M990 300V316"/><rect x="933" y="264" width="115" height="36" rx="3"/><text x="990" y="288.5">Workshop</text></a>
+        <a href="#m-lande"><path class="paal" d="M1262 218V250"/><rect x="1199" y="182" width="125" height="36" rx="3"/><text x="1262" y="206.5">Croplands</text></a>
+        <a href="#m-krag"><path class="paal" d="M1440 234V258"/><rect x="1393" y="198" width="94" height="36" rx="3"/><text x="1440" y="222.5">Energy</text></a>
+        <a href="#m-kudde"><path class="paal" d="M552 534V574"/><rect x="516" y="498" width="72" height="36" rx="3"/><text x="552" y="522.5">Herd</text></a>
+        <a href="#m-diesel"><path class="paal" d="M1126 480V494"/><rect x="1079" y="444" width="94" height="36" rx="3"/><text x="1126" y="468.5">Diesel</text></a>
+        <a href="#m-span"><path class="paal" d="M1376 498V506"/><rect x="1324" y="462" width="104" height="36" rx="3"/><text x="1376" y="486.5">Workers</text></a>
+      </svg>
       </div>
     </div>
   </section>
 
-  <section id="apps" style="max-width:1180px;margin:0 auto;padding:88px 24px 40px">
-    <p style="margin:0 0 18px;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#605B52">The apps</p>
-    <h2 style="margin:0 0 20px;font-size:clamp(1.9rem,3.4vw,2.8rem);line-height:1.05;letter-spacing:-0.03em;font-weight:700;max-width:24ch">The apps, one record of your operation.</h2>
-    <p style="margin:0;font-size:1.05rem;line-height:1.55;color:#3A372F;max-width:58ch">Weather, Workers and Field Notes come with every farm; you choose the rest, and start where the pressure is. Every app runs on the same blocks, camps, fields and people, so the second one you add already knows your farm.</p>
-  </section>
-
-  <section style="max-width:1180px;margin:0 auto;padding:0 24px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:28px">
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-owner.webp" alt="Farmer with a tablet in a maize field, a centre pivot behind him" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"></path><path d="M7 20v-6M12 20V8M17 20v-9"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Owner</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Owners &amp; managers</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">The office Home, for the owner and the manager: every app as a tile with today's number, the farm's details and last invoice, Plaashek's messages, and behind each tile that app's own screen.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>One login; owner, manager or viewer sees what their role allows</li>
-          <li>Each app's screen: figures, charts, what needs a decision, reports to Excel or PDF</li>
-          <li>Settings per app, office users, and an audit trail of every change</li>
-          <li>Training manuals per role and per phone job; all your data downloaded as CSV whenever you like</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-weer.webp" alt="Farmer reading a rain gauge with his phone in hand as a thunderstorm crosses the mountain" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Weather</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">On every farm</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">The farm's own weather: now and the next 16 days for your position, the rain record against the long-term average, and frost nights highlighted. Year against year on one chart, back to 1940.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Forecast, rain, wind and evapotranspiration (ET0) for the farm's point</li>
-          <li>Rain gauges and the season against the average</li>
-          <li>Frost nights flagged; the last forecast stays on the phone with no signal</li>
-          <li>The weather stamped on every record, in every other app</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-kudde.webp" alt="A herd of cattle grazing in the veld" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6.5h12v5.5a6 6 0 01-12 0z"></path><path d="M6 7.2L2.6 5.6c-.7 2 .3 3.6 3.4 4M18 7.2l3.4-1.6c.7 2-.3 3.6-3.4 4"></path><path d="M8.7 6.4C8.4 4.3 9 3.3 10 3M15.3 6.4c.3-2.1-.3-3.1-1.3-3.4"></path><path d="M9.5 15.5h5"></path><circle cx="9.6" cy="11" r=".9"></circle><circle cx="14.4" cy="11" r=".9"></circle></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Herd</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Livestock farmers</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Every animal by ear tag, and what happens to it: births, weighings, treatments, moves between camps, sales and deaths. Recorded at the crush with no signal, with where each animal is, its last weight and its withdrawal period worked out for you.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Animal register by ear tag, with parentage and calvings</li>
-          <li>Treatments and withdrawal periods; medicines off Store's shelf</li>
-          <li>Weigh and treat sessions, tag scanning, whole-camp moves</li>
-          <li>Cattle and sheep each their own screen; goats and pigs to follow</li>
-        </ul>
-        <div style="background:#F4F1EA;border:1px solid #E7E1D3;padding:16px 18px">
-          <p style="margin:0 0 4px;font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Optional add-on</p>
-          <p style="margin:0 0 10px;font-size:15px;line-height:1.5;color:#3A372F"><strong style="font-weight:700;color:#1E1C18">Dairy</strong> · For milking herds, built on the same animals.</p>
-          <ul style="margin:0;padding:0 0 0 18px;display:flex;flex-direction:column;gap:6px;font-size:14px;color:#605B52">
-            <li>Parlour and bulk tank on the phone, with withheld cows flagged before their milk reaches the tank</li>
-            <li>Milk quality and the buyer's statement checked against your own loads</li>
-            <li>Breeding, pregnancy checks, dry-offs and calf rearing</li>
-            <li>A morning sheet per dairy in the inbox before the day starts</li>
-          </ul>
-        </div>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-span.webp" alt="Foreman briefing a team of workers in front of a tractor" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3"></circle><path d="M3.5 19.5a5.5 5.5 0 0111 0"></path><circle cx="17" cy="10" r="2.3"></circle><path d="M14.5 19.5a4.6 4.6 0 016 -4.4"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Workers</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">On every farm</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">The worker register, the clock and payroll in one. Workers clock in and out with their card on the team's phone, even with no signal; the office sees the week by worker and team, and the pay run fills itself from the clock.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Card scans at the door; a missed scan corrected with a reason on record</li>
-          <li>Overtime, Sundays and public holidays split out; contractor crews outside payroll</li>
-          <li>Weekly, fortnightly or monthly pay runs; payslips, bank list and cash list</li>
-          <li>SARS and UIF (EMP201, IRP5 codes); POPIA built in, down to who may see payroll</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-boord.webp" alt="Pickers harvesting apples in an orchard, crates on a trailer" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4c0 9-5 13-11 13a5 5 0 01-.5-9.9C13 6.5 16 6 20 4z"></path><path d="M4 20c2.5-4.5 6-7.5 11-9.5"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Orchard</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Orchards, vineyards &amp; tunnels</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Harvest from the block: every crate in the orchard counted to its picker with the QR worker card, checked at receiving, and paid per crate or kg. Orchard, vineyard, plantation or tunnels: your own words, one app.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Crates per picker, block and day, even with no signal</li>
-          <li>Receiving at the packhouse or the truck: counted where pay is counted</li>
-          <li>Blocks with cultivar, trees and hectares; each block's water and safe-to-pick date when Water and Sprays are on</li>
-          <li>Piece-work paid through Workers</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-pakhuis.webp" alt="Packers sorting oranges in a packhouse beside a barcoded pallet" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l9-4 9 4v10l-9 4-9-4z"></path><path d="M3 8l9 4 9-4M12 12v10"></path><path d="M7.5 6l9 4"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Packhouse</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Packhouses</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">From picked to on the truck, for any crop: intake and lots, grading, packing by pack and packer, cold store with temperature alarms, inspection, dispatch and trace.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Eight stations on the packhouse phones, each its own screen</li>
-          <li>Pallets with barcode, delivery notes and the export set per market</li>
-          <li>Cold rooms with alarms; the release check before it leaves</li>
-          <li>Trace from block to pallet, with a mock recall; packaging drawn from Store</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-stoor.webp" alt="Farm store with shelves of drums, bags and containers" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8l8-4 8 4v9l-8 4-8-4z"></path><path d="M4 8l8 4 8-4M12 12v9"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Store</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">The farm store</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Medicines, fertiliser, feed, chemicals, seed, packaging and spares. What came in, what went out to whom and for what, and what is left, tidy enough for an audit.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Batches and expiry dates; what expires first goes out first</li>
-          <li>Suppliers, invoices and cost per delivery</li>
-          <li>Stock takes and write-offs with a reason; nothing is ever deleted</li>
-          <li>One product list with Sprays, Herd's medicines and Packhouse's packaging</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-notes.webp" alt="Farmer and his son looking at cattle in the veld; the farmer points something out" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"></path><path d="M14 3v4h4"></path><path d="M9 12h6M9 16h4"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Field Notes</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Everyone on the farm</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">A notebook for the farm, and the work that follows from it. Dictate in Afrikaans or English, add photos, a place and tags. It is saved on the phone with the location and weather, even with no signal. The owner's own phone needs no card.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Dictated notes and photos; the place from your own blocks, camps and fields</li>
-          <li>Works list: an action given to someone, signed off on the phone</li>
-          <li>Search across every note and season</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-werkswinkel.webp" alt="Tractor with its bonnet open in the farm workshop" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.6 5.1a4.8 4.8 0 00-6.2 6.2l-7.1 7.1a2.2 2.2 0 003.1 3.1l7.1-7.1a4.8 4.8 0 006.2-6.2l-2.9 2.9-3-3z"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Workshop</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Implements &amp; vehicles</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Every bakkie, tractor, implement, pump and pivot in one asset register: what each needs in maintenance and when, what was done, what went into it and what it costs.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Maintenance plan per machine, on hours or kilometres</li>
-          <li>Job cards, parts and cost; breakdown and repair history</li>
-          <li>Fuel and meter readings from the phone, never a price on the phone</li>
-          <li>The same machine list for Croplands, Water and Diesel</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-water.webp" alt="Irrigation on a field, with a pump house and solar panels" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5c3.5 4.2 5.5 7 5.5 9.5a5.5 5.5 0 01-11 0c0-2.5 2-5.3 5.5-9.5z"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Water</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Irrigation &amp; boreholes</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Where the water comes from, how much moved, how much of the allocation is used and how much each block got, so the water story is a record rather than an argument.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Meters, dams and boreholes with a low mark; the Water round on the phone</li>
-          <li>Allocation per water year, against last year's pattern</li>
-          <li>Water per block in m³ and mm beside the rain; quality tests with the lab's paper</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-bespuitings.webp" alt="Tractor with a sprayer in a vineyard" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h4v4H9z"></path><path d="M11 7v3M6 10h10v3H6z"></path><path d="M8 16c0 1.2-.8 2-.8 3a.8.8 0 001.6 0c0-1-.8-1.8-.8-3zM12 16c0 1.2-.8 2-.8 3a.8.8 0 001.6 0c0-1-.8-1.8-.8-3zM16 16c0 1.2-.8 2-.8 3a.8.8 0 001.6 0c0-1-.8-1.8-.8-3z"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Sprays</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Spray records</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">What was put on a place, sprayed, fertilised, by fertigation or by hand: which product, how much, by whom, and when it is safe to pick again, as a GlobalG.A.P. or SIZA audit reads it.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>One tank mix over several blocks is one entry</li>
-          <li>Withholding period per record; Harvest warns of a block still waiting</li>
-          <li>An instruction from the office shows on the operator's phone; with Store on, the product comes off the shelf</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-lande.webp" alt="Tractor with a planter on a maize field, silos in the background" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20L9 6h6l6 14z"></path><path d="M6.5 15.5h11M8.5 11h7"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Croplands</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Field crops</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Maize, soya, sunflower, dry beans, wheat, canola. The plan for a season, the work and its cost, the harvest to the silo and the sale against SAFEX, offline and in one place.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Fields from a KML file, seasons, crop plans and a rotation sheet per field</li>
-          <li>Planting, spraying, fertiliser, tillage, from the phone; job cards for the operator</li>
-          <li>Budget per crop per hectare, actual cost, gross margin, break-even yield</li>
-          <li>Rain gauges per field from Weather; machines from Workshop; products from Store</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-diesel.webp" alt="Man with a phone at the farm's diesel tank and pump" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V5a2 2 0 012-2h6a2 2 0 012 2v16"></path><path d="M3 21h14"></path><path d="M8 7h4v4H8z"></path><path d="M15 9h2a2 2 0 012 2v5a1.5 1.5 0 003 0V9l-2.5-2.5"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Diesel</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Tanks &amp; the SARS refund</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Tanks, deliveries, dispensing per machine, stock and the machines' logbooks, and every VAT period the SARS diesel refund pack, ready to file on eFiling.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>A delivery from the phone with the invoice's photo; the office adds the price</li>
-          <li>Dispensing per machine and operator; dips and stock takes close the books</li>
-          <li>A meter reading that does not add up, or use outside the norm, is flagged: saved, never refused</li>
-          <li>The claim by SARS's method, a shortfall carried into the next period</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-krag.webp" alt="Farmer reading an electricity meter beside solar panels and a pump house" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L5 13.5h6L10 22l9-11.5h-6z"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Energy</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Electricity</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">What electricity costs the farm and whether the bill is right, where it goes, the generators and solar, and load-shedding.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Eskom's tariffs loaded every year; a municipality's from its July schedule</li>
-          <li>Every bill recalculated and flagged: wrong tariff, VAT, two estimates running, over the NMD</li>
-          <li>Loads and meters; readings with a photo from the phone; cost per load and per hectare</li>
-          <li>Load-shedding schedules, with the pumps in order of importance</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-ki.webp" alt="Farmer looking thoughtfully at a phone with a message on its screen" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"></path><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">AI · Ask Plaasj<span style="color:#C62828">a</span>p<span style="color:#C62828">i</span>e</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Artificial intelligence</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Ask your farm a question and get an answer from your own records: every app gives its figures, and Claude reads them. A morning watch over every app on every farm; add Plaasjapie on any tier for questions, the written weekly letter and the pay run check.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Morning watch: what needs attention, across every app</li>
-          <li>The written weekly letter by e-mail, every number checked against your records</li>
-          <li>Questions in plain language, with a link to the records behind the answer</li>
-          <li>Only the figures for your question go to the language model; nothing is trained on them</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-jaareinde.webp" alt="Farmer shaking hands with his accountant over a desk of files" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4z"></path><path d="M4 10h16M8 3v4M16 3v4"></path><path d="M9 15l2 2 4-4"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Year-end</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">For the accountant</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">The accountant's year-end pack from what Plaashek already holds: one indexed zip with an index PDF, an Excel workbook of schedules and every document filed under its reference, so the financial statements and the tax return are compiled faster and with fewer queries.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Every app gives its year's schedules; a checklist shows what is there and what is still missing</li>
-          <li>Year-end counts scheduled ahead: the herd, the store and the diesel dip</li>
-          <li>Quantities reconcile before money does: cartons, head, litres and stock against the records</li>
-          <li>Not bookkeeping: the pack feeds your accountant's Sage, Xero, Pastel or CaseWare</li>
-        </ul>
-      </div>
-    </article>
-
-    <article style="background:#FBF9F4;border:1px solid #DED8CA;display:flex;flex-direction:column">
-      <div style="position:relative;aspect-ratio:16/10;background:#E8E3D6;border-bottom:1px solid #DED8CA">
-        <img src="photos/pcs-app-oudit.webp" alt="Woman with a clipboard checking boxes of fruit in a cold room" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="padding:26px;display:flex;flex-direction:column;gap:14px;flex:1">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <svg viewBox="0 0 24 24" style="width:22px;height:22px;display:block;flex:0 0 auto" fill="none" stroke="#3A5A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v16H6z"></path><path d="M9.5 4V2.5h5V4"></path><path d="M9 12.5l2 2 4-4.5"></path></svg>
-          <h3 style="margin:0;font-size:1.45rem;font-weight:700;letter-spacing:-0.02em">Audit</h3>
-          <span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#3A5A32">Compliance</span><span style="font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#A9552C;border:1px solid #A9552C;padding:2px 7px">Coming</span>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F">Audit evidence pulled from the records you already keep. GlobalG.A.P., SIZA and buyer requirements assembled from Orchard, Packhouse, Herd, Store and Sprays instead of dug up in a hurry.</p>
-        <ul style="margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#605B52;border-top:1px solid #E7E1D3">
-          <li>Evidence gathered automatically</li>
-          <li>Gaps flagged before audit week</li>
-          <li>Export and buyer requirements</li>
-        </ul>
-      </div>
-    </article>
-
-  </section>
-
-  <section id="languages" style="max-width:1180px;margin:0 auto;padding:88px 24px 0">
-    <div style="border-top:1px solid #DED8CA;padding-top:44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:44px">
-      <div style="min-width:0">
-        <p style="margin:0 0 18px;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#605B52">Languages</p>
-        <h2 style="margin:0 0 18px;font-size:clamp(1.8rem,3.2vw,2.5rem);line-height:1.06;letter-spacing:-0.03em;font-weight:700;max-width:20ch">Every screen in the language of the person using it.</h2>
-        <p style="margin:0;font-size:1rem;line-height:1.6;color:#3A372F;max-width:46ch">A farm runs in more than one language, so Plaashek does too. The office works in Afrikaans or English; the phones in the field speak the language of the team carrying them. That means fewer mistakes at capture, faster training and records your people trust.</p>
-      </div>
-      <div style="min-width:0;display:grid;gap:0">
-        <div style="padding:20px 0;border-top:1px solid #DED8CA">
-          <h3 style="margin:0 0 7px;font-size:1.05rem;font-weight:600">In the office</h3>
-          <p style="margin:0;font-size:15px;line-height:1.55;color:#605B52">Owners, managers and office staff work in Afrikaans or English, with manuals and training material in both.</p>
-        </div>
-        <div style="padding:20px 0;border-top:1px solid #DED8CA">
-          <h3 style="margin:0 0 7px;font-size:1.05rem;font-weight:600">On the phones</h3>
-          <p style="margin:0 0 14px;font-size:15px;line-height:1.55;color:#605B52">Six languages for the teams in the field, set per farm:</p>
-          <ul style="margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px">
-            <li style="border:1px solid #DED8CA;background:#FBF9F4;padding:10px 14px;min-width:0"><span lang="af" style="display:block;font-size:15px;font-weight:600;color:#1E1C18">Afrikaans</span><span style="display:block;font-size:12px;color:#605B52;margin-top:2px">Office and phones</span></li>
-            <li style="border:1px solid #DED8CA;background:#FBF9F4;padding:10px 14px;min-width:0"><span lang="en" style="display:block;font-size:15px;font-weight:600;color:#1E1C18">English</span><span style="display:block;font-size:12px;color:#605B52;margin-top:2px">Office and phones</span></li>
-            <li style="border:1px solid #DED8CA;background:#FBF9F4;padding:10px 14px;min-width:0"><span lang="zu" style="display:block;font-size:15px;font-weight:600;color:#1E1C18">isiZulu</span><span style="display:block;font-size:12px;color:#605B52;margin-top:2px">Phones</span></li>
-            <li style="border:1px solid #DED8CA;background:#FBF9F4;padding:10px 14px;min-width:0"><span lang="xh" style="display:block;font-size:15px;font-weight:600;color:#1E1C18">isiXhosa</span><span style="display:block;font-size:12px;color:#605B52;margin-top:2px">Phones</span></li>
-            <li style="border:1px solid #DED8CA;background:#FBF9F4;padding:10px 14px;min-width:0"><span lang="st" style="display:block;font-size:15px;font-weight:600;color:#1E1C18">Sesotho</span><span style="display:block;font-size:12px;color:#605B52;margin-top:2px">Phones</span></li>
-            <li style="border:1px solid #DED8CA;background:#FBF9F4;padding:10px 14px;min-width:0"><span lang="pt" style="display:block;font-size:15px;font-weight:600;color:#1E1C18">Português</span><span style="display:block;font-size:12px;color:#605B52;margin-top:2px">Phones</span></li>
-          </ul>
-        </div>
-        <div style="padding:20px 0;border-top:1px solid #DED8CA;border-bottom:1px solid #DED8CA">
-          <h3 style="margin:0 0 7px;font-size:1.05rem;font-weight:600">Two languages on one screen</h3>
-          <p style="margin:0;font-size:15px;line-height:1.55;color:#605B52">A phone can show two languages side by side, such as English with isiZulu, so the foreman and the team read the same screen: <em>Present / <span lang="zu">Ukhona</span></em>.</p>
-        </div>
-      </div>
+  <section class="band">
+    <div class="wrap">
+      <ul class="soorte"><li>Orchards</li><li>Livestock</li><li>Vineyards</li><li>Packhouses</li><li>Grain &amp; lands</li><li>Contractors</li><li>Irrigation &amp; water</li><li>Nurseries</li><li>Your farm</li></ul>
+      <ol class="sync"><li><svg viewBox="0 0 128 100" aria-hidden="true"><rect x="34" y="8" width="52" height="88" rx="7" class="v"/><path d="M52 86h16"/><path d="M46 34h28M46 46h28M46 58h18"/><path class="ok" d="M50 72l6 6 13-13"/><path class="af" d="M98 30a26 26 0 0 1 22-9M103 42a14 14 0 0 1 12-6M96 48l28-34"/></svg><div><h3>In the block, no signal</h3><p>The entry is saved on the phone straight away.</p></div></li><li><svg viewBox="0 0 128 100" aria-hidden="true"><rect x="34" y="8" width="52" height="88" rx="7" class="v"/><path d="M52 86h16"/><path class="ok" d="M60 66V32M47 44l13-13 13 13"/><path class="ok" d="M98 20a34 34 0 0 1 14 14M95 32a20 20 0 0 1 8 8M10 34a34 34 0 0 1 14-14M17 40a20 20 0 0 1 8-8"/></svg><div><h3>Signal comes back</h3><p>The phone uploads on its own, in order.</p></div></li><li><svg viewBox="0 0 128 100" aria-hidden="true"><rect x="20" y="16" width="84" height="58" rx="5" class="v"/><path d="M8 88h108l-8-14H16z" class="v"/><path class="ok" d="M36 62V48M52 62V36M68 62V44M84 62V30"/></svg><div><h3>In the office</h3><p>The same numbers on the screen, with no retyping.</p></div></li></ol>
+      <div class="feats"><div><h3>Installs from a link</h3><p>One link, one tap, and it's on the home screen like any other app. No store account, no approvals, nothing to download and chase.</p></div><div><h3>Offline first</h3><p>Work where there is no signal at all. Everything saves to the phone first and uploads on its own once you're back in coverage.</p></div><div><h3>Updates instantly</h3><p>We fix something and every phone has it the next time it opens. Nobody is running last season's version.</p></div><div><h3>One build, every device</h3><p>Phone in the orchard, tablet in the packhouse, laptop in the office: same app, same numbers, no copies to reconcile.</p></div></div>
     </div>
   </section>
 
-  <section id="insight" style="max-width:1180px;margin:0 auto;padding:88px 24px">
-    <div style="border-top:1px solid #DED8CA;padding-top:44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:44px">
-      <div style="min-width:0">
-        <p style="margin:0 0 18px;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#605B52">Insight</p>
-        <h2 style="margin:0 0 18px;font-size:clamp(1.8rem,3.2vw,2.5rem);line-height:1.06;letter-spacing:-0.03em;font-weight:700;max-width:20ch">Records are the input. Decisions are the point.</h2>
-        <p style="margin:0;font-size:1rem;line-height:1.6;color:#3A372F;max-width:46ch">Every entry your team makes should come back as something you can make decisions with — not just another report waiting for someone to read it.</p>
-      </div>
-      <div style="min-width:0;display:grid;gap:0">
-        <div style="padding:20px 0;border-top:1px solid #DED8CA">
-          <h3 style="margin:0 0 7px;font-size:1.05rem;font-weight:600">Weather risk, before it costs you</h3>
-          <p style="margin:0;font-size:15px;line-height:1.55;color:#605B52">The forecast read against your spray programme, harvest window and labour plan, so you decide on Thursday rather than explain on Monday.</p>
-        </div>
-        <div style="padding:20px 0;border-top:1px solid #DED8CA">
-          <h3 style="margin:0 0 7px;font-size:1.05rem;font-weight:600">Trends across seasons</h3>
-          <p style="margin:0;font-size:15px;line-height:1.55;color:#605B52">What goes wrong on the same block every year, surfaced from your own notes and data, without digging through spreadsheets.</p>
-        </div>
-        <div style="padding:20px 0;border-top:1px solid #DED8CA;border-bottom:1px solid #DED8CA">
-          <h3 style="margin:0 0 7px;font-size:1.05rem;font-weight:600">Traceability that is already done</h3>
-          <p style="margin:0;font-size:15px;line-height:1.55;color:#605B52">Block to pallet, herd to treatment. When the auditor or the buyer asks next month, the answer is already in the system.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="how" style="max-width:1180px;margin:0 auto;padding:0 24px 88px">
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:44px">
-      <div style="min-width:0">
-        <p style="margin:0 0 18px;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#605B52">How we work</p>
-        <h2 style="margin:0 0 18px;font-size:clamp(1.8rem,3.2vw,2.5rem);line-height:1.06;letter-spacing:-0.03em;font-weight:700;max-width:18ch">We walk the farm first.</h2>
-        <p style="margin:0;font-size:1rem;line-height:1.6;color:#3A372F;max-width:44ch">Software that doesn't match how your people already work gets abandoned by week three. So we start with time on the farm, not a feature list.</p>
-      </div>
-      <div style="min-width:0;display:grid;gap:0">
-        <div style="display:grid;grid-template-columns:44px 1fr;gap:18px;padding:20px 0;border-top:1px solid #DED8CA">
-          <span style="font-size:13px;font-weight:600;color:#3A5A32;padding-top:3px">01</span>
-          <div>
-            <h3 style="margin:0 0 7px;font-size:1.05rem;font-weight:600">Time on the farm</h3>
-            <p style="margin:0;font-size:15px;line-height:1.55;color:#605B52">We ride along, watch what gets written on which clipboard, and find where the numbers actually come apart.</p>
+  <section id="apps" class="wrap">
+    <div class="intro"><h2>The apps, one record of your operation.</h2><p>Weather, Workers and Field Notes come with every farm; you choose the rest, and start where the pressure is. Every app runs on the same blocks, camps, fields and people, so the second one you add already knows your farm.</p></div>
+    <div class="groep g3">
+      <h3>On every farm</h3>
+      <div class="rooster">
+        <article id="m-weer" class="app">
+          <div class="pr"><img src="photos/pcs-app-weer.webp" srcset="photos/pcs-app-weer-480.webp 480w, photos/pcs-app-weer.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Farmer reading a rain gauge with his phone in hand as a thunderstorm crosses the mountain" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg><span>Weather</span></h4>
+            
+            <p>The farm's own weather: now and the next 16 days for your position, the rain record against the long-term average, and frost nights highlighted. Year against year on one chart, back to 1940.</p>
+            <details><summary>What it does<span class="vh">: Weather</span></summary><ul><li>Forecast, rain, wind and evapotranspiration (ET0) for the farm's point</li>
+<li>Rain gauges and the season against the average</li>
+<li>Frost nights flagged; the last forecast stays on the phone with no signal</li>
+<li>The weather stamped on every record, in every other app</li></ul></details>
+            
           </div>
-        </div>
-        <div style="display:grid;grid-template-columns:44px 1fr;gap:18px;padding:20px 0;border-top:1px solid #DED8CA">
-          <span style="font-size:13px;font-weight:600;color:#3A5A32;padding-top:3px">02</span>
-          <div>
-            <h3 style="margin:0 0 7px;font-size:1.05rem;font-weight:600">Set up with your farm data</h3>
-            <p style="margin:0;font-size:15px;line-height:1.55;color:#605B52">Your camps, blocks, cultivars, teams, lines and spray programmes loaded in — so day one looks like your farm, not a demo.</p>
+        </article>
+        <article id="m-span" class="app">
+          <div class="pr"><img src="photos/pcs-app-span.webp" srcset="photos/pcs-app-span-480.webp 480w, photos/pcs-app-span.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Foreman briefing a team of workers in front of a tractor" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"></circle><path d="M3.5 19.5a5.5 5.5 0 0111 0"></path><circle cx="17" cy="10" r="2.3"></circle><path d="M14.5 19.5a4.6 4.6 0 016 -4.4"></path></svg><span>Workers</span></h4>
+            
+            <p>The worker register, the clock and payroll in one. Workers clock in and out with their card on the team's phone, even with no signal; the office sees the week by worker and team, and the pay run fills itself from the clock.</p>
+            <details><summary>What it does<span class="vh">: Workers</span></summary><ul><li>Card scans at the door; a missed scan corrected with a reason on record</li>
+<li>Overtime, Sundays and public holidays split out; contractor crews outside payroll</li>
+<li>Weekly, fortnightly or monthly pay runs; payslips, bank list and cash list</li>
+<li>SARS and UIF (EMP201, IRP5 codes); POPIA built in, down to who may see payroll</li></ul></details>
+            
           </div>
-        </div>
-        <div style="display:grid;grid-template-columns:44px 1fr;gap:18px;padding:20px 0;border-top:1px solid #DED8CA">
-          <span style="font-size:13px;font-weight:600;color:#3A5A32;padding-top:3px">03</span>
-          <div>
-            <h3 style="margin:0 0 7px;font-size:1.05rem;font-weight:600">Train the people using it</h3>
-            <p style="margin:0;font-size:15px;line-height:1.55;color:#605B52">On the phones they already carry, in Afrikaans or English, and on the phones also in Portuguese, isiZulu, isiXhosa or Sesotho, until it is second nature. Every app ships with a full manual, training material and a quick reference guide for the people who only need the one screen.</p>
+        </article>
+        <article id="m-notes" class="app">
+          <div class="pr"><img src="photos/pcs-app-notes.webp" srcset="photos/pcs-app-notes-480.webp 480w, photos/pcs-app-notes.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Farmer and his son looking at cattle in the veld; the farmer points something out" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"></path><path d="M14 3v4h4"></path><path d="M9 12h6M9 16h4"></path></svg><span>Field Notes</span></h4>
+            
+            <p>A notebook for the farm, and the work that follows from it. Dictate in Afrikaans or English, add photos, a place and tags. It is saved on the phone with the location and weather, even with no signal. The owner's own phone needs no card.</p>
+            <details><summary>What it does<span class="vh">: Field Notes</span></summary><ul><li>Dictated notes and photos; the place from your own blocks, camps and fields</li>
+<li>Works list: an action given to someone, signed off on the phone</li>
+<li>Search across every note and season</li></ul></details>
+            
           </div>
-        </div>
-        <div style="display:grid;grid-template-columns:44px 1fr;gap:18px;padding:20px 0;border-top:1px solid #DED8CA;border-bottom:1px solid #DED8CA">
-          <span style="font-size:13px;font-weight:600;color:#3A5A32;padding-top:3px">04</span>
-          <div>
-            <h3 style="margin:0 0 7px;font-size:1.05rem;font-weight:600">Continuous support</h3>
-            <p style="margin:0;font-size:15px;line-height:1.55;color:#605B52">Season support on WhatsApp, and changes as the operation changes. You speak to the people who built it.</p>
+        </article>
+      </div>
+    </div>
+    <div class="groep g4">
+      <h3>Harvest and crops</h3>
+      <div class="rooster">
+        <article id="m-boord" class="app">
+          <div class="pr"><img src="photos/pcs-app-boord.webp" srcset="photos/pcs-app-boord-480.webp 480w, photos/pcs-app-boord.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Pickers harvesting apples in an orchard, crates on a trailer" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4c0 9-5 13-11 13a5 5 0 01-.5-9.9C13 6.5 16 6 20 4z"></path><path d="M4 20c2.5-4.5 6-7.5 11-9.5"></path></svg><span>Orchard</span></h4>
+            <p class="vir">Orchards, vineyards &amp; tunnels</p>
+            <p>Harvest from the block: every crate in the orchard counted to its picker with the QR worker card, checked at receiving, and paid per crate or kg. Orchard, vineyard, plantation or tunnels: your own words, one app.</p>
+            <details><summary>What it does<span class="vh">: Orchard</span></summary><ul><li>Crates per picker, block and day, even with no signal</li>
+<li>Receiving at the packhouse or the truck: counted where pay is counted</li>
+<li>Blocks with cultivar, trees and hectares; each block's water and safe-to-pick date when Water and Sprays are on</li>
+<li>Piece-work paid through Workers</li></ul></details>
+            
           </div>
-        </div>
+        </article>
+        <article id="m-pakhuis" class="app">
+          <div class="pr"><img src="photos/pcs-app-pakhuis.webp" srcset="photos/pcs-app-pakhuis-480.webp 480w, photos/pcs-app-pakhuis.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Packers sorting oranges in a packhouse beside a barcoded pallet" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l9-4 9 4v10l-9 4-9-4z"></path><path d="M3 8l9 4 9-4M12 12v10"></path><path d="M7.5 6l9 4"></path></svg><span>Packhouse</span></h4>
+            <p class="vir">Packhouses</p>
+            <p>From picked to on the truck, for any crop: intake and lots, grading, packing by pack and packer, cold store with temperature alarms, inspection, dispatch and trace.</p>
+            <details><summary>What it does<span class="vh">: Packhouse</span></summary><ul><li>Eight stations on the packhouse phones, each its own screen</li>
+<li>Pallets with barcode, delivery notes and the export set per market</li>
+<li>Cold rooms with alarms; the release check before it leaves</li>
+<li>Trace from block to pallet, with a mock recall; packaging drawn from Store</li></ul></details>
+            
+          </div>
+        </article>
+        <article id="m-bespuitings" class="app">
+          <div class="pr"><img src="photos/pcs-app-bespuitings.webp" srcset="photos/pcs-app-bespuitings-480.webp 480w, photos/pcs-app-bespuitings.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="529" alt="Tractor with a sprayer in a vineyard" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h4v4H9z"></path><path d="M11 7v3M6 10h10v3H6z"></path><path d="M8 16c0 1.2-.8 2-.8 3a.8.8 0 001.6 0c0-1-.8-1.8-.8-3zM12 16c0 1.2-.8 2-.8 3a.8.8 0 001.6 0c0-1-.8-1.8-.8-3zM16 16c0 1.2-.8 2-.8 3a.8.8 0 001.6 0c0-1-.8-1.8-.8-3z"></path></svg><span>Sprays</span></h4>
+            <p class="vir">Spray records</p>
+            <p>What was put on a place, sprayed, fertilised, by fertigation or by hand: which product, how much, by whom, and when it is safe to pick again, as a GlobalG.A.P. or SIZA audit reads it.</p>
+            <details><summary>What it does<span class="vh">: Sprays</span></summary><ul><li>One tank mix over several blocks is one entry</li>
+<li>Withholding period per record; Harvest warns of a block still waiting</li>
+<li>An instruction from the office shows on the operator's phone; with Store on, the product comes off the shelf</li></ul></details>
+            
+          </div>
+        </article>
+        <article id="m-lande" class="app">
+          <div class="pr"><img src="photos/pcs-app-lande.webp" srcset="photos/pcs-app-lande-480.webp 480w, photos/pcs-app-lande.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Tractor with a planter on a maize field, silos in the background" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20L9 6h6l6 14z"></path><path d="M6.5 15.5h11M8.5 11h7"></path></svg><span>Croplands</span></h4>
+            <p class="vir">Field crops</p>
+            <p>Maize, soya, sunflower, dry beans, wheat, canola. The plan for a season, the work and its cost, the harvest to the silo and the sale against SAFEX, offline and in one place.</p>
+            <details><summary>What it does<span class="vh">: Croplands</span></summary><ul><li>Fields from a KML file, seasons, crop plans and a rotation sheet per field</li>
+<li>Planting, spraying, fertiliser, tillage, from the phone; job cards for the operator</li>
+<li>Budget per crop per hectare, actual cost, gross margin, break-even yield</li>
+<li>Rain gauges per field from Weather; machines from Workshop; products from Store</li></ul></details>
+            
+          </div>
+        </article>
+      </div>
+    </div>
+    <div class="groep g1">
+      <h3>Livestock</h3>
+      <div class="rooster">
+        <article id="m-kudde" class="app wyd">
+          <div class="pr"><img src="photos/pcs-app-kudde.webp" srcset="photos/pcs-app-kudde-480.webp 480w, photos/pcs-app-kudde.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="A herd of cattle grazing in the veld" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6.5h12v5.5a6 6 0 01-12 0z"></path><path d="M6 7.2L2.6 5.6c-.7 2 .3 3.6 3.4 4M18 7.2l3.4-1.6c.7 2-.3 3.6-3.4 4"></path><path d="M8.7 6.4C8.4 4.3 9 3.3 10 3M15.3 6.4c.3-2.1-.3-3.1-1.3-3.4"></path><path d="M9.5 15.5h5"></path><circle cx="9.6" cy="11" r=".9"></circle><circle cx="14.4" cy="11" r=".9"></circle></svg><span>Herd</span></h4>
+            <p class="vir">Livestock farmers</p>
+            <p>Every animal by ear tag, and what happens to it: births, weighings, treatments, moves between camps, sales and deaths. Recorded at the crush with no signal, with where each animal is, its last weight and its withdrawal period worked out for you.</p>
+            <details><summary>What it does<span class="vh">: Herd</span></summary><ul><li>Animal register by ear tag, with parentage and calvings</li>
+<li>Treatments and withdrawal periods; medicines off Store's shelf</li>
+<li>Weigh and treat sessions, tag scanning, whole-camp moves</li>
+<li>Cattle and sheep each their own screen; goats and pigs to follow</li></ul></details>
+            <div class="byvoeg"><p class="vir">Optional add-on</p><p><strong>Dairy</strong> · For milking herds, built on the same animals.</p><ul><li>Parlour and bulk tank on the phone, with withheld cows flagged before their milk reaches the tank</li>
+<li>Milk quality and the buyer's statement checked against your own loads</li>
+<li>Breeding, pregnancy checks, dry-offs and calf rearing</li>
+<li>A morning sheet per dairy in the inbox before the day starts</li></ul></div>
+          </div>
+        </article>
+      </div>
+    </div>
+    <div class="groep g5">
+      <h3>Store, machines, water and energy</h3>
+      <div class="rooster">
+        <article id="m-stoor" class="app">
+          <div class="pr"><img src="photos/pcs-app-stoor.webp" srcset="photos/pcs-app-stoor-480.webp 480w, photos/pcs-app-stoor.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Farm store with shelves of drums, bags and containers" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8l8-4 8 4v9l-8 4-8-4z"></path><path d="M4 8l8 4 8-4M12 12v9"></path></svg><span>Store</span></h4>
+            <p class="vir">The farm store</p>
+            <p>Medicines, fertiliser, feed, chemicals, seed, packaging and spares. What came in, what went out to whom and for what, and what is left, tidy enough for an audit.</p>
+            <details><summary>What it does<span class="vh">: Store</span></summary><ul><li>Batches and expiry dates; what expires first goes out first</li>
+<li>Suppliers, invoices and cost per delivery</li>
+<li>Stock takes and write-offs with a reason; nothing is ever deleted</li>
+<li>One product list with Sprays, Herd's medicines and Packhouse's packaging</li></ul></details>
+            
+          </div>
+        </article>
+        <article id="m-werkswinkel" class="app">
+          <div class="pr"><img src="photos/pcs-app-werkswinkel.webp" srcset="photos/pcs-app-werkswinkel-480.webp 480w, photos/pcs-app-werkswinkel.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Tractor with its bonnet open in the farm workshop" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.6 5.1a4.8 4.8 0 00-6.2 6.2l-7.1 7.1a2.2 2.2 0 003.1 3.1l7.1-7.1a4.8 4.8 0 006.2-6.2l-2.9 2.9-3-3z"></path></svg><span>Workshop</span></h4>
+            <p class="vir">Implements &amp; vehicles</p>
+            <p>Every bakkie, tractor, implement, pump and pivot in one asset register: what each needs in maintenance and when, what was done, what went into it and what it costs.</p>
+            <details><summary>What it does<span class="vh">: Workshop</span></summary><ul><li>Maintenance plan per machine, on hours or kilometres</li>
+<li>Job cards, parts and cost; breakdown and repair history</li>
+<li>Fuel and meter readings from the phone, never a price on the phone</li>
+<li>The same machine list for Croplands, Water and Diesel</li></ul></details>
+            
+          </div>
+        </article>
+        <article id="m-water" class="app">
+          <div class="pr"><img src="photos/pcs-app-water.webp" srcset="photos/pcs-app-water-480.webp 480w, photos/pcs-app-water.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Irrigation on a field, with a pump house and solar panels" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c3.5 4.2 5.5 7 5.5 9.5a5.5 5.5 0 01-11 0c0-2.5 2-5.3 5.5-9.5z"></path></svg><span>Water</span></h4>
+            <p class="vir">Irrigation &amp; boreholes</p>
+            <p>Where the water comes from, how much moved, how much of the allocation is used and how much each block got, so the water story is a record rather than an argument.</p>
+            <details><summary>What it does<span class="vh">: Water</span></summary><ul><li>Meters, dams and boreholes with a low mark; the Water round on the phone</li>
+<li>Allocation per water year, against last year's pattern</li>
+<li>Water per block in m³ and mm beside the rain; quality tests with the lab's paper</li></ul></details>
+            
+          </div>
+        </article>
+        <article id="m-diesel" class="app">
+          <div class="pr"><img src="photos/pcs-app-diesel.webp" srcset="photos/pcs-app-diesel-480.webp 480w, photos/pcs-app-diesel.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Man with a phone at the farm's diesel tank and pump" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V5a2 2 0 012-2h6a2 2 0 012 2v16"></path><path d="M3 21h14"></path><path d="M8 7h4v4H8z"></path><path d="M15 9h2a2 2 0 012 2v5a1.5 1.5 0 003 0V9l-2.5-2.5"></path></svg><span>Diesel</span></h4>
+            <p class="vir">Tanks &amp; the SARS refund</p>
+            <p>Tanks, deliveries, dispensing per machine, stock and the machines' logbooks, and every VAT period the SARS diesel refund pack, ready to file on eFiling.</p>
+            <details><summary>What it does<span class="vh">: Diesel</span></summary><ul><li>A delivery from the phone with the invoice's photo; the office adds the price</li>
+<li>Dispensing per machine and operator; dips and stock takes close the books</li>
+<li>A meter reading that does not add up, or use outside the norm, is flagged: saved, never refused</li>
+<li>The claim by SARS's method, a shortfall carried into the next period</li></ul></details>
+            
+          </div>
+        </article>
+        <article id="m-krag" class="app">
+          <div class="pr"><img src="photos/pcs-app-krag.webp" srcset="photos/pcs-app-krag-480.webp 480w, photos/pcs-app-krag.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Farmer reading an electricity meter beside solar panels and a pump house" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 13.5h6L10 22l9-11.5h-6z"></path></svg><span>Energy</span></h4>
+            <p class="vir">Electricity</p>
+            <p>What electricity costs the farm and whether the bill is right, where it goes, the generators and solar, and load-shedding.</p>
+            <details><summary>What it does<span class="vh">: Energy</span></summary><ul><li>Eskom's tariffs loaded every year; a municipality's from its July schedule</li>
+<li>Every bill recalculated and flagged: wrong tariff, VAT, two estimates running, over the NMD</li>
+<li>Loads and meters; readings with a photo from the phone; cost per load and per hectare</li>
+<li>Load-shedding schedules, with the pumps in order of importance</li></ul></details>
+            
+          </div>
+        </article>
+      </div>
+    </div>
+    <div class="groep g4">
+      <h3>The office</h3>
+      <div class="rooster">
+        <article id="m-owner" class="app">
+          <div class="pr"><img src="photos/pcs-app-owner.webp" srcset="photos/pcs-app-owner-480.webp 480w, photos/pcs-app-owner.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Farmer with a tablet in a maize field, a centre pivot behind him" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"></path><path d="M7 20v-6M12 20V8M17 20v-9"></path></svg><span>Owner</span></h4>
+            <p class="vir">Owners &amp; managers</p>
+            <p>The office Home, for the owner and the manager: every app as a tile with today's number, the farm's details and last invoice, Plaashek's messages, and behind each tile that app's own screen.</p>
+            <details><summary>What it does<span class="vh">: Owner</span></summary><ul><li>One login; owner, manager or viewer sees what their role allows</li>
+<li>Each app's screen: figures, charts, what needs a decision, reports to Excel or PDF</li>
+<li>Settings per app, office users, and an audit trail of every change</li>
+<li>Training manuals per role and per phone job; all your data downloaded as CSV whenever you like</li></ul></details>
+            
+          </div>
+        </article>
+        <article id="m-jaareinde" class="app">
+          <div class="pr"><img src="photos/pcs-app-jaareinde.webp" srcset="photos/pcs-app-jaareinde-480.webp 480w, photos/pcs-app-jaareinde.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Farmer shaking hands with his accountant over a desk of files" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4z"></path><path d="M4 10h16M8 3v4M16 3v4"></path><path d="M9 15l2 2 4-4"></path></svg><span>Year-end</span></h4>
+            <p class="vir">For the accountant</p>
+            <p>The accountant's year-end pack from what Plaashek already holds: one indexed zip with an index PDF, an Excel workbook of schedules and every document filed under its reference, so the financial statements and the tax return are compiled faster and with fewer queries.</p>
+            <details><summary>What it does<span class="vh">: Year-end</span></summary><ul><li>Every app gives its year's schedules; a checklist shows what is there and what is still missing</li>
+<li>Year-end counts scheduled ahead: the herd, the store and the diesel dip</li>
+<li>Quantities reconcile before money does: cartons, head, litres and stock against the records</li>
+<li>Not bookkeeping: the pack feeds your accountant's Sage, Xero, Pastel or CaseWare</li></ul></details>
+            
+          </div>
+        </article>
+        <article id="m-ki" class="app">
+          <div class="pr"><img src="photos/pcs-app-ki.webp" srcset="photos/pcs-app-ki-480.webp 480w, photos/pcs-app-ki.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Farmer looking thoughtfully at a phone with a message on its screen" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"></path><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"></path></svg><span>AI · Ask Plaasj<span class="rooi">a</span>p<span class="rooi">i</span>e</span></h4>
+            <p class="vir">Artificial intelligence</p>
+            <p>Ask your farm a question and get an answer from your own records: every app gives its figures, and Claude reads them. A morning watch over every app on every farm; add Plaasjapie on any tier for questions, the written weekly letter and the pay run check.</p>
+            <details><summary>What it does<span class="vh">: AI · Ask Plaasjapie</span></summary><ul><li>Morning watch: what needs attention, across every app</li>
+<li>The written weekly letter by e-mail, every number checked against your records</li>
+<li>Questions in plain language, with a link to the records behind the answer</li>
+<li>Only the figures for your question go to the language model; nothing is trained on them</li></ul></details>
+            
+          </div>
+        </article>
+        <article id="m-oudit" class="app">
+          <div class="pr"><img src="photos/pcs-app-oudit.webp" srcset="photos/pcs-app-oudit-480.webp 480w, photos/pcs-app-oudit.webp 794w" sizes="(max-width:700px) 92vw, 560px" width="794" height="534" alt="Woman with a clipboard checking boxes of fruit in a cold room" loading="lazy" decoding="async"></div>
+          <div class="tk">
+            <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16H6z"></path><path d="M9.5 4V2.5h5V4"></path><path d="M9 12.5l2 2 4-4.5"></path></svg><span>Audit</span><span class="soon">Coming</span></h4>
+            <p class="vir">Compliance</p>
+            <p>Audit evidence pulled from the records you already keep. GlobalG.A.P., SIZA and buyer requirements assembled from Orchard, Packhouse, Herd, Store and Sprays instead of dug up in a hurry.</p>
+            <details><summary>What it does<span class="vh">: Audit</span></summary><ul><li>Evidence gathered automatically</li>
+<li>Gaps flagged before audit week</li>
+<li>Export and buyer requirements</li></ul></details>
+            
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <section id="custom" style="background:#EAE5D9;border-top:1px solid #DED8CA;border-bottom:1px solid #DED8CA">
-    <div style="max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))">
-      <div style="min-width:0;position:relative;min-height:420px;background:#DDD7C7">
-        <img src="photos/pcs-custom.webp" alt="Hands on a laptop with a harvest spreadsheet open" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-      <div style="min-width:0;padding:64px 24px;display:flex;flex-direction:column;justify-content:center;gap:20px">
-        <p style="margin:0;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#605B52">Custom builds</p>
-        <h2 style="margin:0;font-size:clamp(1.8rem,3.2vw,2.5rem);line-height:1.06;letter-spacing:-0.03em;font-weight:700;max-width:20ch">When the spreadsheet has become the business.</h2>
-        <p style="margin:0;font-size:1.05rem;line-height:1.6;color:#3A372F;max-width:48ch">Feedlot rations, nursery stock counts, cold-store movements, contractor billing, intake for a crop nobody else supports — the records that never fit anyone's standard system. If it lives in a workbook only one person understands, and the farm stops when they're away, it should be an app.</p>
-        <ul style="margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px 24px;font-size:14px;color:#605B52">
-          <li>Scoped in a fixed-price discovery</li>
-          <li>Built offline-first like the rest</li>
-          <li>Your data stays yours, exportable</li>
-          <li>Integrates with what you run now</li>
-        </ul>
-        <div>
-          <a href="#contact" style="display:inline-block;background:#3A5A32;color:#FBF9F4;font-size:15px;font-weight:600;padding:14px 24px;margin-top:6px" class="x12">Talk about a build</a>
-        </div>
-      </div>
-    </div>
+  <section id="languages" class="wrap twee"><div><h2>Every screen in the language of the person using it.</h2><p>A farm runs in more than one language, so Plaashek does too. The office works in Afrikaans or English; the phones in the field speak the language of the team carrying them. That means fewer mistakes at capture, faster training and records your people trust.</p></div><ul class="lys"><li><h3>In the office</h3><p>Owners, managers and office staff work in Afrikaans or English, with manuals and training material in both.</p></li><li><h3>On the phones</h3><p>Six languages for the teams in the field, set per farm:</p><ul class="tale"><li><span lang="af">Afrikaans</span> <small>Office and phones</small></li><li><span lang="en">English</span> <small>Office and phones</small></li><li><span lang="zu">isiZulu</span> <small>Phones</small></li><li><span lang="xh">isiXhosa</span> <small>Phones</small></li><li><span lang="st">Sesotho</span> <small>Phones</small></li><li><span lang="pt">Português</span> <small>Phones</small></li></ul></li><li><h3>Two languages on one screen</h3><p>A phone can show two languages side by side, such as English with isiZulu, so the foreman and the team read the same screen: <em>Present / <span lang="zu">Ukhona</span></em>.</p></li></ul></section>
+
+  <section id="insight" class="wrap twee"><div><h2>Records are the input. Decisions are the point.</h2><p>Every entry your team makes should come back as something you can make decisions with — not just another report waiting for someone to read it.</p></div><ul class="lys"><li><h3>Weather risk, before it costs you</h3><p>The forecast read against your spray programme, harvest window and labour plan, so you decide on Thursday rather than explain on Monday.</p></li><li><h3>Trends across seasons</h3><p>What goes wrong on the same block every year, surfaced from your own notes and data, without digging through spreadsheets.</p></li><li><h3>Traceability that is already done</h3><p>Block to pallet, herd to treatment. When the auditor or the buyer asks next month, the answer is already in the system.</p></li></ul></section>
+
+  <section id="how" class="groen"><div class="wrap"><div class="intro"><h2>We walk the farm first.</h2><p>Software that doesn't match how your people already work gets abandoned by week three. So we start with time on the farm, not a feature list.</p></div><ol class="stappe"><li><h3>Time on the farm</h3><p>We ride along, watch what gets written on which clipboard, and find where the numbers actually come apart.</p></li><li><h3>Set up with your farm data</h3><p>Your camps, blocks, cultivars, teams, lines and spray programmes loaded in — so day one looks like your farm, not a demo.</p></li><li><h3>Train the people using it</h3><p>On the phones they already carry, in Afrikaans or English, and on the phones also in Portuguese, isiZulu, isiXhosa or Sesotho, until it is second nature. Every app ships with a full manual, training material and a quick reference guide for the people who only need the one screen.</p></li><li><h3>Continuous support</h3><p>Season support on WhatsApp, and changes as the operation changes. You speak to the people who built it.</p></li></ol></div></section>
+
+  <section id="custom" class="wrap pas">
+    <div class="pr"><img src="photos/pcs-custom.webp" srcset="photos/pcs-custom-480.webp 480w, photos/pcs-custom.webp 794w" sizes="(max-width:900px) 92vw, 560px" width="794" height="534" alt="Hands on a laptop with a harvest spreadsheet open" loading="lazy" decoding="async"></div>
+    <div><h2>When the spreadsheet has become the business.</h2><p>Feedlot rations, nursery stock counts, cold-store movements, contractor billing, intake for a crop nobody else supports — the records that never fit anyone's standard system. If it lives in a workbook only one person understands, and the farm stops when they're away, it should be an app.</p><ul class="merk"><li>Scoped in a fixed-price discovery</li>
+<li>Built offline-first like the rest</li>
+<li>Your data stays yours, exportable</li>
+<li>Integrates with what you run now</li></ul><a class="btn" href="#contact">Talk about a build</a></div>
   </section>
 
-  
-  <section id="pricing" style="max-width:1180px;margin:0 auto;padding:88px 24px">
-    <p style="margin:0 0 18px;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#605B52">Working together</p>
-    <h2 style="margin:0 0 40px;font-size:clamp(1.8rem,3.2vw,2.5rem);line-height:1.06;letter-spacing:-0.03em;font-weight:700;max-width:24ch">Three ways your farms start with us.</h2>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px">
-      <div style="background:#FBF9F4;border:1px solid #DED8CA;padding:30px;display:flex;flex-direction:column;gap:14px">
-        <h3 style="margin:0;font-size:1.2rem;font-weight:700">One app</h3>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F;flex:1">Pick the one app that solves this season's biggest problem. Monthly licence per farm, setup and training included.</p>
-        <p style="margin:0;font-size:13px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#3A5A32">Priced per farm</p>
-      </div>
-      <div style="background:#201E1A;color:#F4F1EA;border:1px solid #201E1A;padding:30px;display:flex;flex-direction:column;gap:14px">
-        <h3 style="margin:0;font-size:1.2rem;font-weight:700">Select what you need</h3>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#E7E2D6;flex:1">Weather, Workers and Field Notes are in; pick the apps your operation still needs: harvest, packhouse, livestock, store, water, sprays, field crops, workshop, diesel, electricity, year-end, all on one set of data. Best value once more than one person is recording.</p>
-        <p style="margin:0;font-size:13px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#C6BDA6">Bundled licence</p>
-      </div>
-      <div style="background:#FBF9F4;border:1px solid #DED8CA;padding:30px;display:flex;flex-direction:column;gap:14px">
-        <h3 style="margin:0;font-size:1.2rem;font-weight:700">Custom build</h3>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#3A372F;flex:1">Start with a discovery, then a fixed quote for the build. Support and changes on a retainer after that.</p>
-        <p style="margin:0;font-size:13px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#3A5A32">GET A QUOTE</p>
-      </div>
-    </div>
-    <p style="margin:22px 0 0;font-size:14px;color:#605B52;max-width:70ch">Prices depend on hectares, herd size, packhouse throughput and how many people record. Send a message and we'll give you a number the same week.</p>
-  </section>
-  
+  <section id="pricing" class="wrap"><h2>Three ways your farms start with us.</h2><div class="pryse"><div class=""><h3>One app</h3><p>Pick the one app that solves this season's biggest problem. Monthly licence per farm, setup and training included.</p><p class="wat">Priced per farm</p></div><div class="mid"><h3>Select what you need</h3><p>Weather, Workers and Field Notes are in; pick the apps your operation still needs: harvest, packhouse, livestock, store, water, sprays, field crops, workshop, diesel, electricity, year-end, all on one set of data. Best value once more than one person is recording.</p><p class="wat">Bundled licence</p></div><div class=""><h3>Custom build</h3><p>Start with a discovery, then a fixed quote for the build. Support and changes on a retainer after that.</p><p class="wat">Get a quote</p></div></div><p class="nota">Prices depend on hectares, herd size, packhouse throughput and how many people record. Send a message and we'll give you a number the same week.</p></section>
 
-  <section style="background:#FBF9F4;border-top:1px solid #DED8CA;border-bottom:1px solid #DED8CA">
-    <div style="max-width:900px;margin:0 auto;padding:72px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px;align-items:center">
-      <blockquote style="margin:0;min-width:0">
-        <p style="margin:0 0 20px;font-size:clamp(1.25rem,2.4vw,1.7rem);line-height:1.35;letter-spacing:-0.02em;font-weight:500;font-style:italic">“Every carton of litchis we export can be traced back to the block and the team that picked it. The digital apps took the paper out of the operation — the pickers get paid on accurate counts, and for the first time I have real data to work with.”</p>
-        <footer style="font-size:14px;color:#605B52">Litchi Farmer, Mpumalanga</footer>
-      </blockquote>
-      <div style="min-width:0;justify-self:center;width:180px;height:180px;background:#E8E3D6;border:1px solid #DED8CA;position:relative">
-        <img src="photos/pcs-quote.webp" alt="Pickers harvesting litchis in an orchard" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-      </div>
-    </div>
-  </section>
+  <section class="sand"><div class="wrap aanhaling">
+    <div class="pr"><img src="photos/pcs-quote.webp" width="356" height="240" alt="Pickers harvesting litchis in an orchard" loading="lazy" decoding="async"></div>
+    <blockquote><p>“Every carton of litchis we export can be traced back to the block and the team that picked it. The digital apps took the paper out of the operation — the pickers get paid on accurate counts, and for the first time I have real data to work with.”</p><footer>Litchi Farmer, Mpumalanga</footer></blockquote>
+  </div></section>
 
-  <section id="faq" style="max-width:820px;margin:0 auto;padding:88px 24px">
-    <p style="margin:0 0 18px;font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#605B52">FAQ</p>
-    <h2 style="margin:0 0 36px;font-size:clamp(1.8rem,3.2vw,2.5rem);line-height:1.06;letter-spacing:-0.03em;font-weight:700">The questions we always get.</h2>
+  <section id="faq" class="wrap smal"><h2>The questions we always get.</h2>
+      <details open><summary>What exactly is a PWA (Progressive Web App), in farm terms?</summary><p>An app you install from a link instead of an app store. You send someone a web address, they open it once and tap "add to home screen", and from then on it behaves like any other app: its own icon on the home screen, opens full screen with no browser bars, works with no signal, and keeps its data on the phone. Your people don't need a Play Store or Apple ID, they don't need to remember a password for an app account, and nobody has to sideload an APK that arrives on WhatsApp.</p><p>The practical difference shows up when something needs to change. We deploy a fix and every phone on the farm has it the next time it opens — no update to chase around, no seasonal worker three versions behind, and no app-store review sitting in a queue for a week while your harvest carries on. It also means one build serves the foreman's Android, the packhouse tablet and the office laptop, instead of three separate things to maintain.</p></details>
+      <details><summary>Will it really work where there's no reception?</summary><p>Yes — that is the whole point of building it this way. The app itself and the data your team works with live on the phone, so it opens and runs the same whether there are four bars of signal or none. Captures are written to the phone first and held in a register: bin counts, treatments, photos, voice notes, everything. The person recording sees it saved immediately, because it is saved — the sync is a separate problem the app handles on its own.</p><p>When the phone finds signal again — at the shed, at the gate, in the yard or on the way to town — the data uploads in the background, in order, without anyone pressing a button. If the battery dies or the app is closed halfway through a block, nothing is lost; it picks up where it stopped. And because each device keeps its own data, two people recording in different parts of the farm never overwrite each other: the records merge when they both come back into coverage.</p></details>
+      <details><summary>Do my people need new phones?</summary><p>Almost never. Any reasonably recent Android phone or iPhone runs it, and that includes the entry-level handsets most farm staff actually carry. The apps are built light on purpose — small downloads, little storage, no heavy graphics — because the phone in the field is rarely the newest one on the farm. The interfaces are designed for those conditions too: big buttons that work through gloves, high contrast that stays readable in full sun, and screens that can be completed one-handed while you're doing something else.</p><p>If you are buying devices for the field anyway, we'll tell you what to look for — battery life over specification, a screen bright enough to matter, a rugged case rather than an expensive phone — and which models have survived dust, heat and a long day in the back of a bakkie on other farms. There's no hardware to buy from us; the advice is just part of getting it working.</p></details>
+      <details><summary>Who owns the data, and can I get it out?</summary><p>You do. Every record your people capture belongs to the farm, not to us. It is kept in your farm's own installation on a South African server, and nothing is sold, shared with a third party, or used to train anything outside your own operation. Three things send information to an AI model: Plaasjapie sends the figures for the question you ask, and Diesel's invoice reading sends the photo of an invoice, both only once you switch them on; and a spoken field note is sent to be written out as text. None of it is used to train the model. Export to an Excel spreadsheet whenever you like, on your own schedule, and if you ever leave you take the full history with you in a format you can open without us. No exit fee, no data held hostage, no last-minute negotiation. We'd rather earn the next season than lock you in.</p><p>On the technical side we fit in with what you have. If there is already a server, an accounting package, a scale system or a packhouse line with its own software, we work alongside it and integrate where it makes sense. If there isn't much yet, we'll recommend what has actually worked on other farms — backups, connectivity, who holds which login — rather than sell you infrastructure you don't need.</p></details>
+      <details><summary>How long before we're using it?</summary><p>For the existing apps, usually a week or two. Week one is the farm visit and setup: we load your blocks, camps, cultivars, teams, lines and spray programmes, connect whatever data you already keep, and check it against what is actually on the ground. Week two is training on the phones your people already carry, followed by a live run on real work — a day of harvest, an intake, a treatment round — with us on hand to fix what doesn't fit. After that you are recording for real, and we stay available on WhatsApp through the first season.</p><p>A custom build depends on scope. It starts with a fixed-price discovery of a week or two, which ends in a written scope and a firm quote — so you know the cost and the timeline before you commit to anything. Small solutions are often live within a month; a system that spans the packhouse and the office takes longer, and we'd rather say that up front than halfway through.</p></details>
+      </section>
 
-    <div style="border-top:1px solid #DED8CA">
-      <details open="open"><summary style="width:100%;background:transparent;border:0;padding:22px 0;display:flex;gap:20px;align-items:baseline;text-align:left;cursor:pointer;color:#1E1C18;list-style:none" class="x13"><span style="flex:1;font-size:1.05rem;font-weight:600;line-height:1.4">What exactly is a PWA (Progressive Web App), in farm terms?</span><span class="fq" style="font-size:1.3rem;line-height:1;color:#3A5A32"></span></summary><p style="margin:0;padding:0 0 24px;max-width:64ch;font-size:15px;line-height:1.6;color:#3A372F">An app you install from a link instead of an app store. You send someone a web address, they open it once and tap "add to home screen", and from then on it behaves like any other app: its own icon on the home screen, opens full screen with no browser bars, works with no signal, and keeps its data on the phone. Your people don't need a Play Store or Apple ID, they don't need to remember a password for an app account, and nobody has to sideload an APK that arrives on WhatsApp.<br><br>The practical difference shows up when something needs to change. We deploy a fix and every phone on the farm has it the next time it opens — no update to chase around, no seasonal worker three versions behind, and no app-store review sitting in a queue for a week while your harvest carries on. It also means one build serves the foreman's Android, the packhouse tablet and the office laptop, instead of three separate things to maintain.</p></details>
-    </div>
-
-    <div style="border-top:1px solid #DED8CA">
-      <details><summary style="width:100%;background:transparent;border:0;padding:22px 0;display:flex;gap:20px;align-items:baseline;text-align:left;cursor:pointer;color:#1E1C18;list-style:none" class="x14"><span style="flex:1;font-size:1.05rem;font-weight:600;line-height:1.4">Will it really work where there's no reception?</span><span class="fq" style="font-size:1.3rem;line-height:1;color:#3A5A32"></span></summary><p style="margin:0;padding:0 0 24px;max-width:64ch;font-size:15px;line-height:1.6;color:#3A372F">Yes — that is the whole point of building it this way. The app itself and the data your team works with live on the phone, so it opens and runs the same whether there are four bars of signal or none. Captures are written to the phone first and held in a register: bin counts, treatments, photos, voice notes, everything. The person recording sees it saved immediately, because it is saved — the sync is a separate problem the app handles on its own.<br><br>When the phone finds signal again — at the shed, at the gate, in the yard or on the way to town — the data uploads in the background, in order, without anyone pressing a button. If the battery dies or the app is closed halfway through a block, nothing is lost; it picks up where it stopped. And because each device keeps its own data, two people recording in different parts of the farm never overwrite each other: the records merge when they both come back into coverage.</p></details>
-    </div>
-
-    <div style="border-top:1px solid #DED8CA">
-      <details><summary style="width:100%;background:transparent;border:0;padding:22px 0;display:flex;gap:20px;align-items:baseline;text-align:left;cursor:pointer;color:#1E1C18;list-style:none" class="x15"><span style="flex:1;font-size:1.05rem;font-weight:600;line-height:1.4">Do my people need new phones?</span><span class="fq" style="font-size:1.3rem;line-height:1;color:#3A5A32"></span></summary><p style="margin:0;padding:0 0 24px;max-width:64ch;font-size:15px;line-height:1.6;color:#3A372F">Almost never. Any reasonably recent Android phone or iPhone runs it, and that includes the entry-level handsets most farm staff actually carry. The apps are built light on purpose — small downloads, little storage, no heavy graphics — because the phone in the field is rarely the newest one on the farm. The interfaces are designed for those conditions too: big buttons that work through gloves, high contrast that stays readable in full sun, and screens that can be completed one-handed while you're doing something else.<br><br>If you are buying devices for the field anyway, we'll tell you what to look for — battery life over specification, a screen bright enough to matter, a rugged case rather than an expensive phone — and which models have survived dust, heat and a long day in the back of a bakkie on other farms. There's no hardware to buy from us; the advice is just part of getting it working.</p></details>
-    </div>
-
-    <div style="border-top:1px solid #DED8CA">
-      <details><summary style="width:100%;background:transparent;border:0;padding:22px 0;display:flex;gap:20px;align-items:baseline;text-align:left;cursor:pointer;color:#1E1C18;list-style:none" class="x16"><span style="flex:1;font-size:1.05rem;font-weight:600;line-height:1.4">Who owns the data, and can I get it out?</span><span class="fq" style="font-size:1.3rem;line-height:1;color:#3A5A32"></span></summary><p style="margin:0;padding:0 0 24px;max-width:64ch;font-size:15px;line-height:1.6;color:#3A372F">You do. Every record your people capture belongs to the farm, not to us. It is kept in your farm's own installation on a South African server, and nothing is sold, shared with a third party, or used to train anything outside your own operation. Two things send information to an AI model, and only once you switch them on: Plaasjapie sends the figures for the question you ask, and Diesel's invoice reading sends the photo of an invoice. Neither is used to train the model. Export to an Excel spreadsheet whenever you like, on your own schedule, and if you ever leave you take the full history with you in a format you can open without us. No exit fee, no data held hostage, no last-minute negotiation. We'd rather earn the next season than lock you in.<br><br>On the technical side we fit in with what you have. If there is already a server, an accounting package, a scale system or a packhouse line with its own software, we work alongside it and integrate where it makes sense. If there isn't much yet, we'll recommend what has actually worked on other farms — backups, connectivity, who holds which login — rather than sell you infrastructure you don't need.</p></details>
-    </div>
-
-    <div style="border-top:1px solid #DED8CA;border-bottom:1px solid #DED8CA">
-      <details><summary style="width:100%;background:transparent;border:0;padding:22px 0;display:flex;gap:20px;align-items:baseline;text-align:left;cursor:pointer;color:#1E1C18;list-style:none" class="x17"><span style="flex:1;font-size:1.05rem;font-weight:600;line-height:1.4">How long before we're using it?</span><span class="fq" style="font-size:1.3rem;line-height:1;color:#3A5A32"></span></summary><p style="margin:0;padding:0 0 24px;max-width:64ch;font-size:15px;line-height:1.6;color:#3A372F">For the existing apps, usually a week or two. Week one is the farm visit and setup: we load your blocks, camps, cultivars, teams, lines and spray programmes, connect whatever data you already keep, and check it against what is actually on the ground. Week two is training on the phones your people already carry, followed by a live run on real work — a day of harvest, an intake, a treatment round — with us on hand to fix what doesn't fit. After that you are recording for real, and we stay available on WhatsApp through the first season.<br><br>A custom build depends on scope. It starts with a fixed-price discovery of a week or two, which ends in a written scope and a firm quote — so you know the cost and the timeline before you commit to anything. Small solutions are often live within a month; a system that spans the packhouse and the office takes longer, and we'd rather say that up front than halfway through.</p></details>
-    </div>
-  </section>
-
-
-  <section id="contact" style="background:#3A5A32;color:#F4F1EA">
-    <div style="max-width:1180px;margin:0 auto;padding:80px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:48px">
-      <div style="min-width:0">
-        <h2 style="margin:0 0 18px;font-size:clamp(1.9rem,3.4vw,2.7rem);line-height:1.05;letter-spacing:-0.03em;font-weight:700;max-width:20ch">Tell us what your farm is still writing on paper.</h2>
-        <p style="margin:0;font-size:1.05rem;line-height:1.6;color:#D8E2D0;max-width:46ch">A message is enough to start. We'll ask a few questions, and if we're not the right solution we'll say so.</p>
-      </div>
-      <div style="min-width:0;display:flex;flex-direction:column;gap:22px">
-        <fieldset id="kies" data-hello="Hello Plaashek. I am interested in:" data-none="more information" data-other="Other" data-subject="Plaashek enquiry" style="margin:0;padding:0;border:0;min-width:0">
-          <legend style="padding:0;margin:0 0 6px;font-size:11px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#CBD9C2">What are you interested in?</legend>
-          <p style="margin:0 0 14px;font-size:14px;color:#D8E2D0">Pick as many as you like; it goes into your message.</p>
-          <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px 18px"><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Owner" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Owner</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Weather" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Weather</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Herd" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Herd</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Dairy" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Dairy</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Workers" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Workers</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Orchard" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Orchard</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Packhouse" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Packhouse</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Store" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Store</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Field Notes" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Field Notes</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Workshop" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Workshop</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Water" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Water</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Sprays" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Sprays</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Croplands" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Croplands</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Diesel" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Diesel</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Energy" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Energy</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="AI · Ask Plaasjapie" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">AI · Ask Plaasjapie</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Audit (coming)" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Audit (coming)</label><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#F4F1EA;cursor:pointer"><input type="checkbox" value="Year-end" style="width:17px;height:17px;margin:0;accent-color:#F4F1EA">Year-end</label></div>
-          <label style="display:flex;align-items:center;gap:10px;margin-top:14px;font-size:14px;color:#F4F1EA"><span style="flex:0 0 auto">Other</span><input type="text" maxlength="200" class="ander" placeholder="Something else you want an app for" style="flex:1;min-width:0;background:transparent;border:0;border-bottom:1px solid rgba(244,241,234,0.45);color:#F4F1EA;font:inherit;font-size:14px;padding:6px 0;outline:0"></label>
+  <section id="contact" class="kontak">
+    <div class="wrap twee">
+      <div><h2>Tell us what your farm is still writing on paper.</h2><p>A message is enough to start. We'll ask a few questions, and if we're not the right solution we'll say so.</p><dl><div><dt>Phone</dt><dd><a href="tel:+27834565646">+27 83 456 5646</a></dd></div><div><dt>Email</dt><dd><a href="mailto:info@plaashek.co.za">info@plaashek.co.za</a></dd></div><div><dt>Based in</dt><dd>South Africa</dd></div><div><dt>We work in</dt><dd>Afrikaans &amp; English</dd></div></dl></div>
+      <div>
+        <fieldset id="kies" data-hello="Hello Plaashek. I am interested in:" data-none="more information" data-other="Other" data-subject="Plaashek enquiry">
+          <legend>What are you interested in?</legend>
+          <p>Pick as many as you like; it goes into your message.</p>
+          <div class="kies"><label><input type="checkbox" value="Owner"><span>Owner</span></label><label><input type="checkbox" value="Weather"><span>Weather</span></label><label><input type="checkbox" value="Herd"><span>Herd</span></label><label><input type="checkbox" value="Dairy"><span>Dairy</span></label><label><input type="checkbox" value="Workers"><span>Workers</span></label><label><input type="checkbox" value="Orchard"><span>Orchard</span></label><label><input type="checkbox" value="Packhouse"><span>Packhouse</span></label><label><input type="checkbox" value="Store"><span>Store</span></label><label><input type="checkbox" value="Field Notes"><span>Field Notes</span></label><label><input type="checkbox" value="Workshop"><span>Workshop</span></label><label><input type="checkbox" value="Water"><span>Water</span></label><label><input type="checkbox" value="Sprays"><span>Sprays</span></label><label><input type="checkbox" value="Croplands"><span>Croplands</span></label><label><input type="checkbox" value="Diesel"><span>Diesel</span></label><label><input type="checkbox" value="Energy"><span>Energy</span></label><label><input type="checkbox" value="AI · Ask Plaasjapie"><span>AI · Ask Plaasjapie</span></label><label><input type="checkbox" value="Audit (coming)"><span>Audit (coming)</span></label><label><input type="checkbox" value="Year-end"><span>Year-end</span></label></div>
+          <label class="ander"><span>Other</span><input type="text" maxlength="200" autocomplete="off" placeholder="Something else you want an app for"></label>
         </fieldset>
-        <div style="display:flex;flex-wrap:wrap;gap:12px">
-          <a id="wa-kontak" href="https://wa.me/27834565646" target="_blank" rel="noopener" style="display:inline-block;background:#F4F1EA;color:#3A5A32;font-size:15px;font-weight:600;padding:15px 26px" class="x18">WhatsApp us</a>
-          <a id="epos-kontak" href="mailto:info@plaashek.co.za?subject=Plaashek%20enquiry" style="display:inline-block;border:1px solid rgba(244,241,234,0.45);color:#F4F1EA;font-size:15px;font-weight:600;padding:15px 26px" class="x19">Send an email</a>
-        </div>
-        <dl style="margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px 24px;font-size:15px">
-          <div>
-            <dt style="font-size:11px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#CBD9C2;margin-bottom:6px">Phone</dt>
-            <dd style="margin:0"><a href="tel:+27834565646" style="color:#F4F1EA" class="x20">+27 83 456 5646</a></dd>
-          </div>
-          <div>
-            <dt style="font-size:11px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#CBD9C2;margin-bottom:6px">Email</dt>
-            <dd style="margin:0"><a href="mailto:info@plaashek.co.za" style="color:#F4F1EA;word-break:break-word" class="x21">info@plaashek.co.za</a></dd>
-          </div>
-          <div>
-            <dt style="font-size:11px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#CBD9C2;margin-bottom:6px">Based in</dt>
-            <dd style="margin:0;color:#F4F1EA">South Africa</dd>
-          </div>
-          <div>
-            <dt style="font-size:11px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#CBD9C2;margin-bottom:6px">We work in</dt>
-            <dd style="margin:0;color:#F4F1EA">Afrikaans &amp; English</dd>
-          </div>
-        </dl>
+        <div class="acts"><a id="wa-kontak" class="btn lig" href="https://wa.me/27834565646" target="_blank" rel="noopener noreferrer">WhatsApp us</a><a id="epos-kontak" class="btn line" href="mailto:info@plaashek.co.za?subject=Plaashek%20enquiry">Send an email</a></div>
       </div>
     </div>
   </section>
+  </main>
 
-  <footer style="background:#201E1A;color:#9C958A">
-    <div style="max-width:1180px;margin:0 auto;padding:36px 24px;display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;font-size:13px">
-      <span style="color:#E7E2D6;font-weight:600">Plaashek</span>
-      <span style="color:#E7E2D6">Less paper. More farm.</span>
-      <span>Owner · Weather · Herd · Dairy · Workers · Orchard · Packhouse · Store · Field Notes · Workshop · Water · Sprays · Croplands · Diesel · Energy · AI · Year-end</span>
-      <a href="https://plaashek.co.za" style="color:#9C958A" class="x22">plaashek.co.za</a>
-      <a href="privacy.html" style="color:#9C958A" class="x22">Privacy</a>
-      <a href="terms.html" style="color:#9C958A" class="x22">Terms</a>
-      <span style="margin-left:auto">© 2026 · Built in South Africa</span>
-    </div>
-  </footer>
-
-</div>
+  <footer class="voet"><div class="wrap">
+    <p><strong>Plaashek</strong> Less paper. More farm.</p>
+    <nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    <p>Plaashek Platform (Pty) Ltd, Reg. no. 2026/980237/07<br>© 2026 Built in South Africa</p>
+  </div></footer>
 </body>
 </html>

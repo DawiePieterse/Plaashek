@@ -22,3 +22,18 @@ document.addEventListener('click', function (e) {
   }
   f.addEventListener('change', upd); f.addEventListener('input', upd); upd();
 })();
+
+// The farm drawing is wider than a phone: start with the gate in the middle.
+(function () {
+  var s = document.getElementById('toneel');
+  if (s) s.scrollLeft = (s.scrollWidth - s.clientWidth) * 0.52;
+})();
+
+// A signboard in the drawing leads to its app: open that app's details on arrival.
+function oopApp() {
+  var m = /^#m-[a-z]+$/.test(location.hash) && document.getElementById(location.hash.slice(1));
+  var d = m && m.querySelector('details');
+  if (d) d.open = true;
+}
+window.addEventListener('hashchange', oopApp);
+oopApp();
